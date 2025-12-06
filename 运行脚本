@@ -1,0 +1,55 @@
+python diagnose_patch.py
+
+
+
+.\venv\Scripts\python.exe diagnose_patch.py
+
+python diagnose_patch.py
+
+
+.\venv\Scripts\python.exe patch_like_ce.py
+python patch_like_ce.py
+.\venv\Scripts\python.exe test_basic_functions.py
+
+.\venv\Scripts\python.exe find_wechat_registry.py
+
+
+自动启动微信并打补丁：
+# 一键完成所有操作
+.\venv\Scripts\python.exe start_wechat_with_patch.py
+
+
+.\venv\Scripts\python.exe wechat_auto_bot_env_v4.py
+
+python wechat_auto_bot_env_v4.py
+
+# WindsurfPro 分析脚本
+.\venv\Scripts\python.exe find_windsurf_pro.py
+.\venv\Scripts\python.exe analyze_windsurf_pro.py
+
+
+4.1.2.17，注册表中信息是是:
+HKCU\SOFTWARE\Tencent\Weixin
+   >>> Version = 4065595921 (0xF2541211)
+   InstallPath = C:\Program Files\Tencent\Weixin
+
+3.9.11.17，注册表中信息是：
+HKCU\SOFTWARE\Tencent\WeChat
+   ChannelId = 1000 (0x3E8)
+   >>> Version = 1661537041 (0x63090B11)
+   InstallPath = C:\Program Files\Tencent\WeChat
+
+
+3.9.12：
+   HKCU\SOFTWARE\Tencent\WeChat
+   ChannelId = 1000 (0x3E8)
+   >>> Version = 1661537337 (0x63090C39)
+   InstallPath = C:\Program Files\Tencent\WeChat
+
+32位3.9.12：
+1661537336(63090c38)
+
+
+
+   3.9.9:
+   1661536555(6309092b)

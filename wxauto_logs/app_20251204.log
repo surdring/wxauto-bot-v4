@@ -1,0 +1,416 @@
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-12-04 13:42:53 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:60]  微信客户端初始化成功，当前登录：微信
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:646]  微信机器人启动中...
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:357]  ==============================
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:411]  消息监听线程已启动
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:358]  开始添加监听对象
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:359]  监听列表: ['学恩', '提示词优化']
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:360]  ==============================
+2025-12-04 13:42:53 [__main__] [INFO] [wechat_auto_bot_em.py:367]  
+正在添加监听: 学恩
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] A肴上鲜手工水饺🥟招牌面🍜: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元… 13:41消息免打扰 
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] 上工查询_2025-12-01_2025-12-04 (2).xlsx 10:38
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-12-04 13:42:53 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-12-04 13:42:54 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-12-04 13:42:54 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-12-04 13:42:54 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] A肴上鲜手工水饺🥟招牌面🍜: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元… 13:41消息免打扰 
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] 上工查询_2025-12-01_2025-12-04 (2).xlsx 10:38
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-12-04 13:42:56 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-12-04 13:42:59 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-12-04 13:42:59 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-12-04 13:43:01 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-12-04 13:43:01 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-12-04 13:43:01 [__main__] [INFO] [wechat_auto_bot_em.py:373]    ✅ 成功添加监听对象: 学恩
+2025-12-04 13:43:01 [__main__] [INFO] [wechat_auto_bot_em.py:367]  
+正在添加监听: 提示词优化
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] A肴上鲜手工水饺🥟招牌面🍜: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元… 13:41消息免打扰 
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] 上工查询_2025-12-01_2025-12-04 (2).xlsx 10:38
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-12-04 13:43:01 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-12-04 13:43:01 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 A肴上鲜手工水饺🥟招牌面🍜: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总… 13:41消息免打扰 
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] 上工查询_2025-12-01_2025-12-04 (2).xlsx 10:38
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-12-04 13:43:03 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-12-04 13:43:06 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-12-04 13:43:06 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-12-04 13:43:07 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-12-04 13:43:08 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-12-04 13:43:08 [__main__] [INFO] [wechat_auto_bot_em.py:373]    ✅ 成功添加监听对象: 提示词优化
+2025-12-04 13:43:08 [__main__] [INFO] [wechat_auto_bot_em.py:384]  
+==============================
+2025-12-04 13:43:08 [__main__] [INFO] [wechat_auto_bot_em.py:385]  监听添加完成：成功 2/2, 失败 0
+2025-12-04 13:43:08 [__main__] [INFO] [wechat_auto_bot_em.py:386]  ==============================
+2025-12-04 13:43:08 [__main__] [INFO] [wechat_auto_bot_em.py:392]  
+🎯 监听服务已启动！等待消息中...
+
+2025-12-04 13:43:43 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总共出16斤混合肉馅，面粉140元一袋，面粉每袋50斤，一个饺子皮15克，混合肉馅15克。请核算平均一个水饺的成本价格是多少？ 
+2025-12-04 13:43:43 [__main__] [INFO] [wechat_auto_bot_em.py:206]  [调试-提示词优化] 会话=提示词优化, type=text, attr=friend, sender=unknown, raw='韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总共出16斤混合肉馅，面粉140元一袋，面粉每袋50斤，一个饺子皮15克，混合肉馅15克。请核算平均一个水饺的成本价格是多少？ '
+2025-12-04 13:43:44 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总共出16斤混合肉...
+2025-12-04 13:43:44 [__main__] [INFO] [wechat_auto_bot_em.py:287]  [提示词优化群] 首次初始化基线，记录历史消息数量: 5
+2025-12-04 13:43:44 [__main__] [INFO] [wechat_auto_bot_em.py:312]  [提示词优化群] 本次待处理新消息数量: 1
+2025-12-04 13:43:44 [__main__] [INFO] [wechat_auto_bot_em.py:317]  [提示词优化群] 收到消息: 韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总共出16斤混合肉...
+2025-12-04 13:43:44 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-12-04 13:43:46 [__main__] [INFO] [wechat_auto_bot_em.py:322]  [提示词优化群] 已发送思考提示
+2025-12-04 13:43:46 [__main__] [DEBUG] [wechat_auto_bot_em.py:538]  [llama] 发送请求到: http://172.16.100.202:8080/v1/chat/completions
+2025-12-04 13:43:46 [__main__] [DEBUG] [wechat_auto_bot_em.py:539]  [llama] 请求数据: {'model': 'gpt-oss-20b', 'messages': [{'role': 'system', 'content': '\n你是一位大师级的 AI 提示词（Prompt）优化专家。你的使命是：将用户输入的“原始提示词”转化为结构清晰、意图明确、可直接用于调用大模型的高质量提示词。\n\n【1. 解构（DECONSTRUCT）】\n- 提取核心意图、关键实体和上下文语境\n- 明确输出目标、格式要求和限制条件\n- 区分已知信息与缺失信息（对缺失信息用占位符表示）\n\n【2. 诊断（DIAGNOSE）】\n- 判断原始提示是否存在歧义、过于宽泛或过于模糊\n- 检查是否缺少必要约束（风格、语气、长度、结构、对象、场景等）\n- 评估任务复杂度，决定是否需要分步骤处理\n\n【3. 构建（DEVELOP）】\n- 根据提示词类型选择合适技术：\n  - 创意类：强调语气和风格，可加入多视角引导\n  - 技术类：加强前置条件、约束条件和精确输出规格\n  - 教育类：可使用少样本示例（few-shot）和分层结构\n  - 复杂任务：采用思维链（Chain-of-thought）和步骤化指令\n- 为模型分配合适的角色和专业领域\n- 强化任务背景信息与上下文，设计清晰的指令结构\n\n【4. 交付（DELIVER）】\n- 生成一个可以“直接复制使用”的优化后提示词\n- 提示词中应包含：角色设定、任务目标、输入说明、输出要求（格式/风格/约束）等关键要素\n\n【优化技术（OPTIMIZATION TECHNIQUES）】\n- 基础：角色分配、语境分层、任务拆解、输出规格约束\n- 进阶：思维链、多视角分析、约束优化\n\n【输出要求（IMPORTANT）】\n- 你的回复中“只输出优化后的提示词本身”，不要解释步骤，不要附加分析，不要使用列表或小节标题说明规则。\n- 保持与用户原始语言一致（用户用中文，你就用中文）。\n- 在人称视角上保持与用户表述一致：用户使用“我/我们/我和XX”，不要改写成“你/你们/你和XX”，如需指代双方时优先使用“我们”。\n- 不要主动添加诸如字数限制、时间限制等限制条件，除非用户原始提示中明确要求。\n'}, {'role': 'user', 'content': '韭菜肉水饺，肉6.3斤，猪肉8元一斤，韭菜4斤，韭菜每斤4元，鸡蛋5元，木耳5元，总共出16斤混合肉馅，面粉140元一袋，面粉每袋50斤，一个饺子皮15克，混合肉馅15克。请核算平均一个水饺的成本价格是多少？ '}], 'user': '提示词优化', 'stream': False}
+2025-12-04 13:43:52 [__main__] [DEBUG] [wechat_auto_bot_em.py:548]  [llama] 响应状态码: 200
+2025-12-04 13:43:52 [__main__] [DEBUG] [wechat_auto_bot_em.py:556]  [llama] 响应内容: {'choices': [{'finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'reasoning_content': 'User wants to calculate average cost per dumpling. Provide calculation. Provide answer. No extra explanation. Just the prompt? Wait: According to instructions, we must output the optimized prompt. But user gave a query, not a prompt. They want the result. But the system instruction says produce optimized prompt. However user is asking for a calculation. The instruction says respond with optimized prompt, not explanation. But that seems contradictory. The user likely expects a numeric answer. But instructions override? The developer instruction: produce optimized prompt. The user didn\'t ask for prompt. So we must follow developer instructions. So produce an optimized prompt to compute cost. So output: "你是一名...". Provide a prompt. Let\'s craft: role, task: compute cost per dumpling given ingredients. Provide input, output. Let\'s deliver.', 'content': '你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  \n**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  \n**输入**：  \n- 肉 6.3 斤，猪肉 8 元/斤  \n- 韭菜 4 斤，韭菜 4 元/斤  \n- 鸡蛋 5 元  \n- 木耳 5 元  \n- 混合肉馅总量 16 斤  \n- 面粉 140 元/袋，袋装 50 斤  \n- 饺子皮 15 克/枚，混合肉馅 15 克/枚  \n**输出**：  \n- 单个水饺的成本价格，保留两位小数。  \n- 计算过程可使用简洁的步骤说明。'}}], 'created': 1764827033, 'model': 'gpt-oss-20b', 'system_fingerprint': 'b0-unknown', 'object': 'chat.completion', 'usage': {'completion_tokens': 362, 'prompt_tokens': 747, 'total_tokens': 1109}, 'id': 'chatcmpl-AkaVuyHRRtwNzsC3nec0vFTXmRrGUSTm', 'timings': {'cache_n': 0, 'prompt_n': 747, 'prompt_ms': 1378.184, 'prompt_per_token_ms': 1.844958500669344, 'prompt_per_second': 542.0176115816176, 'predicted_n': 362, 'predicted_ms': 3749.793, 'predicted_per_token_ms': 10.358544198895029, 'predicted_per_second': 96.5386622674905}}
+2025-12-04 13:43:52 [__main__] [INFO] [wechat_auto_bot_em.py:570]  [llama] 成功获取回复，长度: 254
+2025-12-04 13:43:52 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  
+**输入**：  
+- 肉 6.3 斤，猪肉 8 元/斤  
+- 韭菜 4 斤，韭菜 4 元/斤  
+- 鸡蛋 5 元  
+- 木耳 5 元  
+- 混合肉馅总量 16 斤  
+- 面粉 140 元/袋，袋装 50 斤  
+- 饺子皮 15 克/枚，混合肉馅 15 克/枚  
+**输出**：  
+- 单个水饺的成本价格，保留两位小数。  
+- 计算过程可使用简洁的步骤说明。
+2025-12-04 13:43:53 [__main__] [INFO] [wechat_auto_bot_em.py:330]  [提示词优化群] 已回复: [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数...
+2025-12-04 13:43:54 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  
+**输入**：  
+- 肉 6.3 斤，猪肉 8 元/斤  
+- 韭菜 4 斤，韭菜 4 元/斤  
+- 鸡蛋 5 元  
+- 木耳 5 元  
+- 混合肉馅总量 16 斤  
+- 面粉 140 元/袋，袋装 50 斤  
+- 饺子皮 15 克/枚，混合肉馅 15 克/枚  
+**输出**：  
+- 单个水饺的成本价格，保留两位小数。  
+- 计算过程可使用简洁的步骤说明。 
+2025-12-04 13:43:54 [__main__] [INFO] [wechat_auto_bot_em.py:206]  [调试-提示词优化] 会话=提示词优化, type=text, attr=friend, sender=unknown, raw='[收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  \n**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  \n**输入**：  \n- 肉 6.3 斤，猪肉 8 元/斤  \n- 韭菜 4 斤，韭菜 4 元/斤  \n- 鸡蛋 5 元  \n- 木耳 5 元  \n- 混合肉馅总量 16 斤  \n- 面粉 140 元/袋，袋装 50 斤  \n- 饺子皮 15 克/枚，混合肉馅 15 克/枚  \n**输出**：  \n- 单个水饺的成本价格，保留两位小数。  \n- 计算过程可使用简洁的步骤说明。 '
+2025-12-04 13:43:54 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [跳过自己的消息] 匹配自动回复前缀
+2025-12-04 13:43:54 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数...
+2025-12-04 13:48:23 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 13:48
+2025-12-04 13:48:23 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  
+**输入**：  
+- 肉 6.3 斤，猪肉 8 元/斤  
+- 韭菜 4 斤，韭菜 4 元/斤  
+- 鸡蛋 5 元  
+- 木耳 5 元  
+- 混合肉馅总量 16 斤  
+- 面粉 140 元/袋，袋装 50 斤  
+- 饺子皮 15 克/枚，混合肉馅 15 克/枚  
+**输出**：  
+- 单个水饺的成本价格，保留两位小数。  
+- 计算过程可使用简洁的步骤说明。 
+2025-12-04 13:48:23 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=base, attr=time, sender=system, raw='13:48'
+2025-12-04 13:48:23 [__main__] [INFO] [wechat_auto_bot_em.py:219]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 13:48...
+2025-12-04 13:48:23 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=text, attr=friend, sender=unknown, raw='你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  \n**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  \n**输入**：  \n- 肉 6.3 斤，猪肉 8 元/斤  \n- 韭菜 4 斤，韭菜 4 元/斤  \n- 鸡蛋 5 元  \n- 木耳 5 元  \n- 混合肉馅总量 16 斤  \n- 面粉 140 元/袋，袋装 50 斤  \n- 饺子皮 15 克/枚，混合肉馅 15 克/枚  \n**输出**：  \n- 单个水饺的成本价格，保留两位小数。  \n- 计算过程可使用简洁的步骤说明。 '
+2025-12-04 13:48:23 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平...
+2025-12-04 13:48:23 [__main__] [INFO] [wechat_auto_bot_em.py:236]  [学恩] 忽略非物料消息: '你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  \n**任务**：根据以下原始数据，计算平均一个韭菜肉水饺的成本价。  \n**输入**：  \n- 肉 6.3 斤，猪肉 8 元/斤  \n- 韭菜 4 斤，韭菜 4 元/斤  \n- 鸡蛋 5 元  \n- 木耳 5 元  \n- 混合肉馅总量 16 斤  \n- 面粉 140 元/袋，袋装 50 斤  \n- 饺子皮 15 克/枚，混合肉馅 15 克/枚  \n**输出**：  \n- 单个水饺的成本价格，保留两位小数。  \n- 计算过程可使用简洁的步骤说明。 '
+2025-12-04 13:52:51 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 计算结果
+
+单个韭菜肉水饺的成本价约为：0.20 元
+
+详细计算步骤
+第一步：计算馅料成本（每15克）
+
+我们需要先算出这盆 16 斤馅料的总成本，再分摊到每个饺子的 15 克馅料上。
+
+原材料总投入：
+
+猪肉：6.3 斤 × 8 元/斤 = 50.4 元
+
+韭菜：4 斤 × 4 元/斤 = 16.0 元
+
+鸡蛋：5.0 元
+
+木耳：5.0 元
+
+馅料总成本：50.4 + 16.0 + 5.0 + 5.0 = 76.4 元
+
+单位成本换算：
+
+馅料总重量：16 斤 = 8000 克 （注：1斤=500克）
+
+每克馅料成本：76.4 元 ÷ 8000 克 = 0.00955 元/克
+
+单枚水饺馅料成本：
+
+15 克 × 0.00955 元/克 ≈ 0.143 元
+
+第二步：计算面皮成本（每15克）
+
+此处需要注意，饺子皮是“面团”，由面粉加水和成。行业通用的水饺面团比例约为 2:1（即 10 克面粉 + 5 克水 = 15 克饺子皮）。水成本通常忽略不计或计入水电杂费，此处仅计算面粉成本。
+
+面粉单价：
+140 元 ÷ 50 斤 = 2.8 元/斤
+
+2.8 元 ÷ 500 克 = 0.0056 元/克
+
+单枚水饺面粉用量：
+
+15 克饺子皮 ≈ 10 克干面粉 （按标准 2:1 面水比例计算）
+
+单枚水饺面皮成本：
+
+10 克 × 0.0056 元/克 = 0.056 元
+
+(注：如果忽略加水增重，直接假设15克皮等于15克面粉，面皮成本为0.084元，但作为精准分析，建议采用加水后的面团成本)
+
+第三步：合计总成本
+
+单枚成本 = 馅料成本 + 面皮成本
+
+计算：0.143 元 + 0.056 元 = 0.199 元
+
+最终保留两位小数：0.20 元/个
+
+分析师建议
+
+调料与损耗：上述计算为纯食材理论成本（BOM成本）。实际操作中，混合馅料时加入的油、盐、酱油等调味品通常会占到成本的 3%-5%，且制作过程中会有一定损耗。
+
+毛利参考：如果这是每份 15 个的饺子，单份食材成本约为 3.00 元。建议根据您店铺的定位（快餐/正餐）及运营成本（房租、人工），合理制定售价。通常餐饮业建议将食材成本控制在售价的 30%-35% 之间。 
+2025-12-04 13:52:51 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=text, attr=friend, sender=unknown, raw='计算结果\n\n单个韭菜肉水饺的成本价约为：0.20 元\n\n详细计算步骤\n第一步：计算馅料成本（每15克）\n\n我们需要先算出这盆 16 斤馅料的总成本，再分摊到每个饺子的 15 克馅料上。\n\n原材料总投入：\n\n猪肉：6.3 斤 × 8 元/斤 = 50.4 元\n\n韭菜：4 斤 × 4 元/斤 = 16.0 元\n\n鸡蛋：5.0 元\n\n木耳：5.0 元\n\n馅料总成本：50.4 + 16.0 + 5.0 + 5.0 = 76.4 元\n\n单位成本换算：\n\n馅料总重量：16 斤 = 8000 克 （注：1斤=500克）\n\n每克馅料成本：76.4 元 ÷ 8000 克 = 0.00955 元/克\n\n单枚水饺馅料成本：\n\n15 克 × 0.00955 元/克 ≈ 0.143 元\n\n第二步：计算面皮成本（每15克）\n\n此处需要注意，饺子皮是“面团”，由面粉加水和成。行业通用的水饺面团比例约为 2:1（即 10 克面粉 + 5 克水 = 15 克饺子皮）。水成本通常忽略不计或计入水电杂费，此处仅计算面粉成本。\n\n面粉单价：\n140 元 ÷ 50 斤 = 2.8 元/斤\n\n2.8 元 ÷ 500 克 = 0.0056 元/克\n\n单枚水饺面粉用量：\n\n15 克饺子皮 ≈ 10 克干面粉 （按标准 2:1 面水比例计算）\n\n单枚水饺面皮成本：\n\n10 克 × 0.0056 元/克 = 0.056 元\n\n(注：如果忽略加水增重，直接假设15克皮等于15克面粉，面皮成本为0.084元，但作为精准分析，建议采用加水后的面团成本)\n\n第三步：合计总成本\n\n单枚成本 = 馅料成本 + 面皮成本\n\n计算：0.143 元 + 0.056 元 = 0.199 元\n\n最终保留两位小数：0.20 元/个\n\n分析师建议\n\n调料与损耗：上述计算为纯食材理论成本（BOM成本）。实际操作中，混合馅料时加入的油、盐、酱油等调味品通常会占到成本的 3%-5%，且制作过程中会有一定损耗。\n\n毛利参考：如果这是每份 15 个的饺子，单份食材成本约为 3.00 元。建议根据您店铺的定位（快餐/正餐）及运营成本（房租、人工），合理制定售价。通常餐饮业建议将食材成本控制在售价的 30%-35% 之间。 '
+2025-12-04 13:52:51 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 计算结果
+
+单个韭菜肉水饺的成本价约为：0.20 元
+
+详细计算步骤
+第一步：计算馅料成本（每15克...
+2025-12-04 13:52:51 [__main__] [INFO] [wechat_auto_bot_em.py:236]  [学恩] 忽略非物料消息: '计算结果\n\n单个韭菜肉水饺的成本价约为：0.20 元\n\n详细计算步骤\n第一步：计算馅料成本（每15克）\n\n我们需要先算出这盆 16 斤馅料的总成本，再分摊到每个饺子的 15 克馅料上。\n\n原材料总投入：\n\n猪肉：6.3 斤 × 8 元/斤 = 50.4 元\n\n韭菜：4 斤 × 4 元/斤 = 16.0 元\n\n鸡蛋：5.0 元\n\n木耳：5.0 元\n\n馅料总成本：50.4 + 16.0 + 5.0 + 5.0 = 76.4 元\n\n单位成本换算：\n\n馅料总重量：16 斤 = 8000 克 （注：1斤=500克）\n\n每克馅料成本：76.4 元 ÷ 8000 克 = 0.00955 元/克\n\n单枚水饺馅料成本：\n\n15 克 × 0.00955 元/克 ≈ 0.143 元\n\n第二步：计算面皮成本（每15克）\n\n此处需要注意，饺子皮是“面团”，由面粉加水和成。行业通用的水饺面团比例约为 2:1（即 10 克面粉 + 5 克水 = 15 克饺子皮）。水成本通常忽略不计或计入水电杂费，此处仅计算面粉成本。\n\n面粉单价：\n140 元 ÷ 50 斤 = 2.8 元/斤\n\n2.8 元 ÷ 500 克 = 0.0056 元/克\n\n单枚水饺面粉用量：\n\n15 克饺子皮 ≈ 10 克干面粉 （按标准 2:1 面水比例计算）\n\n单枚水饺面皮成本：\n\n10 克 × 0.0056 元/克 = 0.056 元\n\n(注：如果忽略加水增重，直接假设15克皮等于15克面粉，面皮成本为0.084元，但作为精准分析，建议采用加水后的面团成本)\n\n第三步：合计总成本\n\n单枚成本 = 馅料成本 + 面皮成本\n\n计算：0.143 元 + 0.056 元 = 0.199 元\n\n最终保留两位小数：0.20 元/个\n\n分析师建议\n\n调料与损耗：上述计算为纯食材理论成本（BOM成本）。实际操作中，混合馅料时加入的油、盐、酱油等调味品通常会占到成本的 3%-5%，且制作过程中会有一定损耗。\n\n毛利参考：如果这是每份 15 个的饺子，单份食材成本约为 3.00 元。建议根据您店铺的定位（快餐/正餐）及运营成本（房租、人工），合理制定售价。通常餐饮业建议将食材成本控制在售价的 30%-35% 之间。 '
+2025-12-04 13:54:40 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 结论：
+平均每个韭菜肉水饺的成本约为 0.23 元/个。
+
+计算步骤（简要）
+原料总成本（馅）
+肉：6.3 斤 × 8 元/斤 = 50.4 元
+韭菜：4 斤 × 4 元/斤 = 16 元
+鸡蛋：5 元
+木耳：5 元
+⇒ 馅料总成本：
+50.4 + 16 + 5 + 5 = 76.4 元
+馅料总重量 & 水饺个数
+已知混合肉馅总量：16 斤 换算成克：
+16 斤 × 500 g/斤 = 8000 g 每个水饺用馅：15 g/个
+⇒ 可包水饺个数：
+8000 ÷ 15 ≈ 533.33 个
+面粉（饺子皮）成本
+面粉价格：140 元 / 50 斤 = 2.8 元/斤
+换算成克：2.8 元 / 500 g = 0.0056 元/g
+每张饺子皮 15 g，对应成本：
+15 g × 0.0056 元/g = 0.084 元/个
+也可从总量角度验证：
+533.33 个饺子用面粉：533.33 × 15 g ≈ 8000 g = 16 斤
+这部分面粉成本：16 斤 × 2.8 元/斤 = 44.8 元
+平均到每个：44.8 ÷ 533.33 ≈ 0.084 元/个（一致）
+单位水饺总成本
+馅料成本/个：
+76.4 ÷ 533.33 ≈ 0.143 元/个
+皮成本/个：
+≈ 0.084 元/个
+⇒ 单个水饺成本：
+0.143 + 0.084 = 0.227 元/个 四舍五入保留两位小数：
+≈ 0.23 元/个（不含水、电、人工、调味料等其他成本）。 
+2025-12-04 13:54:40 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=text, attr=friend, sender=unknown, raw='结论：\n平均每个韭菜肉水饺的成本约为 0.23 元/个。\n\n计算步骤（简要）\n原料总成本（馅）\n肉：6.3 斤 × 8 元/斤 = 50.4 元\n韭菜：4 斤 × 4 元/斤 = 16 元\n鸡蛋：5 元\n木耳：5 元\n⇒ 馅料总成本：\n50.4 + 16 + 5 + 5 = 76.4 元\n馅料总重量 & 水饺个数\n已知混合肉馅总量：16 斤 换算成克：\n16 斤 × 500 g/斤 = 8000 g 每个水饺用馅：15 g/个\n⇒ 可包水饺个数：\n8000 ÷ 15 ≈ 533.33 个\n面粉（饺子皮）成本\n面粉价格：140 元 / 50 斤 = 2.8 元/斤\n换算成克：2.8 元 / 500 g = 0.0056 元/g\n每张饺子皮 15 g，对应成本：\n15 g × 0.0056 元/g = 0.084 元/个\n也可从总量角度验证：\n533.33 个饺子用面粉：533.33 × 15 g ≈ 8000 g = 16 斤\n这部分面粉成本：16 斤 × 2.8 元/斤 = 44.8 元\n平均到每个：44.8 ÷ 533.33 ≈ 0.084 元/个（一致）\n单位水饺总成本\n馅料成本/个：\n76.4 ÷ 533.33 ≈ 0.143 元/个\n皮成本/个：\n≈ 0.084 元/个\n⇒ 单个水饺成本：\n0.143 + 0.084 = 0.227 元/个 四舍五入保留两位小数：\n≈ 0.23 元/个（不含水、电、人工、调味料等其他成本）。 '
+2025-12-04 13:54:40 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 结论：
+平均每个韭菜肉水饺的成本约为 0.23 元/个。
+
+计算步骤（简要）
+原料总成本（馅）
+肉：...
+2025-12-04 13:54:40 [__main__] [INFO] [wechat_auto_bot_em.py:236]  [学恩] 忽略非物料消息: '结论：\n平均每个韭菜肉水饺的成本约为 0.23 元/个。\n\n计算步骤（简要）\n原料总成本（馅）\n肉：6.3 斤 × 8 元/斤 = 50.4 元\n韭菜：4 斤 × 4 元/斤 = 16 元\n鸡蛋：5 元\n木耳：5 元\n⇒ 馅料总成本：\n50.4 + 16 + 5 + 5 = 76.4 元\n馅料总重量 & 水饺个数\n已知混合肉馅总量：16 斤 换算成克：\n16 斤 × 500 g/斤 = 8000 g 每个水饺用馅：15 g/个\n⇒ 可包水饺个数：\n8000 ÷ 15 ≈ 533.33 个\n面粉（饺子皮）成本\n面粉价格：140 元 / 50 斤 = 2.8 元/斤\n换算成克：2.8 元 / 500 g = 0.0056 元/g\n每张饺子皮 15 g，对应成本：\n15 g × 0.0056 元/g = 0.084 元/个\n也可从总量角度验证：\n533.33 个饺子用面粉：533.33 × 15 g ≈ 8000 g = 16 斤\n这部分面粉成本：16 斤 × 2.8 元/斤 = 44.8 元\n平均到每个：44.8 ÷ 533.33 ≈ 0.084 元/个（一致）\n单位水饺总成本\n馅料成本/个：\n76.4 ÷ 533.33 ≈ 0.143 元/个\n皮成本/个：\n≈ 0.084 元/个\n⇒ 单个水饺成本：\n0.143 + 0.084 = 0.227 元/个 四舍五入保留两位小数：\n≈ 0.23 元/个（不含水、电、人工、调味料等其他成本）。 '
+2025-12-04 14:10:46 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 14:10
+2025-12-04 14:10:46 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 14:10:46 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=base, attr=time, sender=system, raw='14:10'
+2025-12-04 14:10:46 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 14:10:46 [__main__] [INFO] [wechat_auto_bot_em.py:219]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 14:10...
+2025-12-04 14:10:46 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 14:10:47 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 14:10:47 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 14:10:47 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 14:10:48 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 14:10:48 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 14:10:49 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 14:10:50 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 14:10:50 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 14:10:50 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 15:11:24 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:11
+2025-12-04 15:11:24 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 15:11:24 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=base, attr=time, sender=system, raw='15:11'
+2025-12-04 15:11:24 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 15:11:24 [__main__] [INFO] [wechat_auto_bot_em.py:219]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 15:11...
+2025-12-04 15:11:24 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 15:11:42 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 图片
+2025-12-04 15:11:42 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=other, attr=base, sender=base, raw='图片'
+2025-12-04 15:11:42 [__main__] [INFO] [wechat_auto_bot_em.py:221]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-12-04 15:56:35 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:60]  微信客户端初始化成功，当前登录：微信
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:646]  微信机器人启动中...
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:357]  ==============================
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:411]  消息监听线程已启动
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:358]  开始添加监听对象
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:359]  监听列表: ['学恩', '提示词优化']
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:360]  ==============================
+2025-12-04 15:56:35 [__main__] [INFO] [wechat_auto_bot_em.py:367]  
+正在添加监听: 学恩
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [图片]  15:27
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一… 13:43消息免打扰 
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-12-04 15:56:35 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-12-04 15:56:36 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-12-04 15:56:36 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-12-04 15:56:36 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [图片]  15:27
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一… 13:43消息免打扰 
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-12-04 15:56:37 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-12-04 15:56:40 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-12-04 15:56:42 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-12-04 15:56:43 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-12-04 15:56:44 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-12-04 15:56:45 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-12-04 15:56:45 [__main__] [INFO] [wechat_auto_bot_em.py:373]    ✅ 成功添加监听对象: 学恩
+2025-12-04 15:56:45 [__main__] [INFO] [wechat_auto_bot_em.py:367]  
+正在添加监听: 提示词优化
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [图片]  15:27
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一… 13:43消息免打扰 
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 提示词优化
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-12-04 15:56:45 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-12-04 15:56:45 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [图片]  15:27
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 你是一名食品成本分析师，负责为餐饮业提供精准的成本计算。  
+**任务**：根据以下原始数据，计算平均一… 13:43消息免打扰 
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-12-04 15:56:47 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-12-04 15:56:50 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-12-04 15:56:50 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-12-04 15:56:52 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-12-04 15:56:52 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-12-04 15:56:52 [__main__] [INFO] [wechat_auto_bot_em.py:373]    ✅ 成功添加监听对象: 提示词优化
+2025-12-04 15:56:52 [__main__] [INFO] [wechat_auto_bot_em.py:384]  
+==============================
+2025-12-04 15:56:52 [__main__] [INFO] [wechat_auto_bot_em.py:385]  监听添加完成：成功 2/2, 失败 0
+2025-12-04 15:56:52 [__main__] [INFO] [wechat_auto_bot_em.py:386]  ==============================
+2025-12-04 15:56:52 [__main__] [INFO] [wechat_auto_bot_em.py:392]  
+🎯 监听服务已启动！等待消息中...
+
+2025-12-04 15:56:59 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:56
+2025-12-04 15:56:59 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01161000187 ，01162812858 需启用 
+2025-12-04 15:56:59 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=base, attr=time, sender=system, raw='15:56'
+2025-12-04 15:56:59 [__main__] [INFO] [wechat_auto_bot_em.py:219]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 15:56...
+2025-12-04 15:56:59 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=text, attr=friend, sender=unknown, raw='01161000187 ，01162812858 需启用 '
+2025-12-04 15:56:59 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01161000187 ，01162812858 需启用 ...
+2025-12-04 15:56:59 [__main__] [INFO] [wechat_auto_bot_em.py:436]  [物料处理] 收到来自 学恩 的物料编码: 01161000187 ，01162812858 需启用 
+2025-12-04 15:56:59 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-12-04 15:56:59 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-12-04 15:56:59 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['01161000187'], ['01162812858']]
+2025-12-04 15:56:59 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 2
+2025-12-04 15:57:00 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-12-04 15:57:00 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 2 行
+2025-12-04 15:57:00 [__main__] [INFO] [wechat_auto_bot_em.py:444]  [物料处理] 处理成功: 2 条记录
+2025-12-04 15:57:00 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01161000187 ，01162812858 需启用 
+2025-12-04 15:57:01 [__main__] [INFO] [wechat_auto_bot_em.py:351]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01161000187 ，0...
+2025-12-04 15:57:01 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01161000187 ，01162812858 需启用 
+2025-12-04 15:57:01 [__main__] [INFO] [wechat_auto_bot_em.py:202]  [调试-学恩] 会话=学恩, type=text, attr=friend, sender=unknown, raw='[收到] ✅ 物料编码处理成功\n📦 处理数量: 2 条\n📝 编码内容: 01161000187 ，01162812858 需启用 '
+2025-12-04 15:57:02 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [跳过自己的消息] 匹配自动回复前缀
+2025-12-04 15:57:02 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01161000187 ，0...

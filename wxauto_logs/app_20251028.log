@@ -1,0 +1,166 @@
+2025-10-28 10:08:35 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-10-28 10:08:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:38]  微信客户端初始化成功，当前登录：小肴
+2025-10-28 10:08:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:68]  已加载消息序列配置: 1 个7点序列, 1 个7/14点序列
+2025-10-28 10:08:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:57]  成功加载config配置
+2025-10-28 10:08:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:442]  微信机器人启动中...
+2025-10-28 10:08:36 [tzlocal] [DEBUG] [win32.py:55]  Looking up time zone info from registry
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot._health_check" to job store "default"
+2025-10-28 10:08:36 [apscheduler.scheduler] [INFO] [base.py:214]  Scheduler started
+2025-10-28 10:08:36 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 10:08:36 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-28 10:38:36.028982+08:00 (in 1799.995521 seconds)
+2025-10-28 10:08:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:352]  定时任务调度器已启动
+2025-10-28 10:08:36 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: longden, False, False, 0.5
+2025-10-28 10:08:37 [wxauto] [DEBUG] [main.py:201]  longden 切换到聊天窗口: longden
+2025-10-28 10:08:37 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: longden
+2025-10-28 10:08:37 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: longden
+2025-10-28 10:08:40 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: longden
+2025-10-28 10:08:40 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: tongren, False, False, 0.5
+2025-10-28 10:08:42 [wxauto] [DEBUG] [main.py:201]  tongren 切换到聊天窗口: tongren
+2025-10-28 10:08:42 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: tongren
+2025-10-28 10:08:43 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: tongren
+2025-10-28 10:08:45 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: tongren
+2025-10-28 10:08:45 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: 客户机器人, False, False, 0.5
+2025-10-28 10:08:46 [wxauto] [DEBUG] [main.py:201]  客户机器人 切换到聊天窗口: 客户机器人
+2025-10-28 10:08:46 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: 客户机器人
+2025-10-28 10:08:47 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: 客户机器人
+2025-10-28 10:08:48 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: 客户机器人
+2025-10-28 10:08:48 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: 老师机器人🤖体验馆, False, False, 0.5
+2025-10-28 10:08:49 [wxauto] [DEBUG] [main.py:201]  老师机器人🤖体验馆 切换到聊天窗口: 老师机器人🤖体验馆
+2025-10-28 10:08:49 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: 老师机器人🤖体验馆
+2025-10-28 10:08:50 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: 老师机器人🤖体验馆
+2025-10-28 10:08:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: 老师机器人🤖体验馆
+2025-10-28 10:09:48 [wxauto] [DEBUG] [msg.py:79]  content: 盒, length: 10
+2025-10-28 10:09:48 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：longden - 以下为新消息
+2025-10-28 10:09:48 [__main__] [INFO] [wechat_auto_bot_env_v4.py:277]  [收到消息] 来自 longden, 发送者: system, 类型: base
+2025-10-28 10:09:48 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：longden - 盒
+2025-10-28 10:09:48 [__main__] [INFO] [wechat_auto_bot_env_v4.py:273]  [收到消息] 来自 longden, 发送者: 学恩, 类型: 文本, 内容: 盒...
+2025-10-28 10:09:48 [__main__] [INFO] [wechat_auto_bot_env_v4.py:368]  query: 盒, who: longden
+2025-10-28 10:09:50 [__main__] [INFO] [wechat_auto_bot_env_v4.py:320]  [发送本地toml配置信息] 已回复给 longden: 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症...
+2025-10-28 10:09:52 [wxauto] [DEBUG] [msg.py:79]  content: @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症
+～【抗凝•溶栓•打通微循环•建立侧支循环•修复受损神经细胞】
+～溶解纤维蛋白、溶栓、降脂、抗凝、抗氧化、护神经
+解决淤血阻络和神经受损问题‼
+腔梗的头疼头晕最快当天见效‼
+糖尿病眼病看不清视物模糊等眼睛微循环问题见效快，效果好‼
+1⃣头痛头晕 2⃣胸闷气短
+3⃣吐字不清 4⃣口眼歪斜
+5⃣半身不遂 6⃣手指麻木
+7⃣动脉硬化 8⃣粥样斑块
+三高人群,预防中风,治疗中风,中风恢复👉快速👉安全👉有效[666], length: 8
+2025-10-28 10:09:52 [wxauto] [DEBUG] [wx.py:224]  [self text]获取到新消息：longden - @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症
+～【抗凝•溶栓•打通微循环•建立侧支循环•修复受损神经细胞】
+～溶解纤维蛋白、溶栓、降脂、抗凝、抗氧化、护神经
+解决淤血阻络和神经受损问题‼
+腔梗的头疼头晕最快当天见效‼
+糖尿病眼病看不清视物模糊等眼睛微循环问题见效快，效果好‼
+1⃣头痛头晕 2⃣胸闷气短
+3⃣吐字不清 4⃣口眼歪斜
+5⃣半身不遂 6⃣手指麻木
+7⃣动脉硬化 8⃣粥样斑块
+三高人群,预防中风,治疗中风,中风恢复👉快速👉安全👉有效[666]
+2025-10-28 10:09:52 [__main__] [INFO] [wechat_auto_bot_env_v4.py:273]  [收到消息] 来自 longden, 发送者: self, 类型: 文本, 内容: @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖...
+2025-10-28 10:10:01 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-10-28 10:10:01 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：longden - 以下为新消息
+2025-10-28 10:10:01 [__main__] [INFO] [wechat_auto_bot_env_v4.py:277]  [收到消息] 来自 longden, 发送者: system, 类型: base
+2025-10-28 10:10:01 [wxauto] [DEBUG] [wx.py:224]  [friend image]获取到新消息：longden - [图片]
+2025-10-28 10:10:01 [__main__] [INFO] [wechat_auto_bot_env_v4.py:275]  [收到消息] 来自 longden, 发送者: 学恩, 类型: 图片
+2025-10-28 10:10:18 [wxauto] [DEBUG] [wx.py:216]  窗口 longden 已关闭，移除监听
+2025-10-28 10:38:36 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 10:38:36 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-28 10:38:36.028982+08:00 (in 0.028375 seconds)
+2025-10-28 10:38:36 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 10:38:36 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-28 11:08:36.028982+08:00 (in 1799.996876 seconds)
+2025-10-28 10:38:36 [apscheduler.executors.default] [INFO] [base.py:129]  Running job "WeChatBot._health_check (trigger: interval[0:30:00], next run at: 2025-10-28 11:08:36 CST)" (scheduled at 2025-10-28 10:38:36.028982+08:00)
+2025-10-28 10:38:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:253]  执行健康检查...
+2025-10-28 10:38:36 [apscheduler.executors.default] [INFO] [base.py:156]  Job "WeChatBot._health_check (trigger: interval[0:30:00], next run at: 2025-10-28 11:08:36 CST)" executed successfully
+2025-10-28 11:00:28 [__main__] [INFO] [wechat_auto_bot_env_v4.py:359]  接收到退出信号
+2025-10-28 11:00:28 [__main__] [INFO] [wechat_auto_bot_env_v4.py:340]  正在停止服务...
+2025-10-28 11:00:28 [apscheduler.scheduler] [INFO] [base.py:245]  Scheduler has been shut down
+2025-10-28 11:00:28 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 11:00:28 [apscheduler.scheduler] [DEBUG] [base.py:1252]  No jobs; waiting until a job is added
+2025-10-28 11:00:28 [__main__] [INFO] [wechat_auto_bot_env_v4.py:344]  服务已停止
+2025-10-28 11:00:28 [__main__] [INFO] [wechat_auto_bot_env_v4.py:365]  程序已安全退出
+2025-10-28 11:06:36 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-10-28 11:06:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:38]  微信客户端初始化成功，当前登录：小肴
+2025-10-28 11:06:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:68]  已加载消息序列配置: 1 个7点序列, 1 个7/14点序列
+2025-10-28 11:06:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:57]  成功加载config配置
+2025-10-28 11:06:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:442]  微信机器人启动中...
+2025-10-28 11:06:36 [tzlocal] [DEBUG] [win32.py:55]  Looking up time zone info from registry
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot._health_check" to job store "default"
+2025-10-28 11:06:36 [apscheduler.scheduler] [INFO] [base.py:214]  Scheduler started
+2025-10-28 11:06:36 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 11:06:36 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-28 11:36:36.616469+08:00 (in 1799.990001 seconds)
+2025-10-28 11:06:36 [__main__] [INFO] [wechat_auto_bot_env_v4.py:352]  定时任务调度器已启动
+2025-10-28 11:06:36 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: longden, False, False, 0.5
+2025-10-28 11:06:37 [wxauto] [DEBUG] [main.py:201]  longden 切换到聊天窗口: longden
+2025-10-28 11:06:37 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: longden
+2025-10-28 11:06:38 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: longden
+2025-10-28 11:06:39 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: longden
+2025-10-28 11:06:39 [wxauto] [DEBUG] [main.py:197]  tongren 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("tongren")>
+2025-10-28 11:06:39 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: tongren
+2025-10-28 11:06:39 [wxauto] [DEBUG] [main.py:197]  客户机器人 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("客户机器人")>
+2025-10-28 11:06:39 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: 客户机器人
+2025-10-28 11:06:39 [wxauto] [DEBUG] [main.py:197]  老师机器人🤖体验馆 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("老师机器人🤖体验馆")>
+2025-10-28 11:06:39 [__main__] [INFO] [wechat_auto_bot_env_v4.py:330]  已添加监听对象: 老师机器人🤖体验馆
+2025-10-28 11:06:51 [wxauto] [DEBUG] [msg.py:79]  content: 盒, length: 10
+2025-10-28 11:06:51 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：longden - 以下为新消息
+2025-10-28 11:06:51 [__main__] [INFO] [wechat_auto_bot_env_v4.py:277]  [收到消息] 来自 longden, 发送者: system, 类型: base
+2025-10-28 11:06:51 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：longden - 盒
+2025-10-28 11:06:51 [__main__] [INFO] [wechat_auto_bot_env_v4.py:273]  [收到消息] 来自 longden, 发送者: 学恩, 类型: 文本, 内容: 盒...
+2025-10-28 11:06:51 [__main__] [INFO] [wechat_auto_bot_env_v4.py:368]  query: 盒, who: longden
+2025-10-28 11:06:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:320]  [发送本地toml配置信息] 已回复给 longden: 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症...
+2025-10-28 11:06:55 [wxauto] [DEBUG] [msg.py:79]  content: @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症
+～【抗凝•溶栓•打通微循环•建立侧支循环•修复受损神经细胞】
+～溶解纤维蛋白、溶栓、降脂、抗凝、抗氧化、护神经
+解决淤血阻络和神经受损问题‼
+腔梗的头疼头晕最快当天见效‼
+糖尿病眼病看不清视物模糊等眼睛微循环问题见效快，效果好‼
+1⃣头痛头晕 2⃣胸闷气短
+3⃣吐字不清 4⃣口眼歪斜
+5⃣半身不遂 6⃣手指麻木
+7⃣动脉硬化 8⃣粥样斑块
+三高人群,预防中风,治疗中风,中风恢复👉快速👉安全👉有效[666], length: 8
+2025-10-28 11:06:55 [wxauto] [DEBUG] [wx.py:224]  [self text]获取到新消息：longden - @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症
+～【抗凝•溶栓•打通微循环•建立侧支循环•修复受损神经细胞】
+～溶解纤维蛋白、溶栓、降脂、抗凝、抗氧化、护神经
+解决淤血阻络和神经受损问题‼
+腔梗的头疼头晕最快当天见效‼
+糖尿病眼病看不清视物模糊等眼睛微循环问题见效快，效果好‼
+1⃣头痛头晕 2⃣胸闷气短
+3⃣吐字不清 4⃣口眼歪斜
+5⃣半身不遂 6⃣手指麻木
+7⃣动脉硬化 8⃣粥样斑块
+三高人群,预防中风,治疗中风,中风恢复👉快速👉安全👉有效[666]
+2025-10-28 11:06:55 [__main__] [INFO] [wechat_auto_bot_env_v4.py:273]  [收到消息] 来自 longden, 发送者: self, 类型: 文本, 内容: @学恩 感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖...
+2025-10-28 11:07:04 [__main__] [INFO] [wechat_auto_bot_env_v4.py:359]  接收到退出信号
+2025-10-28 11:07:04 [__main__] [INFO] [wechat_auto_bot_env_v4.py:340]  正在停止服务...
+2025-10-28 11:07:04 [apscheduler.scheduler] [INFO] [base.py:245]  Scheduler has been shut down
+2025-10-28 11:07:04 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-28 11:07:04 [apscheduler.scheduler] [DEBUG] [base.py:1252]  No jobs; waiting until a job is added
+2025-10-28 11:07:04 [__main__] [INFO] [wechat_auto_bot_env_v4.py:344]  服务已停止
+2025-10-28 11:07:04 [__main__] [INFO] [wechat_auto_bot_env_v4.py:365]  程序已安全退出

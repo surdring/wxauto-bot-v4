@@ -1,0 +1,437 @@
+2025-11-29 08:38:27 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 08:38:27 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 08:38:27 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 08:38:29 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:328]  微信机器人启动中...
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:180]  ==============================
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:234]  消息监听线程已启动
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:181]  开始添加监听对象
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:182]  监听列表: ['学恩', '起航']
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:183]  ==============================
+2025-11-29 08:38:29 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 学恩
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 5条未读 14岁男生留遗书后从10楼坠楼，保安误以为其醉酒未及时报警，将其架至4楼离开，法院判了 昨天 18:56
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 昨天 15:35
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 腾讯新闻
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 文件传输助手
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 学恩
+2025-11-29 08:38:29 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-29 08:38:30 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 5条未读 14岁男生留遗书后从10楼坠楼，保安误以为其醉酒未及时报警，将其架至4楼离开，法院判了 昨天 18:56
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 昨天 15:35
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-29 08:38:30 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-29 08:38:31 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-29 08:38:32 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-29 08:38:32 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-29 08:38:32 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-29 08:38:33 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-29 08:38:33 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 学恩
+2025-11-29 08:38:33 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 起航, exact=False, double_click=False
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 5条未读 14岁男生留遗书后从10楼坠楼，保安误以为其醉酒未及时报警，将其架至4楼离开，法院判了 昨天 18:56
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 昨天 15:35
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 腾讯新闻
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 文件传输助手
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 学恩
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [3] yongan
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [4] tongren
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [5] longden
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [6] 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-29 08:38:33 [wxauto] [DEBUG] [main.py:574]  起航 切换到聊天窗口: 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 5条未读 14岁男生留遗书后从10楼坠楼，保安误以为其醉酒未及时报警，将其架至4楼离开，法院判了 昨天 18:56
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 昨天 15:35
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 起航
+2025-11-29 08:38:33 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-29 08:38:34 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 起航
+2025-11-29 08:38:34 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：起航
+2025-11-29 08:38:35 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-29 08:38:35 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-29 08:38:35 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 起航
+2025-11-29 08:38:35 [__main__] [INFO] [wechat_auto_bot_em.py:207]  
+==============================
+2025-11-29 08:38:35 [__main__] [INFO] [wechat_auto_bot_em.py:208]  监听添加完成：成功 2/2, 失败 0
+2025-11-29 08:38:35 [__main__] [INFO] [wechat_auto_bot_em.py:209]  ==============================
+2025-11-29 08:38:35 [__main__] [INFO] [wechat_auto_bot_em.py:215]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-29 08:44:18 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 08:44:18 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 08:44:18 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 08:44:20 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 08:44:20 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 08:44:20 [__main__] [INFO] [wechat_auto_bot_em.py:327]  微信机器人启动中...
+2025-11-29 08:44:20 [__main__] [INFO] [wechat_auto_bot_em.py:179]  ==============================
+2025-11-29 08:44:20 [__main__] [INFO] [wechat_auto_bot_em.py:233]  消息监听线程已启动
+2025-11-29 08:44:20 [__main__] [INFO] [wechat_auto_bot_em.py:180]  开始添加监听对象
+2025-11-29 08:44:21 [__main__] [INFO] [wechat_auto_bot_em.py:181]  监听列表: ['学恩']
+2025-11-29 08:44:21 [__main__] [INFO] [wechat_auto_bot_em.py:182]  ==============================
+2025-11-29 08:44:21 [__main__] [INFO] [wechat_auto_bot_em.py:189]  
+正在添加监听: 学恩
+2025-11-29 08:44:21 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 08:44:21 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:44:21 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有0个子项
+2025-11-29 08:44:21 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到0个会话
+2025-11-29 08:44:21 [wxauto] [DEBUG] [sessionbox.py:193]  [DEBUG] 会话列表中未找到'学恩'，需要搜索
+2025-11-29 08:44:31 [__main__] [ERROR] [wechat_auto_bot_em.py:202]    ❌ 添加监听对象 学恩 失败: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+2025-11-29 08:44:31 [__main__] [ERROR] [wechat_auto_bot_em.py:204]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wechat_auto_bot_em.py", line 191, in start_listening
+    result = self.wx.AddListenChat(contact, self.message_callback)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\utils\lock.py", line 19, in lock_wrapper
+    return func(*args, **kwargs)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 619, in AddListenChat
+    subwin = self._api.open_separate_window(nickname)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\main.py", line 573, in open_separate_window
+    if nickname := self._session_api.switch_chat(keywords):
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 196, in switch_chat
+    search_result = self.search(keywords, force, force_wait)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 166, in search
+    return [SearchResultElement(i) for i in search_result.GetChildren()]
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6171, in GetChildren
+    child = self.GetFirstChildControl()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6063, in GetFirstChildControl
+    ele = _AutomationClient.instance().ViewWalker.GetFirstChildElement(self.Element)
+                                                                       ^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 5992, in Element
+    self.Refind(maxSearchSeconds=TIME_OUT_SECOND, searchIntervalSeconds=self.searchInterval)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6302, in Refind
+    raise LookupError('Find Control Timeout: ' + self.GetSearchPropertiesStr())
+LookupError: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+
+2025-11-29 08:44:31 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+==============================
+2025-11-29 08:44:31 [__main__] [INFO] [wechat_auto_bot_em.py:207]  监听添加完成：成功 0/1, 失败 1
+2025-11-29 08:44:31 [__main__] [INFO] [wechat_auto_bot_em.py:208]  ==============================
+2025-11-29 08:44:31 [__main__] [ERROR] [wechat_auto_bot_em.py:211]  ❌ 没有成功添加任何监听对象
+2025-11-29 08:45:08 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 08:45:08 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 08:45:08 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 08:45:10 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:327]  微信机器人启动中...
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:179]  ==============================
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:233]  消息监听线程已启动
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:180]  开始添加监听对象
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:181]  监听列表: ['学恩']
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:182]  ==============================
+2025-11-29 08:45:10 [__main__] [INFO] [wechat_auto_bot_em.py:189]  
+正在添加监听: 学恩
+2025-11-29 08:45:10 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 08:45:10 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:45:10 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有0个子项
+2025-11-29 08:45:10 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到0个会话
+2025-11-29 08:45:10 [wxauto] [DEBUG] [sessionbox.py:193]  [DEBUG] 会话列表中未找到'学恩'，需要搜索
+2025-11-29 08:45:20 [__main__] [ERROR] [wechat_auto_bot_em.py:202]    ❌ 添加监听对象 学恩 失败: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+2025-11-29 08:45:20 [__main__] [ERROR] [wechat_auto_bot_em.py:204]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wechat_auto_bot_em.py", line 191, in start_listening
+    result = self.wx.AddListenChat(contact, self.message_callback)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\utils\lock.py", line 19, in lock_wrapper
+    return func(*args, **kwargs)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 619, in AddListenChat
+    subwin = self._api.open_separate_window(nickname)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\main.py", line 573, in open_separate_window
+    if nickname := self._session_api.switch_chat(keywords):
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 196, in switch_chat
+    search_result = self.search(keywords, force, force_wait)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 166, in search
+    return [SearchResultElement(i) for i in search_result.GetChildren()]
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6171, in GetChildren
+    child = self.GetFirstChildControl()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6063, in GetFirstChildControl
+    ele = _AutomationClient.instance().ViewWalker.GetFirstChildElement(self.Element)
+                                                                       ^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 5992, in Element
+    self.Refind(maxSearchSeconds=TIME_OUT_SECOND, searchIntervalSeconds=self.searchInterval)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6302, in Refind
+    raise LookupError('Find Control Timeout: ' + self.GetSearchPropertiesStr())
+LookupError: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+
+2025-11-29 08:45:20 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+==============================
+2025-11-29 08:45:20 [__main__] [INFO] [wechat_auto_bot_em.py:207]  监听添加完成：成功 0/1, 失败 1
+2025-11-29 08:45:20 [__main__] [INFO] [wechat_auto_bot_em.py:208]  ==============================
+2025-11-29 08:45:20 [__main__] [ERROR] [wechat_auto_bot_em.py:211]  ❌ 没有成功添加任何监听对象
+2025-11-29 08:45:33 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 08:45:33 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 08:45:33 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 08:45:35 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:327]  微信机器人启动中...
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:179]  ==============================
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:233]  消息监听线程已启动
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:180]  开始添加监听对象
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:181]  监听列表: ['学恩']
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:182]  ==============================
+2025-11-29 08:45:35 [__main__] [INFO] [wechat_auto_bot_em.py:189]  
+正在添加监听: 学恩
+2025-11-29 08:45:35 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 08:45:35 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:45:35 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有0个子项
+2025-11-29 08:45:35 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到0个会话
+2025-11-29 08:45:35 [wxauto] [DEBUG] [sessionbox.py:193]  [DEBUG] 会话列表中未找到'学恩'，需要搜索
+2025-11-29 08:45:45 [__main__] [ERROR] [wechat_auto_bot_em.py:202]    ❌ 添加监听对象 学恩 失败: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+2025-11-29 08:45:45 [__main__] [ERROR] [wechat_auto_bot_em.py:204]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wechat_auto_bot_em.py", line 191, in start_listening
+    result = self.wx.AddListenChat(contact, self.message_callback)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\utils\lock.py", line 19, in lock_wrapper
+    return func(*args, **kwargs)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 619, in AddListenChat
+    subwin = self._api.open_separate_window(nickname)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\main.py", line 573, in open_separate_window
+    if nickname := self._session_api.switch_chat(keywords):
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 196, in switch_chat
+    search_result = self.search(keywords, force, force_wait)
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\sessionbox.py", line 166, in search
+    return [SearchResultElement(i) for i in search_result.GetChildren()]
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6171, in GetChildren
+    child = self.GetFirstChildControl()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6063, in GetFirstChildControl
+    ele = _AutomationClient.instance().ViewWalker.GetFirstChildElement(self.Element)
+                                                                       ^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 5992, in Element
+    self.Refind(maxSearchSeconds=TIME_OUT_SECOND, searchIntervalSeconds=self.searchInterval)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6302, in Refind
+    raise LookupError('Find Control Timeout: ' + self.GetSearchPropertiesStr())
+LookupError: Find Control Timeout: {RegexName: '.*?IDS_FAV_SEARCH_RESULT.*?', ControlType: ListControl}
+
+2025-11-29 08:45:46 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+==============================
+2025-11-29 08:45:46 [__main__] [INFO] [wechat_auto_bot_em.py:207]  监听添加完成：成功 0/1, 失败 1
+2025-11-29 08:45:46 [__main__] [INFO] [wechat_auto_bot_em.py:208]  ==============================
+2025-11-29 08:45:46 [__main__] [ERROR] [wechat_auto_bot_em.py:211]  ❌ 没有成功添加任何监听对象
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 08:47:42 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:327]  微信机器人启动中...
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:179]  ==============================
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:233]  消息监听线程已启动
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:180]  开始添加监听对象
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:181]  监听列表: ['学恩']
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:182]  ==============================
+2025-11-29 08:47:42 [__main__] [INFO] [wechat_auto_bot_em.py:189]  
+正在添加监听: 学恩
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有1个子项
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到1个会话
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-29 08:47:42 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-29 08:47:43 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有1个子项
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-29 08:47:43 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-29 08:47:44 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-29 08:47:45 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-29 08:47:45 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-29 08:47:45 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-29 08:47:46 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-29 08:47:46 [__main__] [INFO] [wechat_auto_bot_em.py:195]    ✅ 成功添加监听对象: 学恩
+2025-11-29 08:47:46 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+==============================
+2025-11-29 08:47:46 [__main__] [INFO] [wechat_auto_bot_em.py:207]  监听添加完成：成功 1/1, 失败 0
+2025-11-29 08:47:46 [__main__] [INFO] [wechat_auto_bot_em.py:208]  ==============================
+2025-11-29 08:47:46 [__main__] [INFO] [wechat_auto_bot_em.py:214]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-29 08:49:29 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 08:49
+2025-11-29 08:49:29 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01162808604 需启用 
+2025-11-29 08:49:29 [__main__] [INFO] [wechat_auto_bot_em.py:148]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-29 08:49:29 [__main__] [INFO] [wechat_auto_bot_em.py:144]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01162808604 需启用 ...
+2025-11-29 08:49:29 [__main__] [INFO] [wechat_auto_bot_em.py:258]  [物料处理] 收到来自 学恩 的物料编码: 01162808604 需启用 
+2025-11-29 08:49:29 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-29 08:49:29 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-29 08:49:29 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['01162808604']]
+2025-11-29 08:49:29 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-29 08:49:30 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-29 08:49:30 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-29 08:49:30 [__main__] [INFO] [wechat_auto_bot_em.py:266]  [物料处理] 处理成功: 1 条记录
+2025-11-29 08:49:30 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 
+2025-11-29 08:49:31 [__main__] [INFO] [wechat_auto_bot_em.py:173]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启...
+2025-11-29 08:49:32 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 
+2025-11-29 08:49:32 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-29 08:49:32 [__main__] [INFO] [wechat_auto_bot_em.py:144]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启...
+2025-11-29 15:19:25 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:19
+2025-11-29 15:19:25 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 文件
+meta-prompt.txt
+2.9K
+2025-11-29 15:19:25 [__main__] [INFO] [wechat_auto_bot_em.py:148]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-29 15:19:25 [__main__] [INFO] [wechat_auto_bot_em.py:148]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-11-29 15:21:44 [wxauto] [DEBUG] [wx.py:516]  [base other]获取到新消息：学恩 - 文件
+进度: 0%
+meta-prompt.txt
+接收中
+2025-11-29 15:21:44 [__main__] [INFO] [wechat_auto_bot_em.py:148]  [收到消息] 来自 学恩, 发送者: base, 类型: other
+2025-11-29 15:29:55 [wxauto] [DEBUG] [wx.py:95]  监听消息失败：Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 89, in _listener_listen
+    self._get_listen_messages()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 514, in _get_listen_messages
+    msgs = chat.GetNewMessage()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 331, in GetNewMessage
+    return self._api.get_new_msgs()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\main.py", line 234, in get_new_msgs
+    return chatbox.get_new_msgs()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 450, in get_new_msgs
+    or now_msg_ids[-1] == self.used_msg_ids[-1] # 当前最后一条消息id和上次一样
+                          ~~~~~~~~~~~~~~~~~^^^^
+IndexError: tuple index out of range
+
+2025-11-29 15:31:02 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-29 15:31:02 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-29 15:31:02 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-29 15:31:05 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:327]  微信机器人启动中...
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:179]  ==============================
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:233]  消息监听线程已启动
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:180]  开始添加监听对象
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:181]  监听列表: ['学恩']
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:182]  ==============================
+2025-11-29 15:31:05 [__main__] [INFO] [wechat_auto_bot_em.py:189]  
+正在添加监听: 学恩
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] meta-prompt.txt 15:19
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 2条未读 致11死2伤，昆明火车站事故一52岁遇难者：刚到岗几天就出事，特别喜欢拍AI视频 14:42
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-29 15:31:05 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-29 15:31:05 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [文件] meta-prompt.txt 15:19
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 2条未读 致11死2伤，昆明火车站事故一52岁遇难者：刚到岗几天就出事，特别喜欢拍AI视频 14:42
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-29 15:31:06 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-29 15:31:07 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-29 15:31:07 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-29 15:31:07 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-29 15:31:08 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-29 15:31:08 [__main__] [INFO] [wechat_auto_bot_em.py:195]    ✅ 成功添加监听对象: 学恩
+2025-11-29 15:31:08 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+==============================
+2025-11-29 15:31:08 [__main__] [INFO] [wechat_auto_bot_em.py:207]  监听添加完成：成功 1/1, 失败 0
+2025-11-29 15:31:08 [__main__] [INFO] [wechat_auto_bot_em.py:208]  ==============================
+2025-11-29 15:31:08 [__main__] [INFO] [wechat_auto_bot_em.py:214]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 09:09:09 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 09:09
+2025-11-30 09:09:09 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到]9700092 
+2025-11-30 09:09:09 [__main__] [INFO] [wechat_auto_bot_em.py:148]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-30 09:09:09 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 09:09:09 [__main__] [INFO] [wechat_auto_bot_em.py:144]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到]9700092 ...
+2025-11-30 09:09:39 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 09:09:39 [__main__] [INFO] [wechat_auto_bot_em.py:144]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 09:09:39 [__main__] [INFO] [wechat_auto_bot_em.py:258]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 09:09:39 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 09:09:40 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 09:09:40 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 09:09:41 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 09:09:41 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 09:09:41 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 09:09:41 [__main__] [INFO] [wechat_auto_bot_em.py:266]  [物料处理] 处理成功: 1 条记录
+2025-11-30 09:09:41 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 09:09:42 [__main__] [INFO] [wechat_auto_bot_em.py:173]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 09:09:43 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 09:09:43 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 09:09:43 [__main__] [INFO] [wechat_auto_bot_em.py:144]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...

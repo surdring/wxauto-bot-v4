@@ -1,0 +1,1112 @@
+2025-11-09 16:17:13 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-09 16:17:13 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-09 16:17:13 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-09 16:17:16 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:81]  ✅ 微信客户端初始化成功，当前登录：微信
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:107]  ✅ 成功加载 config.toml 配置
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:288]  
+============================================================
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:289]  开始添加监听对象
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:290]  ============================================================
+2025-11-09 16:17:16 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: longden, exact=False, double_click=False
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden 1条未读 学恩: 测试消息：别人的消息 16:15
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:15
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan yongan 星期五
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:17:16 [wxauto] [DEBUG] [main.py:574]  longden 切换到聊天窗口: longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden 学恩: 测试消息：别人的消息 16:15
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:15
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan yongan 星期五
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: longden
+2025-11-09 16:17:16 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:17:17 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: longden
+2025-11-09 16:17:17 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：longden
+2025-11-09 16:17:18 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:17:18 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:17:18 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: longden
+2025-11-09 16:17:18 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: longden
+2025-11-09 16:17:18 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: tongren, exact=False, double_click=False
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden 学恩: 测试消息：别人的消息 16:15
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:15
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan yongan 星期五
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] longden
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:17:18 [wxauto] [DEBUG] [main.py:574]  tongren 切换到聊天窗口: tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden 学恩: 测试消息：别人的消息 16:15
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:15
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan yongan 星期五
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: tongren
+2025-11-09 16:17:18 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:17:20 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: tongren
+2025-11-09 16:17:20 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：tongren
+2025-11-09 16:17:20 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:17:20 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: tongren
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: tongren
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:315]  
+============================================================
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:316]  监听添加完成：成功 2/2, 失败 0
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:317]  ============================================================
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:327]  ✅ T021: 多对象监听测试 - 已启动（2个对象）
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:329]  
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:330]  监听服务已启动！
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:331]  🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:332]  
+📝 测试说明：
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:333]  1. 向监听对象发送消息，观察callback是否触发
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:334]  2. 发送 '!test' 测试自动回复功能
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:335]  3. 发送 '!count' 查看消息统计
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:336]  4. 发送 '!stop' 停止监听
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:337]  5. 或按 Ctrl+C 停止测试
+2025-11-09 16:17:20 [__main__] [INFO] [test_phase4_listen_full.py:338]  
+等待消息中...
+
+2025-11-09 16:17:30 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:17:30 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：自己的消息 
+2025-11-09 16:17:30 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:17:30 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:17:30 [wxauto] [ERROR] [chatbox.py:487]  ❌ [DEBUG] 解析消息时出错: 'ChatBox' object has no attribute 'BoundingRectangle'
+2025-11-09 16:17:30 [wxauto] [ERROR] [chatbox.py:489]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 480, in get_new_msgs
+    parse_msg(msg_control, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\msgs\msg.py", line 83, in parse_msg
+    parent_rect = parent.BoundingRectangle if parent else None
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatBox' object has no attribute 'BoundingRectangle'
+
+2025-11-09 16:17:30 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 0
+2025-11-09 16:17:30 [wxauto] [WARNING] [chatbox.py:502]  ⚠️ [get_new_msgs] 有 1 个新控件，但解析后为空！
+2025-11-09 16:17:45 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:17:45 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：别人的消息 
+2025-11-09 16:17:45 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:17:45 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:17:45 [wxauto] [ERROR] [chatbox.py:487]  ❌ [DEBUG] 解析消息时出错: 'ChatBox' object has no attribute 'BoundingRectangle'
+2025-11-09 16:17:45 [wxauto] [ERROR] [chatbox.py:489]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 480, in get_new_msgs
+    parse_msg(msg_control, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\msgs\msg.py", line 83, in parse_msg
+    parent_rect = parent.BoundingRectangle if parent else None
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatBox' object has no attribute 'BoundingRectangle'
+
+2025-11-09 16:17:45 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 0
+2025-11-09 16:17:45 [wxauto] [WARNING] [chatbox.py:502]  ⚠️ [get_new_msgs] 有 1 个新控件，但解析后为空！
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name="学恩"邀请"露西"加入了群聊
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatItemView, Name="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content="学恩"邀请"露西"加入了群聊
+2025-11-09 16:19:55 [wxauto] [INFO] [chatbox.py:498]     [1] Type=base, Content="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 16:19:55 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：longden - "学恩"邀请"露西"加入了群聊
+2025-11-09 16:19:55 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：longden - "露西"与群里其他人都不是朋友关系，请注意隐私安全
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第1次
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("学恩"邀请"露...) at 0x2384914bcb0>
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"学恩"邀请"露西"加入了群聊'
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("露西"与群里其...) at 0x23849405bd0>
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"露西"与群里其他人都不是朋友关系，请注意隐私安全'
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "学恩"邀请"露西"加入了群聊...
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "露西"与群里其他人都不是朋友关系，请注意隐私安全...
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 16:19:55 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name="学恩"邀请"露西"加入了群聊
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatItemView, Name="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content="学恩"邀请"露西"加入了群聊
+2025-11-09 16:20:21 [wxauto] [INFO] [chatbox.py:498]     [1] Type=base, Content="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 16:20:21 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：tongren - "学恩"邀请"露西"加入了群聊
+2025-11-09 16:20:21 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：tongren - "露西"与群里其他人都不是朋友关系，请注意隐私安全
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("学恩"邀请"露...) at 0x23849405bd0>
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("露西"与群里其...) at 0x23849405d10>
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"学恩"邀请"露西"加入了群聊'
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"露西"与群里其他人都不是朋友关系，请注意隐私安全'
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "学恩"邀请"露西"加入了群聊...
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "露西"与群里其他人都不是朋友关系，请注意隐私安全...
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:20:21 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:345]  
+接收到中断信号（Ctrl+C）
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:356]  
+============================================================
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:357]  正在停止监听服务...
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:358]  ============================================================
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: longden
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: longden
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: tongren
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: tongren
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:375]  
+============================================================
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:376]  监听统计：
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:378]    总消息数: 4
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:380]      - longden: 2 条
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:380]      - tongren: 2 条
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:381]  ============================================================
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:383]  
+✅ 监听服务已停止
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:394]  
+============================================================
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:395]  Phase 4 监听功能测试结束
+2025-11-09 16:21:02 [__main__] [INFO] [test_phase4_listen_full.py:396]  ============================================================
+2025-11-09 16:21:37 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-09 16:21:37 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-09 16:21:38 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-09 16:21:40 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:81]  ✅ 微信客户端初始化成功，当前登录：微信
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:107]  ✅ 成功加载 config.toml 配置
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:288]  
+============================================================
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:289]  开始添加监听对象
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:290]  ============================================================
+2025-11-09 16:21:40 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: longden, exact=False, double_click=False
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:20
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden 1条未读 "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:21:40 [wxauto] [DEBUG] [main.py:574]  longden 切换到聊天窗口: longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:20
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: longden
+2025-11-09 16:21:40 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:21:41 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: longden
+2025-11-09 16:21:41 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：longden
+2025-11-09 16:21:42 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:21:42 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:21:42 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: longden
+2025-11-09 16:21:42 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: longden
+2025-11-09 16:21:42 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: tongren, exact=False, double_click=False
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:20
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:21:42 [wxauto] [DEBUG] [main.py:574]  tongren 切换到聊天窗口: tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:20
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: tongren
+2025-11-09 16:21:42 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:21:44 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: tongren
+2025-11-09 16:21:44 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：tongren
+2025-11-09 16:21:44 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:21:44 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: tongren
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: tongren
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:315]  
+============================================================
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:316]  监听添加完成：成功 2/2, 失败 0
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:317]  ============================================================
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:327]  ✅ T021: 多对象监听测试 - 已启动（2个对象）
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:329]  
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:330]  监听服务已启动！
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:331]  🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:332]  
+📝 测试说明：
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:333]  1. 向监听对象发送消息，观察callback是否触发
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:334]  2. 发送 '!test' 测试自动回复功能
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:335]  3. 发送 '!count' 查看消息统计
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:336]  4. 发送 '!stop' 停止监听
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:337]  5. 或按 Ctrl+C 停止测试
+2025-11-09 16:21:44 [__main__] [INFO] [test_phase4_listen_full.py:338]  
+等待消息中...
+
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name=16:21
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：自己的消息 
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:21:56 [wxauto] [ERROR] [chatbox.py:487]  ❌ [DEBUG] 解析消息时出错: name 'SelfTextMessage' is not defined
+2025-11-09 16:21:56 [wxauto] [ERROR] [chatbox.py:489]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 480, in get_new_msgs
+    parse_msg(msg_control, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\msgs\msg.py", line 97, in parse_msg
+    return SelfTextMessage(control, parent)
+           ^^^^^^^^^^^^^^^
+NameError: name 'SelfTextMessage' is not defined. Did you mean: 'SelfMessage'?
+
+2025-11-09 16:21:56 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 0
+2025-11-09 16:21:56 [wxauto] [WARNING] [chatbox.py:502]  ⚠️ [get_new_msgs] 有 2 个新控件，但解析后为空！
+2025-11-09 16:22:24 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:22:24 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：别人的消息 
+2025-11-09 16:22:24 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:22:24 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:22:24 [wxauto] [ERROR] [chatbox.py:487]  ❌ [DEBUG] 解析消息时出错: name 'SelfTextMessage' is not defined
+2025-11-09 16:22:24 [wxauto] [ERROR] [chatbox.py:489]  Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 480, in get_new_msgs
+    parse_msg(msg_control, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\msgs\msg.py", line 97, in parse_msg
+    return SelfTextMessage(control, parent)
+           ^^^^^^^^^^^^^^^
+NameError: name 'SelfTextMessage' is not defined. Did you mean: 'SelfMessage'?
+
+2025-11-09 16:22:24 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 0
+2025-11-09 16:22:24 [wxauto] [WARNING] [chatbox.py:502]  ⚠️ [get_new_msgs] 有 1 个新控件，但解析后为空！
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:345]  
+接收到中断信号（Ctrl+C）
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:356]  
+============================================================
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:357]  正在停止监听服务...
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:358]  ============================================================
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: longden
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: longden
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: tongren
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: tongren
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:375]  
+============================================================
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:376]  监听统计：
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:378]    总消息数: 0
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:380]      - longden: 0 条
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:380]      - tongren: 0 条
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:381]  ============================================================
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:383]  
+✅ 监听服务已停止
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:394]  
+============================================================
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:395]  Phase 4 监听功能测试结束
+2025-11-09 16:23:46 [__main__] [INFO] [test_phase4_listen_full.py:396]  ============================================================
+2025-11-09 16:23:49 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-09 16:23:49 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-09 16:23:49 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-09 16:23:53 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:81]  ✅ 微信客户端初始化成功，当前登录：微信
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:107]  ✅ 成功加载 config.toml 配置
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:288]  
+============================================================
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:289]  开始添加监听对象
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:290]  ============================================================
+2025-11-09 16:23:53 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: longden
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: longden, exact=False, double_click=False
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] longden
+2025-11-09 16:23:53 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: longden
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:23:54 [wxauto] [DEBUG] [main.py:574]  longden 切换到聊天窗口: longden
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: longden
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: longden
+2025-11-09 16:23:54 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: longden
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：longden
+2025-11-09 16:23:55 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:23:55 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:23:55 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: longden
+2025-11-09 16:23:55 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: longden
+2025-11-09 16:23:55 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: tongren
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: tongren, exact=False, double_click=False
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:23:55 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: tongren
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:23:56 [wxauto] [DEBUG] [main.py:574]  tongren 切换到聊天窗口: tongren
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: tongren
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: tongren
+2025-11-09 16:23:56 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:23:57 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: tongren
+2025-11-09 16:23:57 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：tongren
+2025-11-09 16:23:58 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:23:58 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: tongren
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: tongren
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:315]  
+============================================================
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:316]  监听添加完成：成功 2/2, 失败 0
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:317]  ============================================================
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:327]  ✅ T021: 多对象监听测试 - 已启动（2个对象）
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:329]  
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:330]  监听服务已启动！
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:331]  🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:332]  
+📝 测试说明：
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:333]  1. 向监听对象发送消息，观察callback是否触发
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:334]  2. 发送 '!test' 测试自动回复功能
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:335]  3. 发送 '!count' 查看消息统计
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:336]  4. 发送 '!stop' 停止监听
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:337]  5. 或按 Ctrl+C 停止测试
+2025-11-09 16:23:58 [__main__] [INFO] [test_phase4_listen_full.py:338]  
+等待消息中...
+
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:345]  
+接收到中断信号（Ctrl+C）
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:356]  
+============================================================
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:357]  正在停止监听服务...
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:358]  ============================================================
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: longden
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: longden
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: tongren
+2025-11-09 16:24:04 [wxauto] [DEBUG] [wx.py:95]  监听消息失败：Traceback (most recent call last):
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 89, in _listener_listen
+    self._get_listen_messages()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 514, in _get_listen_messages
+    msgs = chat.GetNewMessage()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 327, in GetNewMessage
+    if (_last_chat := self.ChatInfo().get('chat_name')) != self._last_chat:
+                      ~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\wx.py", line 177, in ChatInfo
+    return self._api._chat_api.get_info()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\ui\chatbox.py", line 175, in get_info
+    for chat_name_control, depth in walk:
+                                    ^^^^
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 8153, in WalkControl
+    child = lastControl.GetFirstChildControl()
+  File "D:\develop\python\小龙\wxauto-bot-v4\wxauto\wxauto\uia\uiautomation.py", line 6063, in GetFirstChildControl
+    ele = _AutomationClient.instance().ViewWalker.GetFirstChildElement(self.Element)
+_ctypes.COMError: (-2147220991, '事件无法调用任何订户', (None, None, None, 0, None))
+
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:368]    ✅ 成功移除监听: tongren
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:375]  
+============================================================
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:376]  监听统计：
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:378]    总消息数: 0
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:380]      - longden: 0 条
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:380]      - tongren: 0 条
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:381]  ============================================================
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:383]  
+✅ 监听服务已停止
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:394]  
+============================================================
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:395]  Phase 4 监听功能测试结束
+2025-11-09 16:24:04 [__main__] [INFO] [test_phase4_listen_full.py:396]  ============================================================
+2025-11-09 16:24:50 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-09 16:24:50 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-09 16:24:50 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-09 16:24:52 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:81]  ✅ 微信客户端初始化成功，当前登录：微信
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:107]  ✅ 成功加载 config.toml 配置
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:288]  
+============================================================
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:289]  开始添加监听对象
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:290]  ============================================================
+2025-11-09 16:24:52 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: longden
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: longden, exact=False, double_click=False
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] longden
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: longden
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:24:52 [wxauto] [DEBUG] [main.py:574]  longden 切换到聊天窗口: longden
+2025-11-09 16:24:52 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: longden
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: longden
+2025-11-09 16:24:53 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: longden
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：longden
+2025-11-09 16:24:54 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:24:54 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:24:54 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: longden
+2025-11-09 16:24:54 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: longden
+2025-11-09 16:24:54 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: tongren
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: tongren, exact=False, double_click=False
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] tongren
+2025-11-09 16:24:54 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: tongren
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:24:55 [wxauto] [DEBUG] [main.py:574]  tongren 切换到聊天窗口: tongren
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: tongren
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 露西: 测试消息：别人的消息 16:22
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 1条未读 测试新 13:52消息免打扰 
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: tongren
+2025-11-09 16:24:55 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:24:56 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: tongren
+2025-11-09 16:24:56 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：tongren
+2025-11-09 16:24:56 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:24:56 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: tongren
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: tongren
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:315]  
+============================================================
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:316]  监听添加完成：成功 2/2, 失败 0
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:317]  ============================================================
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:327]  ✅ T021: 多对象监听测试 - 已启动（2个对象）
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:329]  
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:330]  监听服务已启动！
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:331]  🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:332]  
+📝 测试说明：
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:333]  1. 向监听对象发送消息，观察callback是否触发
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:334]  2. 发送 '!test' 测试自动回复功能
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:335]  3. 发送 '!count' 查看消息统计
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:336]  4. 发送 '!stop' 停止监听
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:337]  5. 或按 Ctrl+C 停止测试
+2025-11-09 16:24:56 [__main__] [INFO] [test_phase4_listen_full.py:338]  
+等待消息中...
+
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：别人的消息 
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 1
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 1
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 1 条消息
+2025-11-09 16:25:19 [wxauto] [INFO] [chatbox.py:498]     [0] Type=text, Content=测试消息：别人的消息 
+2025-11-09 16:25:19 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 测试消息：别人的消息 
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第1次
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(测试消息：别人的...) at 0x238e84cbcb0>
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '测试消息：别人的消息 '
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 测试消息：别人的消息 ...
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 16:25:19 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试消息：自己的消息 
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 1
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 1
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 1 条消息
+2025-11-09 16:25:32 [wxauto] [INFO] [chatbox.py:498]     [0] Type=text, Content=测试消息：自己的消息 
+2025-11-09 16:25:32 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 测试消息：自己的消息 
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(测试消息：自己的...) at 0x238e8775bd0>
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '测试消息：自己的消息 '
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 测试消息：自己的消息 ...
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 16:25:32 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:345]  
+接收到中断信号（Ctrl+C）
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:356]  
+============================================================
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:357]  正在停止监听服务...
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:358]  ============================================================
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: longden
+2025-11-09 16:34:32 [__main__] [ERROR] [test_phase4_listen_full.py:370]    ❌ 移除监听失败: longden
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: tongren
+2025-11-09 16:34:32 [__main__] [ERROR] [test_phase4_listen_full.py:370]    ❌ 移除监听失败: tongren
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:375]  
+============================================================
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:376]  监听统计：
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:378]    总消息数: 2
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:380]      - longden: 0 条
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:380]      - tongren: 2 条
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:381]  ============================================================
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:383]  
+✅ 监听服务已停止
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:394]  
+============================================================
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:395]  Phase 4 监听功能测试结束
+2025-11-09 16:34:32 [__main__] [INFO] [test_phase4_listen_full.py:396]  ============================================================
+2025-11-09 16:55:44 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-09 16:55:44 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-09 16:55:45 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-09 16:55:47 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:81]  ✅ 微信客户端初始化成功，当前登录：微信
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:107]  ✅ 成功加载 config.toml 配置
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:288]  
+============================================================
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:289]  开始添加监听对象
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:290]  ============================================================
+2025-11-09 16:55:47 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: longden, exact=False, double_click=False
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:25
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 测试新 13:52消息免打扰 
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] tongren
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:55:47 [wxauto] [DEBUG] [main.py:574]  longden 切换到聊天窗口: longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:25
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 测试新 13:52消息免打扰 
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: longden
+2025-11-09 16:55:47 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-09 16:55:48 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: longden
+2025-11-09 16:55:48 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：longden
+2025-11-09 16:55:49 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:55:49 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:55:49 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: longden
+2025-11-09 16:55:49 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: longden
+2025-11-09 16:55:49 [__main__] [INFO] [test_phase4_listen_full.py:298]  
+正在添加监听: tongren
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: tongren, exact=False, double_click=False
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有7个子项
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手 [T011] 流程测试3 - 14:32:36 14:32
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren 测试消息：自己的消息 16:25
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan "露西"与群里其他人都不是朋友关系，请注意隐私安全 16:19
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 测试新 13:52消息免打扰 
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 服务号 1条未读 饿了么本地生活: 【必得】18.8元外卖红包，点外卖得最高10元现金 昨天 09:49
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到7个会话
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] tongren
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: tongren
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-09 16:55:49 [wxauto] [DEBUG] [main.py:574]  tongren 切换到聊天窗口: tongren
+2025-11-09 16:55:49 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: tongren
+2025-11-09 16:55:50 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: tongren
+2025-11-09 16:55:50 [wxauto] [DEBUG] [sessionbox.py:285]  独立窗口已打开：tongren
+2025-11-09 16:55:50 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-09 16:55:50 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:303]    ✅ 成功添加监听对象: tongren
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:304]    返回对象: tongren
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:315]  
+============================================================
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:316]  监听添加完成：成功 2/2, 失败 0
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:317]  ============================================================
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:327]  ✅ T021: 多对象监听测试 - 已启动（2个对象）
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:329]  
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:330]  监听服务已启动！
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:331]  🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:332]  
+📝 测试说明：
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:333]  1. 向监听对象发送消息，观察callback是否触发
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:334]  2. 发送 '!test' 测试自动回复功能
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:335]  3. 发送 '!count' 查看消息统计
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:336]  4. 发送 '!stop' 停止监听
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:337]  5. 或按 Ctrl+C 停止测试
+2025-11-09 16:55:50 [__main__] [INFO] [test_phase4_listen_full.py:338]  
+等待消息中...
+
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name=16:56
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=你好 
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:56:11 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=140, right=738, center=439.0
+2025-11-09 16:56:11 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=439.0, 判断结果: Self(右侧)
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content=16:56
+2025-11-09 16:56:11 [wxauto] [INFO] [chatbox.py:498]     [1] Type=text, Content=你好 
+2025-11-09 16:56:11 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：tongren - 16:56
+2025-11-09 16:56:11 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 你好 
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第1次
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage(16:56) at 0x21376babcb0>
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '16:56'
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(你好) at 0x21376babe00>
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '你好 '
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: 16:56...
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 你好 ...
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 16:56:11 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=测试 
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 16:56:25 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=140, right=738, center=439.0
+2025-11-09 16:56:25 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=439.0, 判断结果: Self(右侧)
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 1
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 1
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 1 条消息
+2025-11-09 16:56:25 [wxauto] [INFO] [chatbox.py:498]     [0] Type=text, Content=测试 
+2025-11-09 16:56:25 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 测试 
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第3次
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(测试) at 0x21376e35e50>
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '测试 '
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 测试 ...
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 16:56:25 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 4 个新消息控件
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=盒 
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatItemView, Name=16:04
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:472]     [2] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=这是别人的信息 
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=140, right=738, center=439.0
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=439.0, 判断结果: Self(右侧)
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=140, right=738, center=439.0
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=439.0, 判断结果: Self(右侧)
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=140, right=738, center=439.0
+2025-11-09 17:14:10 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=439.0, 判断结果: Self(右侧)
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 4
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 4
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 4 条消息
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:498]     [0] Type=text, Content=盒 
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:498]     [1] Type=base, Content=16:04
+2025-11-09 17:14:10 [wxauto] [INFO] [chatbox.py:498]     [2] Type=text, Content=这是别人的信息 
+2025-11-09 17:14:10 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：longden - 盒 
+2025-11-09 17:14:10 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：longden - 16:04
+2025-11-09 17:14:10 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：longden - 这是别人的信息 
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：longden - 这是别人的消息 
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第2次
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第3次
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第4次
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第4次
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(盒) at 0x21376e35590>
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage(16:04) at 0x213723a16d0>
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '盒 '
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(这是别人的信息) at 0x21376e35e50>
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '16:04'
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(这是别人的消息) at 0x21376e35bd0>
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '这是别人的信息 '
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '这是别人的消息 '
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 盒 ...
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: 16:04...
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 这是别人的信息 ...
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 这是别人的消息 ...
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:10 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name="学恩"邀请"露西"加入了群聊
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatItemView, Name="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content="学恩"邀请"露西"加入了群聊
+2025-11-09 17:14:13 [wxauto] [INFO] [chatbox.py:498]     [1] Type=base, Content="露西"与群里其他人都不是朋友关系，请注
+2025-11-09 17:14:13 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：longden - "学恩"邀请"露西"加入了群聊
+2025-11-09 17:14:13 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：longden - "露西"与群里其他人都不是朋友关系，请注意隐私安全
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第6次
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第6次
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: longden
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("学恩"邀请"露...) at 0x213723a16d0>
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage("露西"与群里其...) at 0x21376e35bd0>
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"学恩"邀请"露西"加入了群聊'
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '"露西"与群里其他人都不是朋友关系，请注意隐私安全'
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "学恩"邀请"露西"加入了群聊...
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: "露西"与群里其他人都不是朋友关系，请注意隐私安全...
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-09 17:14:13 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name=08:56
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=鱼 
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-10 08:56:45 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=212, right=810, center=511.0
+2025-11-10 08:56:45 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=511.0, 判断结果: Self(右侧)
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content=08:56
+2025-11-10 08:56:45 [wxauto] [INFO] [chatbox.py:498]     [1] Type=text, Content=鱼 
+2025-11-10 08:56:45 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：tongren - 08:56
+2025-11-10 08:56:45 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 鱼 
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第5次
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第5次
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage(08:56) at 0x213723a16d0>
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(鱼) at 0x21376e36210>
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '08:56'
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '鱼 '
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: 08:56...
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 鱼 ...
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 08:56:45 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 1 个新消息控件
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=鱼 
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-10 08:59:56 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=212, right=810, center=511.0
+2025-11-10 08:59:56 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=511.0, 判断结果: Self(右侧)
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 1
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 1
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 1 条消息
+2025-11-10 08:59:56 [wxauto] [INFO] [chatbox.py:498]     [0] Type=text, Content=鱼 
+2025-11-10 08:59:56 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 鱼 
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第6次
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(鱼) at 0x21376e36210>
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '鱼 '
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 鱼 ...
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-10 08:59:56 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:470]  [get_new_msgs] 检测到 2 个新消息控件
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:472]     [0] Type=ListItemControl, Class=mmui::ChatItemView, Name=09:03
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:472]     [1] Type=ListItemControl, Class=mmui::ChatTextItemView, Name=鱼 
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:474]  🔍 [DEBUG-1] 准备执行 MiddleClick
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:476]  🔍 [DEBUG-2] MiddleClick 完成，准备解析消息
+2025-11-10 09:03:48 [wxauto] [INFO] [msg.py:94]  🔍 [位置判断] msg_rect: left=212, right=810, center=511.0
+2025-11-10 09:03:48 [wxauto] [INFO] [msg.py:95]  🔍 [位置判断] parent_mid=511.0, 判断结果: Self(右侧)
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:485]  🔍 [DEBUG-3] 解析完成，parsed_msgs 长度 = 2
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:493]  🔍 [get_new_msgs] 解析结果: parsed_msgs 长度 = 2
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:495]  ✅ [get_new_msgs] 解析出 2 条消息
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:498]     [0] Type=base, Content=09:03
+2025-11-10 09:03:48 [wxauto] [INFO] [chatbox.py:498]     [1] Type=text, Content=鱼 
+2025-11-10 09:03:48 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：tongren - 09:03
+2025-11-10 09:03:48 [wxauto] [DEBUG] [wx.py:516]  [self text]获取到新消息：tongren - 鱼 
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:133]  ────────────────────────────────────────────────────────────
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第8次
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:134]  [✅ callback触发] 第8次
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:135]    来自: tongren
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: system
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:136]    发送者: self
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: base
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:137]    消息类型: text
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: time
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:138]    消息属性: self
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - TimeMessage(09:03) at 0x213723a16d0>
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:141]    [调试] msg对象: <wxauto - SelfTextMessage(鱼) at 0x21376e35bd0>
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '09:03'
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:142]    [调试] content属性: '鱼 '
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: base
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:143]    [调试] msg.type: text
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', 'attr', 'chat_info', 'content', 'control', 'get_all_text', 'hash', 'hash_text', 'id', 'info', 'message_type_name', 'parent', 'roll_into_view', 'root', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'time', 'type']
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:144]    [调试] msg所有属性: ['__annotations__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_get_hash', '_lang', '_open_profile', '_xbias', 'attr', 'capture', 'chat_info', 'click', 'content', 'control', 'delete', 'download_head_image', 'forward', 'get_all_text', 'hash', 'hash_text', 'head_control', 'id', 'info', 'message_type_name', 'multi_select', 'parent', 'quote', 'reply', 'right_click', 'roll_into_view', 'root', 'select_option', 'sender', 'sender_remark', 'show_window', 'structure_data', 'sub_control_pointer', 'tickle', 'type']
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:153]    [其他类型消息] content: 09:03...
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:147]    内容: 鱼 ...
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: base, 发送者: system
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:156]    [判断] 消息类型: text, 发送者: self
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: False
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:167]    [判断] 是否为自己的消息: True
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 09:03:48 [__main__] [INFO] [test_phase4_listen_full.py:208]  ────────────────────────────────────────────────────────────
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:345]  
+接收到中断信号（Ctrl+C）
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:356]  
+============================================================
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:357]  正在停止监听服务...
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:358]  ============================================================
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: longden
+2025-11-10 09:11:17 [__main__] [ERROR] [test_phase4_listen_full.py:370]    ❌ 移除监听失败: longden
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:365]  正在移除监听: tongren
+2025-11-10 09:11:17 [__main__] [ERROR] [test_phase4_listen_full.py:370]    ❌ 移除监听失败: tongren
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:375]  
+============================================================
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:376]  监听统计：
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:378]    总消息数: 14
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:380]      - longden: 6 条
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:380]      - tongren: 8 条
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:381]  ============================================================
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:383]  
+✅ 监听服务已停止
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:394]  
+============================================================
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:395]  Phase 4 监听功能测试结束
+2025-11-10 09:11:17 [__main__] [INFO] [test_phase4_listen_full.py:396]  ============================================================

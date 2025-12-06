@@ -1,0 +1,590 @@
+2025-11-28 15:02:36 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-28 15:02:36 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-28 15:02:36 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-28 15:02:39 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:58]  微信客户端初始化成功，当前登录：微信
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:319]  微信机器人启动中...
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:171]  ==============================
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:225]  消息监听线程已启动
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:172]  开始添加监听对象
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:173]  监听列表: ['学恩', '起航']
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:174]  ==============================
+2025-11-28 15:02:39 [__main__] [INFO] [wechat_auto_bot_em.py:181]  
+正在添加监听: 学恩
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 腾讯新闻
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 学恩
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 15:02:39 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-28 15:02:39 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-28 15:02:40 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 15:02:41 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-28 15:02:41 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-28 15:02:41 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 15:02:42 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 15:02:42 [__main__] [INFO] [wechat_auto_bot_em.py:187]    ✅ 成功添加监听对象: 学恩
+2025-11-28 15:02:42 [__main__] [INFO] [wechat_auto_bot_em.py:181]  
+正在添加监听: 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 起航, exact=False, double_click=False
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 腾讯新闻
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 学恩
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [3] yongan
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [4] tongren
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [5] longden
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [6] 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 15:02:42 [wxauto] [DEBUG] [main.py:574]  起航 切换到聊天窗口: 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 起航
+2025-11-28 15:02:42 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 15:02:44 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 起航
+2025-11-28 15:02:44 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：起航
+2025-11-28 15:02:44 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 15:02:44 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 15:02:44 [__main__] [INFO] [wechat_auto_bot_em.py:187]    ✅ 成功添加监听对象: 起航
+2025-11-28 15:02:44 [__main__] [INFO] [wechat_auto_bot_em.py:198]  
+==============================
+2025-11-28 15:02:44 [__main__] [INFO] [wechat_auto_bot_em.py:199]  监听添加完成：成功 2/2, 失败 0
+2025-11-28 15:02:44 [__main__] [INFO] [wechat_auto_bot_em.py:200]  ==============================
+2025-11-28 15:02:44 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-28 15:03:16 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:03
+2025-11-28 15:03:16 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:16 [__main__] [INFO] [wechat_auto_bot_em.py:140]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-28 15:03:16 [__main__] [INFO] [wechat_auto_bot_em.py:136]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01162813099 ，01162812642 需启用 ...
+2025-11-28 15:03:16 [__main__] [INFO] [wechat_auto_bot_em.py:250]  [物料处理] 收到来自 学恩 的物料编码: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['01162813099'], ['01162812642']]
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 2
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-28 15:03:16 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 2 行
+2025-11-28 15:03:17 [__main__] [INFO] [wechat_auto_bot_em.py:258]  [物料处理] 处理成功: 2 条记录
+2025-11-28 15:03:17 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:18 [__main__] [INFO] [wechat_auto_bot_em.py:165]  [发送物料处理结果] 已回复给 学恩: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，011628...
+2025-11-28 15:03:19 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:19 [__main__] [INFO] [wechat_auto_bot_em.py:136]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，011628...
+2025-11-28 15:03:19 [__main__] [INFO] [wechat_auto_bot_em.py:250]  [物料处理] 收到来自 学恩 的物料编码: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:19 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:03:19 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:03:19 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['✅物料编码处理成功\n📦处理数量:2条\n📝编码内容:01162813099'], ['01162812642']]
+2025-11-28 15:03:19 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 2
+2025-11-28 15:03:19 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-28 15:03:20 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 2 行
+2025-11-28 15:03:20 [__main__] [INFO] [wechat_auto_bot_em.py:258]  [物料处理] 处理成功: 2 条记录
+2025-11-28 15:03:20 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:21 [__main__] [INFO] [wechat_auto_bot_em.py:165]  [发送物料处理结果] 已回复给 学恩: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: ...
+2025-11-28 15:03:22 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:22 [__main__] [INFO] [wechat_auto_bot_em.py:136]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: ...
+2025-11-28 15:03:22 [__main__] [INFO] [wechat_auto_bot_em.py:250]  [物料处理] 收到来自 学恩 的物料编码: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:22 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:03:22 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:03:22 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['✅物料编码处理成功\n📦处理数量:2条\n📝编码内容:✅物料编码处理成功\n📦处理数量:2条\n📝编码内容:01162813099'], ['01162812642']]
+2025-11-28 15:03:22 [root] [ERROR] [EnableMaterials.py:104]  数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+2025-11-28 15:03:22 [root] [ERROR] [EnableMaterials.py:105]  完整异常信息: DatabaseError(<oracledb.errors._Error object at 0x0000011199269E80>)
+2025-11-28 15:03:22 [__main__] [ERROR] [wechat_auto_bot_em.py:262]  [物料处理] 处理失败: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+2025-11-28 15:03:22 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:23 [__main__] [INFO] [wechat_auto_bot_em.py:165]  [发送物料处理结果] 已回复给 学恩: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: v...
+2025-11-28 15:03:23 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:23 [__main__] [INFO] [wechat_auto_bot_em.py:136]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: v...
+2025-11-28 15:03:24 [__main__] [INFO] [wechat_auto_bot_em.py:250]  [物料处理] 收到来自 学恩 的物料编码: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:24 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:03:24 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:03:24 [root] [INFO] [EnableMaterials.py:59]  准备插入 3 条记录: [['❌物料编码处理失败\n🚫错误信息:数据库错误[代码:12899]:ORA-12899:valuetoolargeforcolumn"DHNC65"."PRE_ENABLE_MATERIAL"."CODE"(actual:101'], ['maximum:100)\n📝编码内容:✅物料编码处理成功\n📦处理数量:2条\n📝编码内容:✅物料编码处理成功\n📦处理数量:2条\n📝编码内容:01162813099'], ['01162812642']]
+2025-11-28 15:03:24 [root] [ERROR] [EnableMaterials.py:104]  数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 133, maximum: 100)
+2025-11-28 15:03:24 [root] [ERROR] [EnableMaterials.py:105]  完整异常信息: DatabaseError(<oracledb.errors._Error object at 0x00000111991EBB10>)
+2025-11-28 15:03:24 [__main__] [ERROR] [wechat_auto_bot_em.py:262]  [物料处理] 处理失败: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 133, maximum: 100)
+2025-11-28 15:03:24 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 133, maximum: 100)
+📝 编码内容: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL"."CODE" (actual: 101, maximum: 100)
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:03:25 [__main__] [INFO] [wechat_auto_bot_em.py:165]  [发送物料处理结果] 已回复给 学恩: ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: v...
+2025-11-28 15:03:26 [__main__] [INFO] [wechat_auto_bot_em.py:231]  程序已安全退出
+2025-11-28 15:11:28 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-28 15:11:28 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-28 15:11:28 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-28 15:11:30 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:328]  微信机器人启动中...
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:180]  ==============================
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:234]  消息监听线程已启动
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:181]  开始添加监听对象
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:182]  监听列表: ['学恩', '起航']
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:183]  ==============================
+2025-11-28 15:11:30 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 学恩
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL".… 15:03
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-28 15:11:30 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 15:11:31 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL".… 15:03
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-28 15:11:31 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 15:11:32 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-28 15:11:33 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-28 15:11:33 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-28 15:11:34 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 15:11:34 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 15:11:34 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 学恩
+2025-11-28 15:11:34 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 起航
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 起航, exact=False, double_click=False
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL".… 15:03
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 文件传输助手
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 腾讯新闻
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [3] yongan
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [4] tongren
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [5] longden
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [6] 起航
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 起航
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 15:11:34 [wxauto] [DEBUG] [main.py:574]  起航 切换到聊天窗口: 起航
+2025-11-28 15:11:34 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 起航
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 ❌ 物料编码处理失败
+🚫 错误信息: 数据库错误 [代码: 12899]: ORA-12899: value too large for column "DHNC65"."PRE_ENABLE_MATERIAL".… 15:03
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 起航
+2025-11-28 15:11:35 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 15:11:36 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 起航
+2025-11-28 15:11:36 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：起航
+2025-11-28 15:11:36 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 15:11:37 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 15:11:37 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 起航
+2025-11-28 15:11:37 [__main__] [INFO] [wechat_auto_bot_em.py:207]  
+==============================
+2025-11-28 15:11:37 [__main__] [INFO] [wechat_auto_bot_em.py:208]  监听添加完成：成功 2/2, 失败 0
+2025-11-28 15:11:37 [__main__] [INFO] [wechat_auto_bot_em.py:209]  ==============================
+2025-11-28 15:11:37 [__main__] [INFO] [wechat_auto_bot_em.py:215]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-28 15:11:46 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:11
+2025-11-28 15:11:46 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01162813099 ，01162812642 需启用 
+2025-11-28 15:11:46 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-28 15:11:46 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01162813099 ，01162812642 需启用 ...
+2025-11-28 15:11:46 [__main__] [INFO] [wechat_auto_bot_em.py:259]  [物料处理] 收到来自 学恩 的物料编码: 01162813099 ，01162812642 需启用 
+2025-11-28 15:11:46 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:11:47 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:11:47 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['01162813099'], ['01162812642']]
+2025-11-28 15:11:47 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 2
+2025-11-28 15:11:47 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-28 15:11:47 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 2 行
+2025-11-28 15:11:47 [__main__] [INFO] [wechat_auto_bot_em.py:267]  [物料处理] 处理成功: 2 条记录
+2025-11-28 15:11:47 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:11:48 [__main__] [INFO] [wechat_auto_bot_em.py:174]  [发送物料处理结果] 已回复给 学恩: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ...
+2025-11-28 15:11:49 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:11:49 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-28 15:11:49 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ...
+2025-11-28 15:13:09 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01162813099 ，01162812642 需启用 
+2025-11-28 15:13:09 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01162813099 ，01162812642 需启用 ...
+2025-11-28 15:13:09 [__main__] [INFO] [wechat_auto_bot_em.py:259]  [物料处理] 收到来自 学恩 的物料编码: 01162813099 ，01162812642 需启用 
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:59]  准备插入 2 条记录: [['01162813099'], ['01162812642']]
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 2
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-28 15:13:09 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 2 行
+2025-11-28 15:13:09 [__main__] [INFO] [wechat_auto_bot_em.py:267]  [物料处理] 处理成功: 2 条记录
+2025-11-28 15:13:09 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:13:10 [__main__] [INFO] [wechat_auto_bot_em.py:174]  [发送物料处理结果] 已回复给 学恩: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ...
+2025-11-28 15:13:11 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ，01162812642 需启用 
+2025-11-28 15:13:11 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-28 15:13:11 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 2 条
+📝 编码内容: 01162813099 ...
+2025-11-28 15:34:58 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 15:34
+2025-11-28 15:34:58 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 01162808604 需启用 
+2025-11-28 15:34:58 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-28 15:34:58 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 01162808604 需启用 ...
+2025-11-28 15:34:59 [__main__] [INFO] [wechat_auto_bot_em.py:259]  [物料处理] 收到来自 学恩 的物料编码: 01162808604 需启用 
+2025-11-28 15:34:59 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-28 15:35:00 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-28 15:35:00 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['01162808604']]
+2025-11-28 15:35:00 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-28 15:35:00 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-28 15:35:00 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-28 15:35:00 [__main__] [INFO] [wechat_auto_bot_em.py:267]  [物料处理] 处理成功: 1 条记录
+2025-11-28 15:35:00 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 
+2025-11-28 15:35:01 [__main__] [INFO] [wechat_auto_bot_em.py:174]  [发送物料处理结果] 已回复给 学恩: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 ...
+2025-11-28 15:35:02 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 
+2025-11-28 15:35:02 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-28 15:35:02 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 ...
+2025-11-28 16:12:20 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-28 16:12:20 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-28 16:12:20 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-28 16:12:22 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:328]  微信机器人启动中...
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:180]  ==============================
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:234]  消息监听线程已启动
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:181]  开始添加监听对象
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:182]  监听列表: ['学恩', '起航']
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:183]  ==============================
+2025-11-28 16:12:22 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 学恩
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-28 16:12:22 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 16:12:23 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-28 16:12:23 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 16:12:24 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-28 16:12:25 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第3次)
+2025-11-28 16:12:26 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第4次)
+2025-11-28 16:12:27 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-28 16:12:27 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-28 16:12:28 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 16:12:28 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 16:12:28 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 学恩
+2025-11-28 16:12:28 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 起航
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 起航, exact=False, double_click=False
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 文件传输助手
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 腾讯新闻
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [3] yongan
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [4] tongren
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [5] longden
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [6] 起航
+2025-11-28 16:12:28 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 起航
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 16:12:29 [wxauto] [DEBUG] [main.py:574]  起航 切换到聊天窗口: 起航
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 起航
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 起航
+2025-11-28 16:12:29 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 16:12:30 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 起航
+2025-11-28 16:12:30 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：起航
+2025-11-28 16:12:30 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 16:12:31 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 16:12:31 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 起航
+2025-11-28 16:12:31 [__main__] [INFO] [wechat_auto_bot_em.py:207]  
+==============================
+2025-11-28 16:12:31 [__main__] [INFO] [wechat_auto_bot_em.py:208]  监听添加完成：成功 2/2, 失败 0
+2025-11-28 16:12:31 [__main__] [INFO] [wechat_auto_bot_em.py:209]  ==============================
+2025-11-28 16:12:31 [__main__] [INFO] [wechat_auto_bot_em.py:215]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-28 16:13:54 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-28 16:13:54 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-28 16:13:54 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-28 16:13:56 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:328]  微信机器人启动中...
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:180]  ==============================
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:234]  消息监听线程已启动
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:181]  开始添加监听对象
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:182]  监听列表: ['学恩', '起航']
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:183]  ==============================
+2025-11-28 16:13:56 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 学恩
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-28 16:13:56 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 16:13:57 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-28 16:13:57 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 16:13:58 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-28 16:13:58 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-28 16:13:59 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 16:13:59 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 16:13:59 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 学恩
+2025-11-28 16:13:59 [__main__] [INFO] [wechat_auto_bot_em.py:190]  
+正在添加监听: 起航
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 起航, exact=False, double_click=False
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 文件传输助手
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [2] 腾讯新闻
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [3] yongan
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [4] tongren
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [5] longden
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [6] 起航
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 起航
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-28 16:13:59 [wxauto] [DEBUG] [main.py:574]  起航 切换到聊天窗口: 起航
+2025-11-28 16:13:59 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 起航
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [自动回复] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 01162808604 需启用 15:35
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 腾讯新闻 4条未读 湖南一恋人结婚前1天先后坠楼身亡，新郎堂姐：弟弟把窗户当成厕所了，警方介入调查 14:08
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 起航
+2025-11-28 16:14:00 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-28 16:14:01 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 起航
+2025-11-28 16:14:01 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：起航
+2025-11-28 16:14:02 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-28 16:14:02 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-28 16:14:02 [__main__] [INFO] [wechat_auto_bot_em.py:196]    ✅ 成功添加监听对象: 起航
+2025-11-28 16:14:02 [__main__] [INFO] [wechat_auto_bot_em.py:207]  
+==============================
+2025-11-28 16:14:02 [__main__] [INFO] [wechat_auto_bot_em.py:208]  监听添加完成：成功 2/2, 失败 0
+2025-11-28 16:14:02 [__main__] [INFO] [wechat_auto_bot_em.py:209]  ==============================
+2025-11-28 16:14:02 [__main__] [INFO] [wechat_auto_bot_em.py:215]  
+🎯 监听服务已启动！等待消息中...
+

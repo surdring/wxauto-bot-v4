@@ -1,0 +1,450 @@
+[longden]
+message = """感谢老师分享,祝患者早日康复[合十]
+🌈盘龙云海龙灯胶囊•千年彝药
+～心梗•脑梗•高血压•糖人并发症
+～【抗凝•溶栓•打通微循环•建立侧支循环•修复受损神经细胞】
+～溶解纤维蛋白、溶栓、降脂、抗凝、抗氧化、护神经
+解决淤血阻络和神经受损问题‼️
+腔梗的头疼头晕最快当天见效‼️
+糖尿病眼病看不清视物模糊等眼睛微循环问题见效快，效果好‼️
+1⃣头痛头晕 2⃣胸闷气短
+3⃣吐字不清 4⃣口眼歪斜
+5⃣半身不遂 6⃣手指麻木
+7⃣动脉硬化 8⃣粥样斑块
+三高人群,预防中风,治疗中风,中风恢复👉快速👉安全👉有效[666]"""
+
+[tongren]
+yubiao = """感谢老师分享,祝患者早日康复[合十]
+北京同仁堂独家【鱼🐟鳔丸】[玫瑰]
+培元固本，延年益寿[强]
+治疗各种中老年衰弱症和不孕不育症[强]
+汇聚八大名方 ,补五脏和六腑·肝脾肾同调·和中补气·安神生血。
+阴阳双补,男女通用,安全有效 ,起效迅速!
+❶阳痿不举或早泄遗精的
+❷备孕期间男士精子成活率低的
+❸女士卵泡成熟度差的，习惯性流产的
+❹更年期提前的
+❺骨蒸潮热的
+❻睡眠质量不好的，
+❼病后体虚的
+❽想延年益寿的，
+❾感觉自己精力不够充沛的
+❿浑身哪儿哪儿都不舒服的
+以上症状都可以找鱼鳔丸帮忙，小药丸大能量🤗🤗🤗"""
+
+zibu = """感谢老师分享，祝患者早日康复[合十]
+北京同仁堂独家【滋补健身丸】[玫瑰]
+理脾胃•祛痰湿•减肥胖
+补肾气•消胀气•除倦怠
+血糖高 血脂高 血压高 尿酸高 胆固醇高
+五高人群和身体长期亚健康人群
+调理身体首选【滋补健身丸】[强]"""
+
+huisheng = """感谢老师分享,祝患者早日康复[合十]
+北京同仁堂独家【妇科回生丸】[玫瑰]
+1⃣补气:解气血亏虚
+2⃣生血:健脾胃,保后续气血化生有源
+3⃣活血散瘀:保证气血运行
+4⃣疏肝行气:防气滞血瘀
+5⃣收敛固涩:防气血流失
+---集补气、生血、活血、化瘀、防漏于一体,“活血不伤血、养血不留瘀”全面调理气血[强]
+
+【妇科回生丸】临床应用[玫瑰]
+卵巢囊肿、子宫肌瘤、子宫内膜异位症、盆腔炎、腺肌症、输卵管积液、子宫内膜增生、附件炎、子宫内膜炎、乳腺增生、乳腺炎、血瘀型痛经、产后恶露不尽、内分泌失调、多囊卵巢综合症、附件炎、盆腔炎属气虚、血瘀者、不明原因的不孕症、月经不调、闭经等"""
+
+[message_sequences]
+# 消息序列配置
+
+# 同仁堂消息序列
+[[message_sequences.message_sequences_7]]
+# 同仁堂消息序列
+ room = '【北京同仁堂】名医群'
+#room = '20925223165@chatroom'
+#room = '56821606849@chatroom'
+#room = 'tongren'
+
+# 步骤配置
+[[message_sequences.message_sequences_7.steps]]
+type = 'text'
+content = """北京同仁堂独家【鱼🐟鳔丸】[玫瑰]
+培元固本，延年益寿[强]
+治疗各种中老年衰弱症和不孕不育症[强]
+汇聚八大名方 ,补五脏和六腑·肝脾肾同调·和中补气·安神生血。
+阴阳双补,男女通用,安全有效 ,起效迅速!
+❶阳痿不举或早泄遗精的
+❷备孕期间男士精子成活率低的
+❸女士卵泡成熟度差的，习惯性流产的
+❹更年期提前的
+❺骨蒸潮热的
+❻睡眠质量不好的，
+❼病后体虚的
+❽想延年益寿的，
+❾感觉自己精力不够充沛的
+❿浑身哪儿哪儿都不舒服的
+以上症状都可以找鱼鳔丸帮忙，小药丸大能量🤗🤗🤗"""
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'yu1.jpg'
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'yu2.jpg'
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'text'
+content = """北京同仁堂独家【滋补健身丸】[玫瑰]
+理脾胃•祛痰湿•减肥胖
+补肾气•消胀气•除倦怠
+血糖高 血脂高 血压高 尿酸高 胆固醇高
+五高人群和身体长期亚健康人群
+调理身体首选【滋补健身丸】[强]"""
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'zb.jpg'
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'text'
+content = """北京同仁堂独家【妇科回生丸】[玫瑰]
+1⃣补气:解气血亏虚
+2⃣生血:健脾胃,保后续气血化生有源
+3⃣活血散瘀:保证气血运行
+4⃣疏肝行气:防气滞血瘀
+5⃣收敛固涩:防气血流失
+---集补气、生血、活血、化瘀、防漏于一体,"活血不伤血、养血不留瘀"全面调理气血[强]
+
+【妇科回生丸】临床应用[玫瑰]
+卵巢囊肿、子宫肌瘤、子宫内膜异位症、盆腔炎、腺肌症、输卵管积液、子宫内膜增生、附件炎、子宫内膜炎、乳腺增生、乳腺炎、血瘀型痛经、产后恶露不尽、内分泌失调、多囊卵巢综合症、附件炎、盆腔炎属气虚、血瘀者、不明原因的不孕症、月经不调、闭经等"""
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'fu1.jpg'
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'fu2.jpg'
+
+[[message_sequences.message_sequences_7.steps]]
+type = 'image'
+content = 'fu3.jpg'
+
+# 永安堂消息序列
+#[[message_sequences.message_sequences_7]]
+#room = '🏥◼️膏方河北2名医交流群'
+##room = '829286826@chatroom'
+##room = '57300496908@chatroom'
+#room = 'yongan'
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'text'
+#content = """北京同仁堂独家【鱼🐟鳔丸】
+#培元固本，延年益寿[强]
+#治疗各种中老年衰弱症和不孕不育症[强]
+#汇聚八大名方 ,补五脏和六腑·肝脾肾同调·中和补气·安神生血。
+#阴阳双补,男女通用,安全有效 ,起效迅速!
+#❶阳痿不举或早泄遗精的
+#❷备孕期间男士精子成活率低的
+#❸女士卵泡成熟度差的，习惯性流产的
+#❹更年期提前的
+#❺骨蒸潮热的
+#❻睡眠质量不好的，
+#❼病后体虚的
+#❽想延年益寿的，
+#❾感觉自己精力不够充沛的
+#❿浑身哪儿哪儿都不舒服的
+#以上症状都可以找鱼鳔丸帮忙，小药丸大能量🤗🤗🤗"""
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'image'
+#content = 'yu1.jpg'
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'image'
+#content = 'yu2.jpg'
+#
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'text'
+#content = """修正•复心片适用病症和人群:[玫瑰]
+#【抗凝血、活血化瘀、降血脂、理气通脉、软化血管】
+#1、心脏支架、心脏搭桥人群，呵护心脏更舒服!
+#2、糖尿病人群，防治和延缓并发病!
+#3、得过脑梗、心梗人群，抗凝，溶栓预防复发!
+#4、血脂异常人群(甘油三酯、胆固醇、低密度脂蛋白)，
+#降血脂快!还能软化血管!
+#预防治疗动脉硬化!
+#防治因动脉硬化引起的高血压和冠心病!
+#5、冠心病、心绞痛、心悸、胸闷气短、心律失常（早搏，房颤，心率过速）
+#软化血管，活血化瘀，理气通脉，解决症状见效快!"""
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'image'
+#content = 'fxp1.jpg'
+#
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'image'
+#content = 'fxp2.jpg'
+
+#[[message_sequences.message_sequences_7.steps]]
+#type = 'text'
+#content = """北京同仁堂•鱼🐟鳔丸
+#❶零售价116元，
+#❷消费者政策:5盒送1盒
+#❸助孕一盒2.5天，
+#    其他都是按一盒5天
+#
+#修正•复心[爱心]片
+#❶零售价39.8元
+#❷一盒服用4天
+#脑梗心梗恢复期或血脂非常高一盒服用2天"""
+
+# 龙灯胶囊消息序列
+[[message_sequences.message_sequences_7_14]]
+# 龙灯胶囊消息序列
+ room = '🐉🏮龙灯胶囊唐山名医群'
+#room = '55872689494@chatroom'
+#room = '57269606808@chatroom'
+#room = 'longden'
+[[message_sequences.message_sequences_7_14.steps]]
+type = 'text'
+content = """龙灯胶囊服用方法🌻
+①一般病症
+一天两次，一次一粒，
+一盒服用30天
+
+②脑梗急性期治疗和脑梗后遗症
+轻症:一天两次，一次两粒
+          一盒服用15天
+重症:一天三次，一次两粒
+          一盒服用10天
+
+注意⚠️为了避免个别患者出现瞑眩反应的头晕头疼，
+前5天按一天两次，一次一粒
+5天后按正常剂量服用。"""
+
+[[message_sequences.message_sequences_7_14.steps]]
+type = 'text'
+content = """龙灯胶囊:鲜赤龙+灯盏细辛
+❶鲜赤龙活体入药+最先进的低温萃取技术+粒子膜包裹工艺
+=全酶类成分提取+18种氨基酸+吸收利用率高不刺激胃
+鲜赤龙酶活高于干地龙40倍⚠️
+【蚓激酶‌】：抗凝溶栓
+延长血小板血栓和纤维蛋白血栓的形成时间，从而降低血液的粘稠度，达到溶解血栓目的。
+【纤溶酶‌】：促进纤维蛋白的降解，溶解血栓‌本体（纤维蛋白）。
+【蚓纤溶酶‌】：具有良好的溶栓效果，能够直接溶解纤维蛋白及激活纤溶酶原‌。
+【胶原酶‌】：分解胶原蛋白，切断纤维蛋白肽链。参与组织修复和再生过程‌。
+【超氧化物歧化酶】:抗氧化和抗衰老，抗动脉硬化。
+【氨基酸】:促进神经元修复，营养中枢神经。
+❷灯盏细辛全成分提取！
+野黄芩苷含量高于国家标准6倍⚠️
+灯盏花素透过血脑屏障！打通微循环，建立侧支微循环。保护神经元，促进神经细胞修复，修护脑神经。"""
+
+[[message_sequences.message_sequences_7_14.steps]]
+type = 'image'
+content = 'ld.jpg'
+
+#[[message_sequences.message_sequences_19_30]]
+## 龙灯胶囊消息序列
+# room = '🐉🏮龙灯胶囊唐山名医群'
+#
+#
+#
+#[[message_sequences.message_sequences_19_30.steps]]
+#type = 'image'
+#content = 'tn1.jpg'
+#
+#[[message_sequences.message_sequences_19_30.steps]]
+#type = 'image'
+#content = 'tn2.jpg'
+#
+#[[message_sequences.message_sequences_19_30.steps]]
+#type = 'image'
+#content = 'tn3.jpg'
+#
+#
+#[[message_sequences.message_sequences_19_30.steps]]
+#type = 'text'
+#content = """
+#强通脑针[玫瑰]
+#是一项融合中国传统针灸精髓结合了西医学神经生理解剖知识的创新疗法，形成了独特的理论体系
+#是一种以大脑皮层机能定位为理论依据，以针刺为手段治疗各种疾病的头针疗法。
+#它并非简单的针刺，而是一套精准、高效的治疗体系。
+#
+#强通脑针[玫瑰]
+#对于脑中风后遗症、偏瘫、面瘫、语言不利、流口水、尿频、二便失禁，精准高效！
+#靶向性强直击根本、见效迅速、感受直观、治疗范围广泛、操作简便安全、疗效显著。
+#可复制性强，一次学习即可掌握
+#"""
+
+# ################
+# 奇数日期膏方群定时任务A7.30
+[[message_sequences.message_sequences_A7_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '829286826@chatroom'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_A7_30.steps]]
+type = 'text'
+content = """为了精准开方请填写清楚
+
+基本问诊信息⬇️⬇️⬇️
+性别：
+年龄：
+大便情况：
+吃饭情况：
+睡眠情况：
+主诉：
++患者的舌苔照片"""
+
+[[message_sequences.message_sequences_A7_30.steps]]
+type = 'image'
+content = 'gf7-1.jpg'
+
+[[message_sequences.message_sequences_A7_30.steps]]
+type = 'image'
+content = 'gf7-2.jpg'
+
+[[message_sequences.message_sequences_A7_30.steps]]
+type = 'image'
+content = 'gfA7-3.jpg'
+
+[[message_sequences.message_sequences_A7_30.steps]]
+type = 'image'
+content = 'gfA7-4.jpg'
+
+
+# 奇数日期膏方群定时任务A12.30
+[[message_sequences.message_sequences_A12_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '829286826@chatroom'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_A12_30.steps]]
+type = 'text'
+content = """为了精准开方请填写清楚
+
+基本问诊信息⬇️⬇️⬇️
+性别：
+年龄：
+大便情况：
+吃饭情况：
+睡眠情况：
+主诉：
++患者的舌苔照片"""
+
+[[message_sequences.message_sequences_A12_30.steps]]
+type = 'image'
+content = 'gfA12-1.jpg'
+
+[[message_sequences.message_sequences_A12_30.steps]]
+type = 'image'
+content = 'gfA12-2.jpg'
+
+# 奇数日期膏方群定时任务A19:30
+[[message_sequences.message_sequences_A19_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '829286826@chatroom'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_A19_30.steps]]
+type = 'image'
+content = 'gfA19-1.jpg'
+
+[[message_sequences.message_sequences_A19_30.steps]]
+type = 'image'
+content = 'gfA19-2.jpg'
+
+[[message_sequences.message_sequences_A19_30.steps]]
+type = 'image'
+content = 'gfA19-3.jpg'
+
+
+# 偶数日期膏方群定时任务B7.30
+[[message_sequences.message_sequences_B7_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '829286826@chatroom'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'text'
+content = """为了精准开方请填写清楚
+
+基本问诊信息⬇️⬇️⬇️
+性别：
+年龄：
+大便情况：
+吃饭情况：
+睡眠情况：
+主诉：
++患者的舌苔照片"""
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'image'
+content = 'gf7-1.jpg'
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'image'
+content = 'gf7-2.jpg'
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'image'
+content = 'gfB7-3.jpg'
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'image'
+content = 'gfB7-4.jpg'
+
+[[message_sequences.message_sequences_B7_30.steps]]
+type = 'image'
+content = 'gfB7-5.jpg'
+
+# 偶数日期膏方群定时任务B12.30
+[[message_sequences.message_sequences_B12_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '829286826@chatroom'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_B12_30.steps]]
+type = 'text'
+content = """为了精准开方请填写清楚
+
+基本问诊信息⬇️⬇️⬇️
+性别：
+年龄：
+大便情况：
+吃饭情况：
+睡眠情况：
+主诉：
++患者的舌苔照片"""
+
+[[message_sequences.message_sequences_B12_30.steps]]
+type = 'image'
+content = 'gfB12-1.jpg'
+
+[[message_sequences.message_sequences_B12_30.steps]]
+type = 'image'
+content = 'gfB12-2.jpg'
+
+# 偶数日期膏方群定时任务B19:30
+[[message_sequences.message_sequences_B19_30]]
+#room = '🏥◼️膏方河北2名医交流群'
+#room = '57300496908@chatroom'
+room = 'yongan'
+
+[[message_sequences.message_sequences_B19_30.steps]]
+type = 'image'
+content = 'gfB19-1.jpg'
+
+[[message_sequences.message_sequences_B19_30.steps]]
+type = 'image'
+content = 'gfB19-2.jpg'
+
+[[message_sequences.message_sequences_B19_30.steps]]
+type = 'image'
+content = 'gfB19-3.jpg'

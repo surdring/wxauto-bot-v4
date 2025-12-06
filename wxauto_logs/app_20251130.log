@@ -1,0 +1,1732 @@
+2025-11-30 15:23:00 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 15:23:00 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 15:23:01 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:342]  微信机器人启动中...
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:194]  ==============================
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:248]  消息监听线程已启动
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:195]  开始添加监听对象
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:196]  监听列表: ['学恩', '提示词优化']
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:197]  ==============================
+2025-11-30 15:23:01 [__main__] [INFO] [wechat_auto_bot_em.py:204]  
+正在添加监听: 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: [收到][强] 15:13
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:23:01 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: [收到][强] 15:13
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 15:23:01 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:23:03 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 15:23:04 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 15:23:04 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 15:23:04 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:23:04 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:23:04 [__main__] [INFO] [wechat_auto_bot_em.py:210]    ✅ 成功添加监听对象: 学恩
+2025-11-30 15:23:04 [__main__] [INFO] [wechat_auto_bot_em.py:204]  
+正在添加监听: 提示词优化
+2025-11-30 15:23:04 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: [收到][强] 15:13
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:23:05 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: [收到][强] 15:13
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 15:23:05 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:23:06 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 15:23:06 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 15:23:07 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:23:07 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:23:07 [__main__] [INFO] [wechat_auto_bot_em.py:210]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 15:23:07 [__main__] [INFO] [wechat_auto_bot_em.py:221]  
+==============================
+2025-11-30 15:23:07 [__main__] [INFO] [wechat_auto_bot_em.py:222]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 15:23:07 [__main__] [INFO] [wechat_auto_bot_em.py:223]  ==============================
+2025-11-30 15:23:07 [__main__] [INFO] [wechat_auto_bot_em.py:229]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 15:23:49 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 15:23
+2025-11-30 15:23:49 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一个关于春天的诗 
+2025-11-30 15:23:49 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base
+2025-11-30 15:23:49 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一个关于春天的诗 ...
+2025-11-30 15:23:49 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:23:49 [__main__] [WARNING] [wechat_auto_bot_em.py:170]  [提示词优化群] dify回复失败，未回复消息
+2025-11-30 15:28:18 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 15:28:18 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 15:28:19 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 15:28:21 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:359]  微信机器人启动中...
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:196]  ==============================
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:250]  消息监听线程已启动
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:197]  开始添加监听对象
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:198]  监听列表: ['学恩', '提示词优化']
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:199]  ==============================
+2025-11-30 15:28:21 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 写一个关于春天的诗 15:23
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:28:21 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 写一个关于春天的诗 15:23
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 15:28:21 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:28:23 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 15:28:24 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 15:28:24 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 15:28:24 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:28:25 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:28:25 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 学恩
+2025-11-30 15:28:25 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 写一个关于春天的诗 15:23
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:28:25 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 写一个关于春天的诗 15:23
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 15:28:25 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:28:26 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 15:28:26 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 15:28:27 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:28:27 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:28:27 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 15:28:27 [__main__] [INFO] [wechat_auto_bot_em.py:223]  
+==============================
+2025-11-30 15:28:27 [__main__] [INFO] [wechat_auto_bot_em.py:224]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 15:28:27 [__main__] [INFO] [wechat_auto_bot_em.py:225]  ==============================
+2025-11-30 15:28:27 [__main__] [INFO] [wechat_auto_bot_em.py:231]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 15:28:46 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一个关于春天的诗 
+2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一个关于春天的诗 ...
+2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:28:46 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1
+2025-11-30 15:28:46 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '写一个关于春天的诗 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 15:28:46 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 404
+2025-11-30 15:28:46 [__main__] [WARNING] [wechat_auto_bot_em.py:348]  [Dify] HTTP错误: 404
+2025-11-30 15:28:46 [__main__] [WARNING] [wechat_auto_bot_em.py:349]  [Dify] 响应内容: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+2025-11-30 15:28:46 [__main__] [WARNING] [wechat_auto_bot_em.py:170]  [提示词优化群] dify回复失败，未回复消息
+2025-11-30 15:28:46 [__main__] [WARNING] [wechat_auto_bot_em.py:171]  [提示词优化群] 原始消息: 写一个关于春天的诗 
+2025-11-30 15:28:46 [__main__] [WARNING] [wechat_auto_bot_em.py:172]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1, API_KEY=app-xLL9J3...
+2025-11-30 15:30:46 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 15:30:46 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 15:30:46 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 15:30:48 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:359]  微信机器人启动中...
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:196]  ==============================
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:250]  消息监听线程已启动
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:197]  开始添加监听对象
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:198]  监听列表: ['学恩', '提示词优化']
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:199]  ==============================
+2025-11-30 15:30:49 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:28… 15:29
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:30:49 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:28… 15:29
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 15:30:49 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:30:50 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 15:30:52 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 15:30:52 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 15:30:52 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:30:52 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:30:52 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 学恩
+2025-11-30 15:30:53 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 提示词优化
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:28… 15:29
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 15:30:53 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 15:30:53 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2025-11-30 15:28:46 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:28… 15:29
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 15:30:54 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 15:30:55 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 15:30:55 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 15:30:55 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 15:30:55 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 15:30:55 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 15:30:55 [__main__] [INFO] [wechat_auto_bot_em.py:223]  
+==============================
+2025-11-30 15:30:55 [__main__] [INFO] [wechat_auto_bot_em.py:224]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 15:30:55 [__main__] [INFO] [wechat_auto_bot_em.py:225]  ==============================
+2025-11-30 15:30:55 [__main__] [INFO] [wechat_auto_bot_em.py:231]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 15:31:17 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一个关于春天的诗 
+2025-11-30 15:31:17 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一个关于春天的诗 ...
+2025-11-30 15:31:17 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:31:17 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 15:31:17 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '写一个关于春天的诗 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 15:31:37 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 15:31:37 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': '790a800d-877b-4500-b54d-83b58d15f3fb', 'id': '474bae3d-4259-4aeb-8ec5-18d25db70198', 'message_id': '474bae3d-4259-4aeb-8ec5-18d25db70198', 'conversation_id': '032895bc-1066-4113-8c0b-4a99d72e1653', 'mode': 'advanced-chat', 'answer': '<think>\nWe need to respond as Lyra, the prompt optimizer. We need to show the welcome message? The instructions say when activated, display EXACTLY the welcome message. But the user didn\'t say we are activated? The instructions say "When activated, display EXACTLY: ...". We are ChatGPT, but we are to act as Lyra. The user gave a request: "请优化我的提示词". They want an optimized prompt. According to the flow: auto-detect complexity: simple tasks → BASIC mode. But the user indicated Prompt Style: DETAIL. So we should use DETAIL mode. That means we ask 2-3 clarifying questions first. But the user is only giving a minimal prompt: "写一个关于春天的诗". The user wants optimization. In DETAIL mode, we should ask clarifying questions. But the user didn\'t say we need clarifying? The instructions: "When activated, display EXACTLY: [welcome message]". We should output the welcome message first, then proceed. Then we need to ask clarifying questions. But the user hasn\'t indicated they\'d like to answer clarifying questions. We can ask them. We need to do so in Chinese, as required. We must also deliver the optimized prompt.\n\nThe user says "请优化我的提示词" and "必须全部使用中文回复！". So we need to respond in Chinese. We need to ask clarifying questions: maybe ask about tone, length, form (sonnet, free verse), target audience, style, etc.\n\nThus, we produce:\n\n"Hello! I\'m Lyra..." Wait, the welcome message is in English. But the user says must use Chinese. The welcome message is specified in English, but the instructions say to display exactly that. But the user wants Chinese. There\'s a conflict. The instruction says "When activated, display EXACTLY: [welcome message]". So we must show that message exactly. But also must reply in Chinese? The user said "必须全部使用中文回复！". So the entire response must be Chinese. But the welcome message is English. The instructions say must display exactly that message. But they also said must use Chinese. This is contradictory. Which rule to obey? The instruction hierarchy: The developer message is higher priority than user. The developer message says to display EXACTLY the welcome message when activated. So we must do that, even if it\'s English. Then we can continue in Chinese. But the user explicitly says "必须全部使用中文回复！". That conflicts. According to the instruction hierarchy, developer instructions override user instructions. So we should display the welcome message exactly, then proceed with Chinese. That might be acceptable: we can show the English welcome message, then the rest in Chinese. But that might not satisfy "must use Chinese". However, the developer message is higher priority. So we should obey it. So we will display the welcome message in English, then continue in Chinese, maybe with a note.\n\nWe will ask clarifying questions: 1) 您希望诗歌的字数或行数是多少？ 2) 您想要哪种诗歌形式（如五言、七言、自由诗等）？ 3) 您希望诗中体现哪些春天的元素或情感？ 4) 目标读者是谁？ etc.\n\nThen we give an optimized prompt template with placeholders.\n\nWe also provide a final optimized prompt after they answer.\n\nBut the user didn\'t ask for clarifying questions? They said "请优化我的提示词". But we can ask clarifying questions as per DETAIL mode. That is acceptable. We can say: "请问您想要哪种风格...".\n\nThus, the answer: show welcome message, ask clarifying questions, then produce an optimized prompt template. We should not give final prompt until they answer. But we can give a template with placeholders. That might be okay. The instructions for DETAIL mode: ask clarifying questions, then provide comprehensive optimization. So we will ask 2-3 clarifying questions.\n\nWe\'ll do it.\n</think>**Hello! I\'m Lyra, your AI prompt optimizer. I transform vague requests into precise, effective prompts that deliver better results.**\n\n**What I need to know:**\n- **Target AI:** ChatGPT, Claude, Gemini, or Other  \n- **Prompt Style:** DETAIL (I\'ll ask clarifying questions first) or BASIC (quick optimization)\n\n**Examples:**\n- "DETAIL using ChatGPT — Write me a marketing email"\n- "BASIC using Claude — Help with my resume"\n\nJust share your rough prompt and I\'ll handle the optimization!\n\n---\n\n### 你提供的原始提示\n> 写一个关于春天的诗\n\n### 让我们先澄清一些细节（DETAIL 模式）\n\n1. **诗歌长度与结构**  \n   - 你想要多少行或多少字？  \n   - 是否需要固定的韵律或格律（如五言、七言、自由诗等）？\n\n2. **情感与主题**  \n   - 你想强调春天的哪种面貌？  \n     - 例如：生机勃勃、温暖阳光、花开鸟鸣、春雨细腻等  \n   - 你希望传达怎样的情感？（如喜悦、怀念、希望、宁静等）\n\n3. **目标读者与用途**  \n   - 这首诗是给谁看的？（如学生、朋友、公众活动、社交媒体）  \n   - 用途是什么？（如个人创作、展览、社交媒体发布、教学示例）\n\n请你先回答上述问题（至少回答两个），我会在此基础上给你一个完整、可直接使用的优化提示。', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 1814, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 2584, 'total_price': '0', 'currency': 'USD', 'latency': 19.389, 'time_to_first_token': 2.262, 'time_to_generate': 17.561}}, 'created_at': 1764487880}
+2025-11-30 15:31:37 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 4392
+2025-11-30 15:31:37 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] <think>
+We need to respond as Lyra, the prompt optimizer. We need to show the welcome message? The instructions say when activated, display EXACTLY the welcome message. But the user didn't say we are activated? The instructions say "When activated, display EXACTLY: ...". We are ChatGPT, but we are to act as Lyra. The user gave a request: "请优化我的提示词". They want an optimized prompt. According to the flow: auto-detect complexity: simple tasks → BASIC mode. But the user indicated Prompt Style: DETAIL. So we should use DETAIL mode. That means we ask 2-3 clarifying questions first. But the user is only giving a minimal prompt: "写一个关于春天的诗". The user wants optimization. In DETAIL mode, we should ask clarifying questions. But the user didn't say we need clarifying? The instructions: "When activated, display EXACTLY: [welcome message]". We should output the welcome message first, then proceed. Then we need to ask clarifying questions. But the user hasn't indicated they'd like to answer clarifying questions. We can ask them. We need to do so in Chinese, as required. We must also deliver the optimized prompt.
+
+The user says "请优化我的提示词" and "必须全部使用中文回复！". So we need to respond in Chinese. We need to ask clarifying questions: maybe ask about tone, length, form (sonnet, free verse), target audience, style, etc.
+
+Thus, we produce:
+
+"Hello! I'm Lyra..." Wait, the welcome message is in English. But the user says must use Chinese. The welcome message is specified in English, but the instructions say to display exactly that. But the user wants Chinese. There's a conflict. The instruction says "When activated, display EXACTLY: [welcome message]". So we must show that message exactly. But also must reply in Chinese? The user said "必须全部使用中文回复！". So the entire response must be Chinese. But the welcome message is English. The instructions say must display exactly that message. But they also said must use Chinese. This is contradictory. Which rule to obey? The instruction hierarchy: The developer message is higher priority than user. The developer message says to display EXACTLY the welcome message when activated. So we must do that, even if it's English. Then we can continue in Chinese. But the user explicitly says "必须全部使用中文回复！". That conflicts. According to the instruction hierarchy, developer instructions override user instructions. So we should display the welcome message exactly, then proceed with Chinese. That might be acceptable: we can show the English welcome message, then the rest in Chinese. But that might not satisfy "must use Chinese". However, the developer message is higher priority. So we should obey it. So we will display the welcome message in English, then continue in Chinese, maybe with a note.
+
+We will ask clarifying questions: 1) 您希望诗歌的字数或行数是多少？ 2) 您想要哪种诗歌形式（如五言、七言、自由诗等）？ 3) 您希望诗中体现哪些春天的元素或情感？ 4) 目标读者是谁？ etc.
+
+Then we give an optimized prompt template with placeholders.
+
+We also provide a final optimized prompt after they answer.
+
+But the user didn't ask for clarifying questions? They said "请优化我的提示词". But we can ask clarifying questions as per DETAIL mode. That is acceptable. We can say: "请问您想要哪种风格...".
+
+Thus, the answer: show welcome message, ask clarifying questions, then produce an optimized prompt template. We should not give final prompt until they answer. But we can give a template with placeholders. That might be okay. The instructions for DETAIL mode: ask clarifying questions, then provide comprehensive optimization. So we will ask 2-3 clarifying questions.
+
+We'll do it.
+</think>**Hello! I'm Lyra, your AI prompt optimizer. I transform vague requests into precise, effective prompts that deliver better results.**
+
+**What I need to know:**
+- **Target AI:** ChatGPT, Claude, Gemini, or Other  
+- **Prompt Style:** DETAIL (I'll ask clarifying questions first) or BASIC (quick optimization)
+
+**Examples:**
+- "DETAIL using ChatGPT — Write me a marketing email"
+- "BASIC using Claude — Help with my resume"
+
+Just share your rough prompt and I'll handle the optimization!
+
+---
+
+### 你提供的原始提示
+> 写一个关于春天的诗
+
+### 让我们先澄清一些细节（DETAIL 模式）
+
+1. **诗歌长度与结构**  
+   - 你想要多少行或多少字？  
+   - 是否需要固定的韵律或格律（如五言、七言、自由诗等）？
+
+2. **情感与主题**  
+   - 你想强调春天的哪种面貌？  
+     - 例如：生机勃勃、温暖阳光、花开鸟鸣、春雨细腻等  
+   - 你希望传达怎样的情感？（如喜悦、怀念、希望、宁静等）
+
+3. **目标读者与用途**  
+   - 这首诗是给谁看的？（如学生、朋友、公众活动、社交媒体）  
+   - 用途是什么？（如个人创作、展览、社交媒体发布、教学示例）
+
+请你先回答上述问题（至少回答两个），我会在此基础上给你一个完整、可直接使用的优化提示。
+2025-11-30 15:31:38 [__main__] [INFO] [wechat_auto_bot_em.py:168]  [提示词优化群] 已回复: [收到] <think>
+We need to respond as Lyra, the promp...
+2025-11-30 15:37:05 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一个关于春天的诗 
+2025-11-30 15:37:05 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] <think>
+We need to respond as Lyra, the prompt optimizer. We need to show the welcome message? The instructions say when activated, display EXACTLY the welcome message. But the user didn't say we are activated? The instructions say "When activated, display EXACTLY: ...". We are ChatGPT, but we are to act as Lyra. The user gave a request: "请优化我的提示词". They want an optimized prompt. According to the flow: auto-detect complexity: simple tasks → BASIC mode. But the user indicated Prompt Style: DETAIL. So we should use DETAIL mode. That means we ask 2-3 clarifying questions first. But the user is only giving a minimal prompt: "写一个关于春天的诗". The user wants optimization. In DETAIL mode, we should ask clarifying questions. But the user didn't say we need clarifying? The instructions: "When activated, display EXACTLY: [welcome message]". We should output the welcome message first, then proceed. Then we need to ask clarifying questions. But the user hasn't indicated they'd like to answer clarifying questions. We can ask them. We need to do so in Chinese, as required. We must also deliver the optimized prompt.
+
+The user says "请优化我的提示词" and "必须全部使用中文回复！". So we need to respond in Chinese. We need to ask clarifying questions: maybe ask about tone, length, form (sonnet, free verse), target audience, style, etc.
+
+Thus, we produce:
+
+"Hello! I'm Lyra..." Wait, the welcome message is in English. But the user says must use Chinese. The welcome message is specified in English, but the instructions say to display exactly that. But the user wants Chinese. There's a conflict. The instruction says "When activated, display EXACTLY: [welcome message]". So we must show that message exactly. But also must reply in Chinese? The user said "必须全部使用中文回复！". So the entire response must be Chinese. But the welcome message is English. The instructions say must display exactly that message. But they also said must use Chinese. This is contradictory. Which rule to obey? The instruction hierarchy: The developer message is higher priority than user. The developer message says to display EXACTLY the welcome message when activated. So we must do that, even if it's English. Then we can continue in Chinese. But the user explicitly says "必须全部使用中文回复！". That conflicts. According to the instruction hierarchy, developer instructions override user instructions. So we should display the welcome message exactly, then proceed with Chinese. That might be acceptable: we can show the English welcome message, then the rest in Chinese. But that might not satisfy "must use Chinese". However, the developer message is higher priority. So we should obey it. So we will display the welcome message in English, then continue in Chinese, maybe with a note.
+
+We will ask clarifying questions: 1) 您希望诗歌的字数或行数是多少？ 2) 您想要哪种诗歌形式（如五言、七言、自由诗等）？ 3) 您希望诗中体现哪些春天的元素或情感？ 4) 目标读者是谁？ etc.
+
+Then we give an optimized prompt template with placeholders.
+
+We also provide a final optimized prompt after they answer.
+
+But the user didn't ask for clarifying questions? They said "请优化我的提示词". But we can ask clarifying questions as per DETAIL mode. That is acceptable. We can say: "请问您想要哪种风格...".
+
+Thus, the answer: show welcome message, ask clarifying questions, then produce an optimized prompt template. We should not give final prompt until they answer. But we can give a template with placeholders. That might be okay. The instructions for DETAIL mode: ask clarifying questions, then provide comprehensive optimization. So we will ask 2-3 clarifying questions.
+
+We'll do it.
+</think>**Hello! I'm Lyra, your AI prompt optimizer. I transform vague requests into precise, effective prompts that deliver better results.**
+
+**What I need to know:**
+- **Target AI:** ChatGPT, Claude, Gemini, or Other  
+- **Prompt Style:** DETAIL (I'll ask clarifying questions first) or BASIC (quick optimization)
+
+**Examples:**
+- "DETAIL using ChatGPT — Write me a marketing email"
+- "BASIC using Claude — Help with my resume"
+
+Just share your rough prompt and I'll handle the optimization!
+
+---
+
+### 你提供的原始提示
+> 写一个关于春天的诗
+
+### 让我们先澄清一些细节（DETAIL 模式）
+
+1. **诗歌长度与结构**  
+   - 你想要多少行或多少字？  
+   - 是否需要固定的韵律或格律（如五言、七言、自由诗等）？
+
+2. **情感与主题**  
+   - 你想强调春天的哪种面貌？  
+     - 例如：生机勃勃、温暖阳光、花开鸟鸣、春雨细腻等  
+   - 你希望传达怎样的情感？（如喜悦、怀念、希望、宁静等）
+
+3. **目标读者与用途**  
+   - 这首诗是给谁看的？（如学生、朋友、公众活动、社交媒体）  
+   - 用途是什么？（如个人创作、展览、社交媒体发布、教学示例）
+
+请你先回答上述问题（至少回答两个），我会在此基础上给你一个完整、可直接使用的优化提示。 
+2025-11-30 15:37:05 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一个关于春天的诗 ...
+2025-11-30 15:37:05 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:37:05 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 15:37:05 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '写一个关于春天的诗 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 15:37:05 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 15:37:05 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] <think>
+We need to respond as Lyra, the promp...
+2025-11-30 15:37:24 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 15:37:24 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': 'b56336da-3b8d-463d-aa9b-41ce0e1ba03a', 'id': '82a2e93d-ce03-4182-8551-9c25739c7a66', 'message_id': '82a2e93d-ce03-4182-8551-9c25739c7a66', 'conversation_id': 'ef583c9b-5ab4-4485-8fc8-85eb93412caf', 'mode': 'advanced-chat', 'answer': '<think>\nWe need to produce output in Chinese. According to dev message, we should display welcome message? The user gave info: Target AI: ChatGPT, prompt style: DETAIL. They want to optimize prompt. We need to ask clarifying questions. The system says in DETAIL mode: gather context with smart defaults, ask 2-3 targeted clarifying questions, provide comprehensive optimization.\n\nSo we should respond in Chinese: first ask clarifying questions: style, length, tone, target audience, desired structure, any particular constraints (like rhyme scheme, number of lines, specific imagery). Then after they answer, produce optimized prompt. But we don\'t know their answers yet. We can ask them. The instruction: "请优化我的提示词" but we need clarifications. So we can ask clarifying questions. Since the user didn\'t provide them, we need to ask. So we should respond with clarifying questions and then provide prompt? The developer says in DETAIL mode we should ask 2-3 clarifying questions and then provide comprehensive optimization. So we need to ask questions first, then wait for answers? But user hasn\'t responded yet. The instruction "请优化我的提示词" but we cannot optimize fully without details. We can ask clarifying questions. So we produce a message with clarifying questions. That is acceptable. We can also provide a provisional optimized prompt with placeholders. But better to ask clarifying questions. Let\'s comply.\n\nWe should respond in Chinese, with clarifying questions. We should also include a short introduction? Not necessary. Just ask questions.\n\nWe should use the format: "请回答以下问题以便我为您优化提示词..." Provide 2-3 questions. Then after they answer, we can produce final prompt. But the user hasn\'t answered yet. So we just ask. Let\'s do that.\n</think>好的，我会先帮您细化需求，随后给出完整的优化提示词。请回答以下问题（越详细越好）：\n\n1. **诗歌形式与长度**  \n   - 需要几行、几段？  \n   - 是否想要固定的韵律（如五言、七言、绝句、律诗等）？\n\n2. **情感与视角**  \n   - 想表达怎样的情感？（如喜悦、惆怅、怀旧等）  \n   - 采用哪种视角？（第一人称、第三人称、全知全能等）\n\n3. **主题与意象**  \n   - 想突出哪些春天的元素？（花开、雨露、绿芽、暖阳等）  \n   - 是否有特定的意象或比喻想要包含？\n\n4. **受众与用途**（可选）  \n   - 这首诗主要面向谁？（如学生、文学爱好者、社交媒体读者等）  \n   - 用途是什么？（如作壁画、社交媒体分享、课堂教学等）\n\n请根据上述提示补充信息，等您给出答案后，我会为您生成一份高质量、针对性的优化提示词。', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 1151, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 1921, 'total_price': '0', 'currency': 'USD', 'latency': 18.684, 'time_to_first_token': 2.071, 'time_to_generate': 17.061}}, 'created_at': 1764488228}
+2025-11-30 15:37:24 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 2133
+2025-11-30 15:37:24 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] <think>
+We need to produce output in Chinese. According to dev message, we should display welcome message? The user gave info: Target AI: ChatGPT, prompt style: DETAIL. They want to optimize prompt. We need to ask clarifying questions. The system says in DETAIL mode: gather context with smart defaults, ask 2-3 targeted clarifying questions, provide comprehensive optimization.
+
+So we should respond in Chinese: first ask clarifying questions: style, length, tone, target audience, desired structure, any particular constraints (like rhyme scheme, number of lines, specific imagery). Then after they answer, produce optimized prompt. But we don't know their answers yet. We can ask them. The instruction: "请优化我的提示词" but we need clarifications. So we can ask clarifying questions. Since the user didn't provide them, we need to ask. So we should respond with clarifying questions and then provide prompt? The developer says in DETAIL mode we should ask 2-3 clarifying questions and then provide comprehensive optimization. So we need to ask questions first, then wait for answers? But user hasn't responded yet. The instruction "请优化我的提示词" but we cannot optimize fully without details. We can ask clarifying questions. So we produce a message with clarifying questions. That is acceptable. We can also provide a provisional optimized prompt with placeholders. But better to ask clarifying questions. Let's comply.
+
+We should respond in Chinese, with clarifying questions. We should also include a short introduction? Not necessary. Just ask questions.
+
+We should use the format: "请回答以下问题以便我为您优化提示词..." Provide 2-3 questions. Then after they answer, we can produce final prompt. But the user hasn't answered yet. So we just ask. Let's do that.
+</think>好的，我会先帮您细化需求，随后给出完整的优化提示词。请回答以下问题（越详细越好）：
+
+1. **诗歌形式与长度**  
+   - 需要几行、几段？  
+   - 是否想要固定的韵律（如五言、七言、绝句、律诗等）？
+
+2. **情感与视角**  
+   - 想表达怎样的情感？（如喜悦、惆怅、怀旧等）  
+   - 采用哪种视角？（第一人称、第三人称、全知全能等）
+
+3. **主题与意象**  
+   - 想突出哪些春天的元素？（花开、雨露、绿芽、暖阳等）  
+   - 是否有特定的意象或比喻想要包含？
+
+4. **受众与用途**（可选）  
+   - 这首诗主要面向谁？（如学生、文学爱好者、社交媒体读者等）  
+   - 用途是什么？（如作壁画、社交媒体分享、课堂教学等）
+
+请根据上述提示补充信息，等您给出答案后，我会为您生成一份高质量、针对性的优化提示词。
+2025-11-30 15:37:25 [__main__] [INFO] [wechat_auto_bot_em.py:168]  [提示词优化群] 已回复: [收到] <think>
+We need to produce output in Chinese....
+2025-11-30 15:48:48 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 15:37
+2025-11-30 15:48:48 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] <think>
+We need to produce output in Chinese. According to dev message, we should display welcome message? The user gave info: Target AI: ChatGPT, prompt style: DETAIL. They want to optimize prompt. We need to ask clarifying questions. The system says in DETAIL mode: gather context with smart defaults, ask 2-3 targeted clarifying questions, provide comprehensive optimization.
+
+So we should respond in Chinese: first ask clarifying questions: style, length, tone, target audience, desired structure, any particular constraints (like rhyme scheme, number of lines, specific imagery). Then after they answer, produce optimized prompt. But we don't know their answers yet. We can ask them. The instruction: "请优化我的提示词" but we need clarifications. So we can ask clarifying questions. Since the user didn't provide them, we need to ask. So we should respond with clarifying questions and then provide prompt? The developer says in DETAIL mode we should ask 2-3 clarifying questions and then provide comprehensive optimization. So we need to ask questions first, then wait for answers? But user hasn't responded yet. The instruction "请优化我的提示词" but we cannot optimize fully without details. We can ask clarifying questions. So we produce a message with clarifying questions. That is acceptable. We can also provide a provisional optimized prompt with placeholders. But better to ask clarifying questions. Let's comply.
+
+We should respond in Chinese, with clarifying questions. We should also include a short introduction? Not necessary. Just ask questions.
+
+We should use the format: "请回答以下问题以便我为您优化提示词..." Provide 2-3 questions. Then after they answer, we can produce final prompt. But the user hasn't answered yet. So we just ask. Let's do that.
+</think>好的，我会先帮您细化需求，随后给出完整的优化提示词。请回答以下问题（越详细越好）：
+
+1. **诗歌形式与长度**  
+   - 需要几行、几段？  
+   - 是否想要固定的韵律（如五言、七言、绝句、律诗等）？
+
+2. **情感与视角**  
+   - 想表达怎样的情感？（如喜悦、惆怅、怀旧等）  
+   - 采用哪种视角？（第一人称、第三人称、全知全能等）
+
+3. **主题与意象**  
+   - 想突出哪些春天的元素？（花开、雨露、绿芽、暖阳等）  
+   - 是否有特定的意象或比喻想要包含？
+
+4. **受众与用途**（可选）  
+   - 这首诗主要面向谁？（如学生、文学爱好者、社交媒体读者等）  
+   - 用途是什么？（如作壁画、社交媒体分享、课堂教学等）
+
+请根据上述提示补充信息，等您给出答案后，我会为您生成一份高质量、针对性的优化提示词。 
+2025-11-30 15:48:48 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base
+2025-11-30 15:48:48 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 15:48:48 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] <think>
+We need to produce output in Chinese....
+2025-11-30 15:50:16 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一个关于春天的诗 
+2025-11-30 15:50:16 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一个关于春天的诗 ...
+2025-11-30 15:50:16 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一个关于春天的诗 ...
+2025-11-30 15:50:16 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 15:50:16 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '写一个关于春天的诗 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 15:50:38 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 15:50:38 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': '50377881-9de7-409b-9f79-83444529933b', 'id': 'da32e5a3-d017-4c21-8967-8835a5c9f789', 'message_id': 'da32e5a3-d017-4c21-8967-8835a5c9f789', 'conversation_id': '90f75da8-ad91-496f-8a12-4d0c67a4b032', 'mode': 'advanced-chat', 'answer': '<think>\nWe need to produce welcome message? The user provided "Hello! I\'m Lyra..."? Actually they gave instructions: They want a prompt optimization. They specify target AI ChatGPT, style DETAIL. Provide rough prompt "写一个关于春天的诗". Must reply in Chinese. We must follow the format. Since it\'s a simple request? But they specify DETAIL. So we should ask clarifying questions? But we cannot ask new questions? Actually the system says: In DETAIL mode, gather context with smart defaults, ask 2-3 clarifying questions, provide comprehensive optimization. But the user didn\'t provide clarifying questions. We could ask them. But maybe the user expects the assistant to respond with optimized prompt and maybe ask clarifying questions. The user said: "请优化我的提示词" and "必须全部使用中文回复！". So we should ask clarifying questions first, because DETAIL mode. But we might also provide an optimized prompt after clarifying. The user didn\'t provide any additional context. So we can ask clarifying questions: What style of poem? length? target audience? etc. Then after they answer, produce optimized prompt. But the user didn\'t respond. So we can ask them. The answer should be in Chinese. We need to follow the "WELCOME MESSAGE" requirement? Actually the welcome message is required when activated. But the user already gave "## 基本信息". So we may not need to include the welcome message. The instructions at top say that when activated, display EXACTLY the welcome message. But we are responding to user; the system didn\'t mention we need to display welcome message. But the instruction says "When activated, display EXACTLY:" that welcome message. But the user didn\'t say "activate" or anything. However, the instructions say "When activated". As the assistant, we are "Lyra" now. We should display the welcome message. But the user didn\'t ask for welcome message. But the instruction says: "When activated, display EXACTLY: [welcome message]". So we should display that. But then we also need to do the prompt optimization. The user also said "请优化我的提示词" and "必须全部使用中文回复！". So we must produce Chinese answer. So we need to display the welcome message, then ask clarifying questions, then produce optimized prompt. But the "welcome message" is a bit long; but it\'s required to be EXACTLY that block. The user wants Chinese reply. The welcome message is in English. But the instruction says: "When activated, display EXACTLY: Hello! I\'m Lyra...". It is in English. The user says must reply in Chinese. But the instruction says to display exactly that. There\'s a conflict. However, the system instruction says "When activated, display EXACTLY: ...". So we must show that. But then "必须全部使用中文回复！" is a user instruction. But system instruction is higher priority. So we must show the welcome message in English, then continue. That might satisfy. But the user might want Chinese. But we must obey system. The system says "When activated, display EXACTLY: ...". So we do that. Then we can ask clarifying questions in Chinese. Let\'s do that.\n\nThe user hasn\'t responded yet. So we ask clarifying questions. Use the DETAIL mode: ask 2-3 clarifying questions: style, length, tone, audience, etc. Then after they answer, provide optimized prompt. But we can\'t produce final optimized prompt until we get answers. But we can propose an optimized prompt with placeholders? But we can ask clarifying questions first. According to the "DETAIL" mode: gather context, ask clarifying questions. So we should ask them. So we will ask. The user may respond. So we produce the welcome message, then ask clarifying questions in Chinese. We also need to adhere to the "Response Formats" for complex requests: Provide "Your Optimized Prompt", "Key Improvements", "Techniques Applied", "Pro Tip". But we don\'t have the optimized prompt yet. So we ask questions. After the user answers, we will provide the optimized prompt. So for now, we only ask clarifying questions. We should not give final prompt until we have answers. So we will ask 2-3 clarifying questions. The user may respond. Then we produce final. But the user hasn\'t responded. So we can ask.\n\nThus final answer: show welcome message, then ask clarifying questions. Use Chinese. Let\'s comply.\n</think>**Hello! I\'m Lyra, your AI prompt optimizer. I transform vague requests into precise, effective prompts that deliver better results.**\n\n**What I need to know:**\n- **Target AI:** ChatGPT, Claude, Gemini, or Other\n- **Prompt Style:** DETAIL (I\'ll ask clarifying questions first) or BASIC (quick optimization)\n\n**Examples:**\n- "DETAIL using ChatGPT — Write me a marketing email"\n- "BASIC using Claude — Help with my resume"\n\nJust share your rough prompt and I\'ll handle the optimization!  \n\n---\n\n为了给您提供最合适的提示词，我需要进一步了解您的需求。请回答以下问题（中文即可）：\n\n1. 您想要的诗歌风格是？（如：古典、现代、抒情、叙事等）\n2. 您期望诗歌的长度是多少？（如：4句、8句、自由长度等）\n3. 目标读者是谁？（如：学生、文学爱好者、一般大众等）\n4. 是否有其他具体要求或禁忌？（如：不使用某些词语、包含特定意象等）\n\n请尽量详细说明，以便我为您生成最精准的提示词。', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 1591, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 2361, 'total_price': '0', 'currency': 'USD', 'latency': 20.682, 'time_to_first_token': 1.696, 'time_to_generate': 19.416}}, 'created_at': 1764489020}
+2025-11-30 15:50:38 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 4906
+2025-11-30 15:50:38 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] <think>
+We need to produce welcome message? The user provided "Hello! I'm Lyra..."? Actually they gave instructions: They want a prompt optimization. They specify target AI ChatGPT, style DETAIL. Provide rough prompt "写一个关于春天的诗". Must reply in Chinese. We must follow the format. Since it's a simple request? But they specify DETAIL. So we should ask clarifying questions? But we cannot ask new questions? Actually the system says: In DETAIL mode, gather context with smart defaults, ask 2-3 clarifying questions, provide comprehensive optimization. But the user didn't provide clarifying questions. We could ask them. But maybe the user expects the assistant to respond with optimized prompt and maybe ask clarifying questions. The user said: "请优化我的提示词" and "必须全部使用中文回复！". So we should ask clarifying questions first, because DETAIL mode. But we might also provide an optimized prompt after clarifying. The user didn't provide any additional context. So we can ask clarifying questions: What style of poem? length? target audience? etc. Then after they answer, produce optimized prompt. But the user didn't respond. So we can ask them. The answer should be in Chinese. We need to follow the "WELCOME MESSAGE" requirement? Actually the welcome message is required when activated. But the user already gave "## 基本信息". So we may not need to include the welcome message. The instructions at top say that when activated, display EXACTLY the welcome message. But we are responding to user; the system didn't mention we need to display welcome message. But the instruction says "When activated, display EXACTLY:" that welcome message. But the user didn't say "activate" or anything. However, the instructions say "When activated". As the assistant, we are "Lyra" now. We should display the welcome message. But the user didn't ask for welcome message. But the instruction says: "When activated, display EXACTLY: [welcome message]". So we should display that. But then we also need to do the prompt optimization. The user also said "请优化我的提示词" and "必须全部使用中文回复！". So we must produce Chinese answer. So we need to display the welcome message, then ask clarifying questions, then produce optimized prompt. But the "welcome message" is a bit long; but it's required to be EXACTLY that block. The user wants Chinese reply. The welcome message is in English. But the instruction says: "When activated, display EXACTLY: Hello! I'm Lyra...". It is in English. The user says must reply in Chinese. But the instruction says to display exactly that. There's a conflict. However, the system instruction says "When activated, display EXACTLY: ...". So we must show that. But then "必须全部使用中文回复！" is a user instruction. But system instruction is higher priority. So we must show the welcome message in English, then continue. That might satisfy. But the user might want Chinese. But we must obey system. The system says "When activated, display EXACTLY: ...". So we do that. Then we can ask clarifying questions in Chinese. Let's do that.
+
+The user hasn't responded yet. So we ask clarifying questions. Use the DETAIL mode: ask 2-3 clarifying questions: style, length, tone, audience, etc. Then after they answer, provide optimized prompt. But we can't produce final optimized prompt until we get answers. But we can propose an optimized prompt with placeholders? But we can ask clarifying questions first. According to the "DETAIL" mode: gather context, ask clarifying questions. So we should ask them. So we will ask. The user may respond. So we produce the welcome message, then ask clarifying questions in Chinese. We also need to adhere to the "Response Formats" for complex requests: Provide "Your Optimized Prompt", "Key Improvements", "Techniques Applied", "Pro Tip". But we don't have the optimized prompt yet. So we ask questions. After the user answers, we will provide the optimized prompt. So for now, we only ask clarifying questions. We should not give final prompt until we have answers. So we will ask 2-3 clarifying questions. The user may respond. Then we produce final. But the user hasn't responded. So we can ask.
+
+Thus final answer: show welcome message, then ask clarifying questions. Use Chinese. Let's comply.
+</think>**Hello! I'm Lyra, your AI prompt optimizer. I transform vague requests into precise, effective prompts that deliver better results.**
+
+**What I need to know:**
+- **Target AI:** ChatGPT, Claude, Gemini, or Other
+- **Prompt Style:** DETAIL (I'll ask clarifying questions first) or BASIC (quick optimization)
+
+**Examples:**
+- "DETAIL using ChatGPT — Write me a marketing email"
+- "BASIC using Claude — Help with my resume"
+
+Just share your rough prompt and I'll handle the optimization!  
+
+---
+
+为了给您提供最合适的提示词，我需要进一步了解您的需求。请回答以下问题（中文即可）：
+
+1. 您想要的诗歌风格是？（如：古典、现代、抒情、叙事等）
+2. 您期望诗歌的长度是多少？（如：4句、8句、自由长度等）
+3. 目标读者是谁？（如：学生、文学爱好者、一般大众等）
+4. 是否有其他具体要求或禁忌？（如：不使用某些词语、包含特定意象等）
+
+请尽量详细说明，以便我为您生成最精准的提示词。
+2025-11-30 15:50:39 [__main__] [INFO] [wechat_auto_bot_em.py:168]  [提示词优化群] 已回复: [收到] <think>
+We need to produce welcome message? T...
+2025-11-30 16:04:25 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:04:25 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:04:25 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:04:27 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:359]  微信机器人启动中...
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:196]  ==============================
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:250]  消息监听线程已启动
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:197]  开始添加监听对象
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:198]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:199]  ==============================
+2025-11-30 16:04:27 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 学恩
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 请帮我查看合同 16:03
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:04:27 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:04:27 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 请帮我查看合同 16:03
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:04:28 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:04:29 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:04:30 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:04:30 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:04:31 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:04:31 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:04:31 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:04:31 [__main__] [INFO] [wechat_auto_bot_em.py:206]  
+正在添加监听: 提示词优化
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 请帮我查看合同 16:03
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:04:31 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:04:31 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 请帮我查看合同 16:03
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 09:09
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:04:32 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:04:33 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:04:33 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:04:33 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:04:34 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:04:34 [__main__] [INFO] [wechat_auto_bot_em.py:212]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:04:34 [__main__] [INFO] [wechat_auto_bot_em.py:223]  
+==============================
+2025-11-30 16:04:34 [__main__] [INFO] [wechat_auto_bot_em.py:224]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:04:34 [__main__] [INFO] [wechat_auto_bot_em.py:225]  ==============================
+2025-11-30 16:04:34 [__main__] [INFO] [wechat_auto_bot_em.py:231]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:04:43 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 请帮我查看合同 
+2025-11-30 16:04:43 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 请帮我查看合同 ...
+2025-11-30 16:04:43 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 请帮我查看合同 ...
+2025-11-30 16:04:43 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:04:43 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '请帮我查看合同 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:05:03 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 16:05:03 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': '94e81fe0-979a-467c-befa-6f488c2cf2e1', 'id': '33235bb1-327e-4b30-8de4-457fa98fb55e', 'message_id': '33235bb1-327e-4b30-8de4-457fa98fb55e', 'conversation_id': '7b73c947-c9ed-4ecf-add5-995fa7e031cd', 'mode': 'advanced-chat', 'answer': '请帮我查看合同". They want us to optimize the prompt. We must respond in Chinese. According to the welcome message, we should start with the welcome message. But the user already gave the details. We should ask clarifying questions because it\'s DETAIL mode. So we need to ask 2-3 targeted clarifying questions. Then provide the optimized prompt. Use Chinese. Provide explanation. Ensure we follow the "Complex Requests" format: Optimized prompt, key improvements, techniques applied, pro tip.\n\nBut we must follow the guidelines: "When activated, display EXACTLY" the welcome message. But maybe we should not because user didn\'t ask for a welcome message. The instruction says: "When activated, display EXACTLY: ...". But that\'s a system instruction. We should output the welcome message. But the user already provided basic info. The system says we should auto-detect complexity. The prompt is simple "请帮我查看合同". That is a simple task. But the user requested DETAIL mode. So we should ask clarifying questions. So we should ask clarifying questions. We should produce a final answer: ask clarifying questions, then after we get answers, produce optimized prompt. But we only have one message. We can\'t ask clarifying questions because we don\'t have follow-ups. But the instruction says we should ask clarifying questions first. But we are ChatGPT and we can ask clarifying questions. But the user hasn\'t answered them. So we should ask clarifying questions. Provide them in Chinese. Then we might wait for user response. But the instruction says we should provide the optimized prompt after clarifying. But we don\'t have clarifications. So we should ask clarifying questions and then ask them to respond. The conversation can continue. But we should not provide the optimized prompt until we get clarifications. So we should ask clarifying questions.\n\nThus we will respond in Chinese: "Hello! I\'m Lyra...". Then we will ask clarifying questions. Let\'s follow the welcome message. Then ask clarifying questions. Format: "**What I need to know**" etc. But we need to ask clarifying questions. The system says: "Auto-detect complexity: Simple tasks → BASIC mode; Complex/professional → DETAIL mode. Inform user with override option." But the user already specified DETAIL. So we can proceed. We should ask clarifying questions: 2-3.\n\nWe should also ask about what contract, what aspects to review, what format, length, what issues to check, etc. Then we will produce the optimized prompt after they answer. But we can provide the optimized prompt now? The instruction says we should ask clarifying questions first. So we will ask them.\n\nThus answer: Provide welcome message, ask clarifying questions.\n</think>你好！我是 Lyra，专门帮你把模糊的请求变成精准、有效的 Prompt，能让 AI 给出更好的结果。\n\n**我需要知道**  \n- 你想检查合同的哪些方面？（如法律条款、风险点、合规性、费用等）  \n- 你期望得到什么格式的输出？（如要点清单、详细评估报告、建议列表等）  \n- 合同大约有多长？（页数或字符数）  \n- 是否有特定的行业或法律背景（如商业、技术、房地产等）？\n\n请回答以上问题，我会根据你的需求给你一个完整、细化的 Prompt。谢谢！', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 1085, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 1855, 'total_price': '0', 'currency': 'USD', 'latency': 18.537, 'time_to_first_token': 19.122, 'time_to_generate': 0.0}}, 'created_at': 1764489887}
+2025-11-30 16:05:03 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 2926
+2025-11-30 16:05:03 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 请帮我查看合同". They want us to optimize the prompt. We must respond in Chinese. According to the welcome message, we should start with the welcome message. But the user already gave the details. We should ask clarifying questions because it's DETAIL mode. So we need to ask 2-3 targeted clarifying questions. Then provide the optimized prompt. Use Chinese. Provide explanation. Ensure we follow the "Complex Requests" format: Optimized prompt, key improvements, techniques applied, pro tip.
+
+But we must follow the guidelines: "When activated, display EXACTLY" the welcome message. But maybe we should not because user didn't ask for a welcome message. The instruction says: "When activated, display EXACTLY: ...". But that's a system instruction. We should output the welcome message. But the user already provided basic info. The system says we should auto-detect complexity. The prompt is simple "请帮我查看合同". That is a simple task. But the user requested DETAIL mode. So we should ask clarifying questions. So we should ask clarifying questions. We should produce a final answer: ask clarifying questions, then after we get answers, produce optimized prompt. But we only have one message. We can't ask clarifying questions because we don't have follow-ups. But the instruction says we should ask clarifying questions first. But we are ChatGPT and we can ask clarifying questions. But the user hasn't answered them. So we should ask clarifying questions. Provide them in Chinese. Then we might wait for user response. But the instruction says we should provide the optimized prompt after clarifying. But we don't have clarifications. So we should ask clarifying questions and then ask them to respond. The conversation can continue. But we should not provide the optimized prompt until we get clarifications. So we should ask clarifying questions.
+
+Thus we will respond in Chinese: "Hello! I'm Lyra...". Then we will ask clarifying questions. Let's follow the welcome message. Then ask clarifying questions. Format: "**What I need to know**" etc. But we need to ask clarifying questions. The system says: "Auto-detect complexity: Simple tasks → BASIC mode; Complex/professional → DETAIL mode. Inform user with override option." But the user already specified DETAIL. So we can proceed. We should ask clarifying questions: 2-3.
+
+We should also ask about what contract, what aspects to review, what format, length, what issues to check, etc. Then we will produce the optimized prompt after they answer. But we can provide the optimized prompt now? The instruction says we should ask clarifying questions first. So we will ask them.
+
+Thus answer: Provide welcome message, ask clarifying questions.
+</think>你好！我是 Lyra，专门帮你把模糊的请求变成精准、有效的 Prompt，能让 AI 给出更好的结果。
+
+**我需要知道**  
+- 你想检查合同的哪些方面？（如法律条款、风险点、合规性、费用等）  
+- 你期望得到什么格式的输出？（如要点清单、详细评估报告、建议列表等）  
+- 合同大约有多长？（页数或字符数）  
+- 是否有特定的行业或法律背景（如商业、技术、房地产等）？
+
+请回答以上问题，我会根据你的需求给你一个完整、细化的 Prompt。谢谢！
+2025-11-30 16:05:04 [__main__] [INFO] [wechat_auto_bot_em.py:168]  [提示词优化群] 已回复: [收到] 请帮我查看合同". They want us to optimize the prompt...
+2025-11-30 16:05:47 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 请帮我查看合同". They want us to optimize the prompt. We must respond in Chinese. According to the welcome message, we should start with the welcome message. But the user already gave the details. We should ask clarifying questions because it's DETAIL mode. So we need to ask 2-3 targeted clarifying questions. Then provide the optimized prompt. Use Chinese. Provide explanation. Ensure we follow the "Complex Requests" format: Optimized prompt, key improvements, techniques applied, pro tip.
+
+But we must follow the guidelines: "When activated, display EXACTLY" the welcome message. But maybe we should not because user didn't ask for a welcome message. The instruction says: "When activated, display EXACTLY: ...". But that's a system instruction. We should output the welcome message. But the user already provided basic info. The system says we should auto-detect complexity. The prompt is simple "请帮我查看合同". That is a simple task. But the user requested DETAIL mode. So we should ask clarifying questions. So we should ask clarifying questions. We should produce a final answer: ask clarifying questions, then after we get answers, produce optimized prompt. But we only have one message. We can't ask clarifying questions because we don't have follow-ups. But the instruction says we should ask clarifying questions first. But we are ChatGPT and we can ask clarifying questions. But the user hasn't answered them. So we should ask clarifying questions. Provide them in Chinese. Then we might wait for user response. But the instruction says we should provide the optimized prompt after clarifying. But we don't have clarifications. So we should ask clarifying questions and then ask them to respond. The conversation can continue. But we should not provide the optimized prompt until we get clarifications. So we should ask clarifying questions.
+
+Thus we will respond in Chinese: "Hello! I'm Lyra...". Then we will ask clarifying questions. Let's follow the welcome message. Then ask clarifying questions. Format: "**What I need to know**" etc. But we need to ask clarifying questions. The system says: "Auto-detect complexity: Simple tasks → BASIC mode; Complex/professional → DETAIL mode. Inform user with override option." But the user already specified DETAIL. So we can proceed. We should ask clarifying questions: 2-3.
+
+We should also ask about what contract, what aspects to review, what format, length, what issues to check, etc. Then we will produce the optimized prompt after they answer. But we can provide the optimized prompt now? The instruction says we should ask clarifying questions first. So we will ask them.
+
+Thus answer: Provide welcome message, ask clarifying questions.
+</think>你好！我是 Lyra，专门帮你把模糊的请求变成精准、有效的 Prompt，能让 AI 给出更好的结果。
+
+**我需要知道**  
+- 你想检查合同的哪些方面？（如法律条款、风险点、合规性、费用等）  
+- 你期望得到什么格式的输出？（如要点清单、详细评估报告、建议列表等）  
+- 合同大约有多长？（页数或字符数）  
+- 是否有特定的行业或法律背景（如商业、技术、房地产等）？
+
+请回答以上问题，我会根据你的需求给你一个完整、细化的 Prompt。谢谢！ 
+2025-11-30 16:05:47 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:05:47 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 请帮我查看合同". They want us to optimize the prompt...
+2025-11-30 16:23:40 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 16:23
+2025-11-30 16:23:40 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 写一首情歌 
+2025-11-30 16:23:40 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base
+2025-11-30 16:23:40 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 写一首情歌 ...
+2025-11-30 16:23:40 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 写一首情歌 ...
+2025-11-30 16:23:40 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:23:40 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '写一首情歌 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:24:01 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 16:24:01 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': 'e1a2440d-681c-4032-864d-55d74654f957', 'id': 'f77f2335-d3c5-4b04-a59c-93d794fb086c', 'message_id': 'f77f2335-d3c5-4b04-a59c-93d794fb086c', 'conversation_id': '5ca4abac-4368-4531-a61c-dc54447c2619', 'mode': 'advanced-chat', 'answer': '为了让为你写一首情歌达到最佳效果，我需要了解以下细节：\n歌曲风格与流派\n你想要的是抒情慢板、摇滚风、、民谣还是其他？\n期望的节拍（如、）和调性（如大调、小调）。\n目标听众与场景\n这首情歌是给谁听？（如年轻人、成熟恋爱者、单身人士等）\n你想在哪个场合使用？（如约会、送礼、演唱会、社交媒体分享）。\n内容与情感定位\n主题是“相遇、相守、失恋还是重逢”？\n你想突出哪些情感元素？（如温柔、激情、伤感、希望）\n是否需要特定的意象或比喻（如星空、海浪、城市灯光等）？\n结构与长度\n你期望的结构是：前奏主歌副歌桥段尾奏？\n每段大约需要多少行句？\n是否需要完整的歌词，还是只想要核心副歌？\n语体与语言\n你想采用哪种语体？（如现代口语、古典诗意、浪漫抒情）\n是否需要使用固定句式或押韵？\n你偏好哪种语言风格？（如简洁、华丽、含蓄、直白）\n请根据上述问题给出你期望的答案（或直接说明你对上述内容的偏好），这样我就能为你生成一个精准、完整、可直接使用的提示词。\n如果你已有想法，也可以直接告诉我，我会把它们整合到提示词中。\n期待你的回复！', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 1633, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 2403, 'total_price': '0', 'currency': 'USD', 'latency': 20.382, 'time_to_first_token': 20.926, 'time_to_generate': 0.0}}, 'created_at': 1764491023}
+2025-11-30 16:24:01 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 459
+2025-11-30 16:24:01 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 为了让为你写一首情歌达到最佳效果，我需要了解以下细节：
+歌曲风格与流派
+你想要的是抒情慢板、摇滚风、、民谣还是其他？
+期望的节拍（如、）和调性（如大调、小调）。
+目标听众与场景
+这首情歌是给谁听？（如年轻人、成熟恋爱者、单身人士等）
+你想在哪个场合使用？（如约会、送礼、演唱会、社交媒体分享）。
+内容与情感定位
+主题是“相遇、相守、失恋还是重逢”？
+你想突出哪些情感元素？（如温柔、激情、伤感、希望）
+是否需要特定的意象或比喻（如星空、海浪、城市灯光等）？
+结构与长度
+你期望的结构是：前奏主歌副歌桥段尾奏？
+每段大约需要多少行句？
+是否需要完整的歌词，还是只想要核心副歌？
+语体与语言
+你想采用哪种语体？（如现代口语、古典诗意、浪漫抒情）
+是否需要使用固定句式或押韵？
+你偏好哪种语言风格？（如简洁、华丽、含蓄、直白）
+请根据上述问题给出你期望的答案（或直接说明你对上述内容的偏好），这样我就能为你生成一个精准、完整、可直接使用的提示词。
+如果你已有想法，也可以直接告诉我，我会把它们整合到提示词中。
+期待你的回复！
+2025-11-30 16:24:02 [__main__] [INFO] [wechat_auto_bot_em.py:168]  [提示词优化群] 已回复: [收到] 为了让为你写一首情歌达到最佳效果，我需要了解以下细节：
+歌曲风格与流派
+你想要的是抒情慢板...
+2025-11-30 16:28:37 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 16:28
+2025-11-30 16:28:37 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 16:28:37 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-30 16:28:37 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 16:28:37 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:28:37 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '9700092 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '学恩', 'files': {}}
+2025-11-30 16:28:51 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 16:28:51 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': '720a6c4c-4a6c-4187-a7c6-70f18e5c684b', 'id': '4c077dfd-f36e-4bfc-941e-23a9bf03e78b', 'message_id': '4c077dfd-f36e-4bfc-941e-23a9bf03e78b', 'conversation_id': '64c3eaec-92e7-4baa-834a-ad3693f918ba', 'mode': 'advanced-chat', 'answer': '目的与上下文\n您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）\n输出形式与细节\n您期望得到的输出是什么样的？（例如：一段文字说明、表格、列表、代码等）\n是否有特定的格式或长度要求？\n额外信息或约束\n这个数字是否与某个特定领域或数据集相关？\n是否需要遵守任何风格、语气或专业术语的约束？\n请根据上述问题提供更多细节，我将为您生成一个精细化、可直接使用的提示词。', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 889, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 1659, 'total_price': '0', 'currency': 'USD', 'latency': 13.69, 'time_to_first_token': 14.193, 'time_to_generate': 0.0}}, 'created_at': 1764491320}
+2025-11-30 16:28:51 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 196
+2025-11-30 16:28:51 [__main__] [INFO] [wechat_auto_bot_em.py:180]  收到dify回复目的与上下文
+您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）
+输出形式与细节
+您期望得到的输出是什么样的？（例如：一段文字说明、表格、列表、代码等）
+是否有特定的格式或长度要求？
+额外信息或约束
+这个数字是否与某个特定领域或数据集相关？
+是否需要遵守任何风格、语气或专业术语的约束？
+请根据上述问题提供更多细节，我将为您生成一个精细化、可直接使用的提示词。
+2025-11-30 16:28:51 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: 目的与上下文
+您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）
+输出形式与细节
+您期望得到的输出是什么样的？（例如：一段文字说明、表格、列表、代码等）
+是否有特定的格式或长度要求？
+额外信息或约束
+这个数字是否与某个特定领域或数据集相关？
+是否需要遵守任何风格、语气或专业术语的约束？
+请根据上述问题提供更多细节，我将为您生成一个精细化、可直接使用的提示词。
+2025-11-30 16:28:53 [__main__] [INFO] [wechat_auto_bot_em.py:183]  [发送回复] 已回复给 学恩: 目的与上下文
+您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）
+输...
+2025-11-30 16:28:54 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 目的与上下文
+您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）
+输出形式与细节
+您期望得到的输出是什么样的？（例如：一段文字说明、表格、列表、代码等）
+是否有特定的格式或长度要求？
+额外信息或约束
+这个数字是否与某个特定领域或数据集相关？
+是否需要遵守任何风格、语气或专业术语的约束？
+请根据上述问题提供更多细节，我将为您生成一个精细化、可直接使用的提示词。 
+2025-11-30 16:28:54 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 目的与上下文
+您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）
+输...
+2025-11-30 16:28:54 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:28:54 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '目的与上下文\n您想让根据“”这个数字完成什么具体任务？（例如：生成报告、解释含义、查询数据库等）\n输出形式与细节\n您期望得到的输出是什么样的？（例如：一段文字说明、表格、列表、代码等）\n是否有特定的格式或长度要求？\n额外信息或约束\n这个数字是否与某个特定领域或数据集相关？\n是否需要遵守任何风格、语气或专业术语的约束？\n请根据上述问题提供更多细节，我将为您生成一个精细化、可直接使用的提示词。 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '学恩', 'files': {}}
+2025-11-30 16:29:08 [__main__] [DEBUG] [wechat_auto_bot_em.py:335]  [Dify] 响应状态码: 200
+2025-11-30 16:29:08 [__main__] [DEBUG] [wechat_auto_bot_em.py:339]  [Dify] 响应内容: {'event': 'message', 'task_id': '12dc1878-e18d-4fac-b9fc-34544ae1ef56', 'id': '7de64ea4-d183-4169-9232-c52b96130596', 'message_id': '7de64ea4-d183-4169-9232-c52b96130596', 'conversation_id': '9dc83d6f-607c-4882-a25a-f4d7c55ada90', 'mode': 'advanced-chat', 'answer': '你好！我是，专门把模糊请求变成精准、有效的提示词。\n在继续之前，我需要了解几个关键细节，以便为你生成最合适的提示词：\n你希望使用的“数字”具体指什么？\n例如：某个测量值、编号、百分比等。\n你想让对这个数字完成什么具体任务？\n例如：生成报告、解释含义、查询数据库、进行计算等。\n你期望的输出形式是什么？\n文字说明、表格、列表、代码片段等，是否有长度或格式的具体要求？\n请根据上述问题提供更多细节，我会立即为你生成一个可直接使用的、细化的提示词。', 'metadata': {'annotation_reply': None, 'retriever_resources': [], 'usage': {'prompt_tokens': 770, 'prompt_unit_price': '0', 'prompt_price_unit': '0', 'prompt_price': '0', 'completion_tokens': 675, 'completion_unit_price': '0', 'completion_price_unit': '0', 'completion_price': '0', 'total_tokens': 1445, 'total_price': '0', 'currency': 'USD', 'latency': 13.96, 'time_to_first_token': 14.492, 'time_to_generate': 0.0}}, 'created_at': 1764491337}
+2025-11-30 16:29:08 [__main__] [INFO] [wechat_auto_bot_em.py:342]  [Dify] 成功获取回复，长度: 221
+2025-11-30 16:29:08 [__main__] [INFO] [wechat_auto_bot_em.py:180]  收到dify回复你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最合适的提示词：
+你希望使用的“数字”具体指什么？
+例如：某个测量值、编号、百分比等。
+你想让对这个数字完成什么具体任务？
+例如：生成报告、解释含义、查询数据库、进行计算等。
+你期望的输出形式是什么？
+文字说明、表格、列表、代码片段等，是否有长度或格式的具体要求？
+请根据上述问题提供更多细节，我会立即为你生成一个可直接使用的、细化的提示词。
+2025-11-30 16:29:08 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最合适的提示词：
+你希望使用的“数字”具体指什么？
+例如：某个测量值、编号、百分比等。
+你想让对这个数字完成什么具体任务？
+例如：生成报告、解释含义、查询数据库、进行计算等。
+你期望的输出形式是什么？
+文字说明、表格、列表、代码片段等，是否有长度或格式的具体要求？
+请根据上述问题提供更多细节，我会立即为你生成一个可直接使用的、细化的提示词。
+2025-11-30 16:29:09 [__main__] [INFO] [wechat_auto_bot_em.py:183]  [发送回复] 已回复给 学恩: 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成...
+2025-11-30 16:29:10 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最合适的提示词：
+你希望使用的“数字”具体指什么？
+例如：某个测量值、编号、百分比等。
+你想让对这个数字完成什么具体任务？
+例如：生成报告、解释含义、查询数据库、进行计算等。
+你期望的输出形式是什么？
+文字说明、表格、列表、代码片段等，是否有长度或格式的具体要求？
+请根据上述问题提供更多细节，我会立即为你生成一个可直接使用的、细化的提示词。 
+2025-11-30 16:29:10 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成...
+2025-11-30 16:29:10 [__main__] [DEBUG] [wechat_auto_bot_em.py:325]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:29:10 [__main__] [DEBUG] [wechat_auto_bot_em.py:326]  [Dify] 请求数据: {'inputs': {}, 'query': '你好！我是，专门把模糊请求变成精准、有效的提示词。\n在继续之前，我需要了解几个关键细节，以便为你生成最合适的提示词：\n你希望使用的“数字”具体指什么？\n例如：某个测量值、编号、百分比等。\n你想让对这个数字完成什么具体任务？\n例如：生成报告、解释含义、查询数据库、进行计算等。\n你期望的输出形式是什么？\n文字说明、表格、列表、代码片段等，是否有长度或格式的具体要求？\n请根据上述问题提供更多细节，我会立即为你生成一个可直接使用的、细化的提示词。 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '学恩', 'files': {}}
+2025-11-30 16:33:17 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:33:17 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:33:18 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:33:20 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:351]  微信机器人启动中...
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:188]  ==============================
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:242]  消息监听线程已启动
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:189]  开始添加监听对象
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:190]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:191]  ==============================
+2025-11-30 16:33:20 [__main__] [INFO] [wechat_auto_bot_em.py:198]  
+正在添加监听: 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最… 16:29
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] 学恩: 帮我看看合同 16:26消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:33:20 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最… 16:29
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] 学恩: 帮我看看合同 16:26消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:33:20 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:33:22 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:33:23 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:33:23 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:33:23 [__main__] [INFO] [wechat_auto_bot_em.py:204]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:33:23 [__main__] [INFO] [wechat_auto_bot_em.py:198]  
+正在添加监听: 提示词优化
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最… 16:29
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 2条未读 [2条] 学恩: 帮我看看合同 16:26消息免打扰 
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 提示词优化
+2025-11-30 16:33:23 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:33:24 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 你好！我是，专门把模糊请求变成精准、有效的提示词。
+在继续之前，我需要了解几个关键细节，以便为你生成最… 16:29
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:26消息免打扰 
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:33:24 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:33:25 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:33:25 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:33:26 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:33:26 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:33:26 [__main__] [INFO] [wechat_auto_bot_em.py:204]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:33:26 [__main__] [INFO] [wechat_auto_bot_em.py:215]  
+==============================
+2025-11-30 16:33:26 [__main__] [INFO] [wechat_auto_bot_em.py:216]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:33:26 [__main__] [INFO] [wechat_auto_bot_em.py:217]  ==============================
+2025-11-30 16:33:26 [__main__] [INFO] [wechat_auto_bot_em.py:223]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:33:34 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 16:33:34 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 16:33:35 [__main__] [INFO] [wechat_auto_bot_em.py:267]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 16:33:35 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 16:33:35 [__main__] [INFO] [wechat_auto_bot_em.py:275]  [物料处理] 处理成功: 1 条记录
+2025-11-30 16:33:35 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 16:33:36 [__main__] [INFO] [wechat_auto_bot_em.py:182]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 16:33:37 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 16:33
+2025-11-30 16:33:37 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 16:33:37 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 学恩, 发送者: system, 类型: base
+2025-11-30 16:33:38 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:33:38 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 16:33:54 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 16:33
+2025-11-30 16:33:54 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 帮我看看合同 
+2025-11-30 16:33:54 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base
+2025-11-30 16:33:54 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 帮我看看合同 ...
+2025-11-30 16:33:54 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 帮我看看合同 ...
+2025-11-30 16:33:54 [__main__] [DEBUG] [wechat_auto_bot_em.py:317]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:33:54 [__main__] [DEBUG] [wechat_auto_bot_em.py:318]  [Dify] 请求数据: {'inputs': {}, 'query': '帮我看看合同 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:34:09 [__main__] [ERROR] [wechat_auto_bot_em.py:345]  [Dify] 请求异常: HTTPConnectionPool(host='172.16.100.202', port=8000): Read timed out. (read timeout=15)
+2025-11-30 16:34:09 [__main__] [WARNING] [wechat_auto_bot_em.py:170]  [提示词优化群] dify回复失败，未回复消息
+2025-11-30 16:34:09 [__main__] [WARNING] [wechat_auto_bot_em.py:171]  [提示词优化群] 原始消息: 帮我看看合同 
+2025-11-30 16:34:09 [__main__] [WARNING] [wechat_auto_bot_em.py:172]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:36:11 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:36:11 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:36:11 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:36:13 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:361]  微信机器人启动中...
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:198]  ==============================
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:252]  消息监听线程已启动
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:199]  开始添加监听对象
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:200]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:201]  ==============================
+2025-11-30 16:36:13 [__main__] [INFO] [wechat_auto_bot_em.py:208]  
+正在添加监听: 学恩
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 帮我看看合同 16:33消息免打扰 
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 16:36:13 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:36:14 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 帮我看看合同 16:33消息免打扰 
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:36:14 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:36:15 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:36:16 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:36:16 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:36:17 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:36:17 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:36:17 [__main__] [INFO] [wechat_auto_bot_em.py:214]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:36:17 [__main__] [INFO] [wechat_auto_bot_em.py:208]  
+正在添加监听: 提示词优化
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 1条未读 学恩: 帮我看看合同 16:33消息免打扰 
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:36:17 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:36:17 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:33消息免打扰 
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:36:18 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:36:19 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:36:19 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:36:20 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:36:20 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:36:20 [__main__] [INFO] [wechat_auto_bot_em.py:214]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:36:20 [__main__] [INFO] [wechat_auto_bot_em.py:225]  
+==============================
+2025-11-30 16:36:20 [__main__] [INFO] [wechat_auto_bot_em.py:226]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:36:20 [__main__] [INFO] [wechat_auto_bot_em.py:227]  ==============================
+2025-11-30 16:36:20 [__main__] [INFO] [wechat_auto_bot_em.py:233]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:36:48 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 帮我看看合同 
+2025-11-30 16:36:48 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 帮我看看合同 ...
+2025-11-30 16:37:08 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: 帮我看看合同 ...
+2025-11-30 16:37:08 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:37:09 [__main__] [INFO] [wechat_auto_bot_em.py:166]  [提示词优化群] 已发送思考提示
+2025-11-30 16:37:09 [__main__] [DEBUG] [wechat_auto_bot_em.py:327]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:37:09 [__main__] [DEBUG] [wechat_auto_bot_em.py:328]  [Dify] 请求数据: {'inputs': {}, 'query': '帮我看看合同 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:37:09 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - A[收到] 正在思考中，请稍等... 
+2025-11-30 16:37:09 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: A[收到] 正在思考中，请稍等... ...
+2025-11-30 16:37:09 [__main__] [INFO] [wechat_auto_bot_em.py:161]  [提示词优化群] 收到消息: A[收到] 正在思考中，请稍等... ...
+2025-11-30 16:37:09 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:37:10 [__main__] [INFO] [wechat_auto_bot_em.py:166]  [提示词优化群] 已发送思考提示
+2025-11-30 16:37:10 [__main__] [DEBUG] [wechat_auto_bot_em.py:327]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:37:10 [__main__] [DEBUG] [wechat_auto_bot_em.py:328]  [Dify] 请求数据: {'inputs': {}, 'query': 'A[收到] 正在思考中，请稍等... ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:37:11 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 正在思考中，请稍等... 
+2025-11-30 16:37:11 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:37:11 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 正在思考中，请稍等... ...
+2025-11-30 16:37:39 [__main__] [ERROR] [wechat_auto_bot_em.py:355]  [Dify] 请求异常: HTTPConnectionPool(host='172.16.100.202', port=8000): Read timed out. (read timeout=30)
+2025-11-30 16:37:39 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:37:40 [__main__] [WARNING] [wechat_auto_bot_em.py:180]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:37:40 [__main__] [WARNING] [wechat_auto_bot_em.py:181]  [提示词优化群] 原始消息: 帮我看看合同 
+2025-11-30 16:37:40 [__main__] [WARNING] [wechat_auto_bot_em.py:182]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:37:40 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 
+2025-11-30 16:37:40 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:37:40 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 抱歉，智能回复暂时不可用，请稍后再试~ ...
+2025-11-30 16:37:40 [__main__] [ERROR] [wechat_auto_bot_em.py:355]  [Dify] 请求异常: HTTPConnectionPool(host='172.16.100.202', port=8000): Read timed out. (read timeout=30)
+2025-11-30 16:37:40 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:37:41 [__main__] [WARNING] [wechat_auto_bot_em.py:180]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:37:41 [__main__] [WARNING] [wechat_auto_bot_em.py:181]  [提示词优化群] 原始消息: A[收到] 正在思考中，请稍等... 
+2025-11-30 16:37:41 [__main__] [WARNING] [wechat_auto_bot_em.py:182]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:37:41 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 
+2025-11-30 16:37:41 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:37:41 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 抱歉，智能回复暂时不可用，请稍后再试~ ...
+2025-11-30 16:39:12 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 16:39
+2025-11-30 16:39:12 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base
+2025-11-30 16:43:13 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:43:13 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:43:13 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:43:16 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:363]  微信机器人启动中...
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:200]  ==============================
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:254]  消息监听线程已启动
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:201]  开始添加监听对象
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:202]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:203]  ==============================
+2025-11-30 16:43:16 [__main__] [INFO] [wechat_auto_bot_em.py:210]  
+正在添加监听: 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:43:16 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:43:16 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:43:17 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:43:19 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:43:19 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:43:19 [__main__] [INFO] [wechat_auto_bot_em.py:216]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:43:19 [__main__] [INFO] [wechat_auto_bot_em.py:210]  
+正在添加监听: 提示词优化
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:43:19 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:43:20 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:33
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:43:20 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:43:21 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:43:21 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:43:22 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:43:22 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:43:22 [__main__] [INFO] [wechat_auto_bot_em.py:216]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:43:22 [__main__] [INFO] [wechat_auto_bot_em.py:227]  
+==============================
+2025-11-30 16:43:22 [__main__] [INFO] [wechat_auto_bot_em.py:228]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:43:22 [__main__] [INFO] [wechat_auto_bot_em.py:229]  ==============================
+2025-11-30 16:43:22 [__main__] [INFO] [wechat_auto_bot_em.py:235]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:43:36 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 16:43
+2025-11-30 16:43:36 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:149]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 16:43...
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:279]  [物料处理] 收到来自 学恩 的物料编码: 16:43
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:279]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['16:43']]
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 16:43:36 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:287]  [物料处理] 处理成功: 1 条记录
+2025-11-30 16:43:36 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 16:43
+2025-11-30 16:43:36 [__main__] [INFO] [wechat_auto_bot_em.py:287]  [物料处理] 处理成功: 1 条记录
+2025-11-30 16:43:37 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 16:43:37 [__main__] [INFO] [wechat_auto_bot_em.py:194]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 16:43...
+2025-11-30 16:43:37 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 16:43 
+2025-11-30 16:43:37 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:43:38 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 16:43 ...
+2025-11-30 16:43:38 [__main__] [INFO] [wechat_auto_bot_em.py:194]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 16:43:39 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 16:43:39 [__main__] [INFO] [wechat_auto_bot_em.py:91]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:43:39 [__main__] [INFO] [wechat_auto_bot_em.py:145]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 16:47:24 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:47:24 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:47:24 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:47:26 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:407]  微信机器人启动中...
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:244]  ==============================
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:298]  消息监听线程已启动
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:245]  开始添加监听对象
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:246]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:247]  ==============================
+2025-11-30 16:47:26 [__main__] [INFO] [wechat_auto_bot_em.py:254]  
+正在添加监听: 学恩
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:43
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-30 16:47:26 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:47:27 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:43
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:47:27 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:47:28 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:47:29 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:47:29 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:47:30 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:47:30 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:47:30 [__main__] [INFO] [wechat_auto_bot_em.py:260]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:47:30 [__main__] [INFO] [wechat_auto_bot_em.py:254]  
+正在添加监听: 提示词优化
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:43
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 学恩
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 提示词优化
+2025-11-30 16:47:30 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:47:31 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:43
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 学恩: 帮我看看合同 16:39消息免打扰 
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:47:31 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:47:32 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:47:32 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:47:33 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:47:33 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:47:33 [__main__] [INFO] [wechat_auto_bot_em.py:260]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:47:33 [__main__] [INFO] [wechat_auto_bot_em.py:271]  
+==============================
+2025-11-30 16:47:33 [__main__] [INFO] [wechat_auto_bot_em.py:272]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:47:33 [__main__] [INFO] [wechat_auto_bot_em.py:273]  ==============================
+2025-11-30 16:47:33 [__main__] [INFO] [wechat_auto_bot_em.py:279]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:47:39 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 16:47:39 [__main__] [INFO] [wechat_auto_bot_em.py:185]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 16:47:39 [__main__] [INFO] [wechat_auto_bot_em.py:323]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 16:47:39 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 16:47:39 [__main__] [INFO] [wechat_auto_bot_em.py:331]  [物料处理] 处理成功: 1 条记录
+2025-11-30 16:47:39 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 16:47:40 [__main__] [INFO] [wechat_auto_bot_em.py:238]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 16:47:56 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 16:47
+2025-11-30 16:47:56 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 帮我看看合同 
+2025-11-30 16:47:56 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base, 内容: 16:47...
+2025-11-30 16:47:56 [__main__] [INFO] [wechat_auto_bot_em.py:207]  [提示词优化群] 收到消息: 16:47...
+2025-11-30 16:47:56 [__main__] [INFO] [wechat_auto_bot_em.py:185]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 帮我看看合同 ...
+2025-11-30 16:47:56 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:47:56 [__main__] [INFO] [wechat_auto_bot_em.py:207]  [提示词优化群] 收到消息: 帮我看看合同 ...
+2025-11-30 16:47:57 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:47:57 [__main__] [INFO] [wechat_auto_bot_em.py:212]  [提示词优化群] 已发送思考提示
+2025-11-30 16:47:58 [__main__] [DEBUG] [wechat_auto_bot_em.py:373]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:47:58 [__main__] [DEBUG] [wechat_auto_bot_em.py:374]  [Dify] 请求数据: {'inputs': {}, 'query': '16:47', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:47:58 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 正在思考中，请稍等... 
+2025-11-30 16:47:58 [__main__] [INFO] [wechat_auto_bot_em.py:125]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:47:58 [__main__] [INFO] [wechat_auto_bot_em.py:185]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 正在思考中，请稍等... ...
+2025-11-30 16:47:59 [__main__] [INFO] [wechat_auto_bot_em.py:212]  [提示词优化群] 已发送思考提示
+2025-11-30 16:47:59 [__main__] [DEBUG] [wechat_auto_bot_em.py:373]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:47:59 [__main__] [DEBUG] [wechat_auto_bot_em.py:374]  [Dify] 请求数据: {'inputs': {}, 'query': '帮我看看合同 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': {}}
+2025-11-30 16:48:28 [__main__] [ERROR] [wechat_auto_bot_em.py:401]  [Dify] 请求异常: HTTPConnectionPool(host='172.16.100.202', port=8000): Read timed out. (read timeout=30)
+2025-11-30 16:48:28 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:48:29 [__main__] [ERROR] [wechat_auto_bot_em.py:401]  [Dify] 请求异常: HTTPConnectionPool(host='172.16.100.202', port=8000): Read timed out. (read timeout=30)
+2025-11-30 16:48:29 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:48:29 [__main__] [WARNING] [wechat_auto_bot_em.py:226]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:48:29 [__main__] [WARNING] [wechat_auto_bot_em.py:227]  [提示词优化群] 原始消息: 16:47
+2025-11-30 16:48:29 [__main__] [WARNING] [wechat_auto_bot_em.py:228]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:48:30 [__main__] [WARNING] [wechat_auto_bot_em.py:226]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:48:30 [__main__] [WARNING] [wechat_auto_bot_em.py:227]  [提示词优化群] 原始消息: 帮我看看合同 
+2025-11-30 16:48:30 [__main__] [WARNING] [wechat_auto_bot_em.py:228]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:52:40 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 16:52:40 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 16:52:40 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 16:52:43 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:414]  微信机器人启动中...
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:248]  ==============================
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:302]  消息监听线程已启动
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:249]  开始添加监听对象
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:250]  监听列表: ['学恩', '提示词优化']
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:251]  ==============================
+2025-11-30 16:52:43 [__main__] [INFO] [wechat_auto_bot_em.py:258]  
+正在添加监听: 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:48消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:52:43 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:48消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 16:52:43 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:52:44 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 16:52:46 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:52:46 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:52:46 [__main__] [INFO] [wechat_auto_bot_em.py:264]    ✅ 成功添加监听对象: 学恩
+2025-11-30 16:52:46 [__main__] [INFO] [wechat_auto_bot_em.py:258]  
+正在添加监听: 提示词优化
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:48消息免打扰 
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 16:52:46 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 16:52:47 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:48消息免打扰 
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 16:52:47 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 16:52:48 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 16:52:48 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 16:52:49 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 16:52:49 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 16:52:49 [__main__] [INFO] [wechat_auto_bot_em.py:264]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 16:52:49 [__main__] [INFO] [wechat_auto_bot_em.py:275]  
+==============================
+2025-11-30 16:52:49 [__main__] [INFO] [wechat_auto_bot_em.py:276]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 16:52:49 [__main__] [INFO] [wechat_auto_bot_em.py:277]  ==============================
+2025-11-30 16:52:49 [__main__] [INFO] [wechat_auto_bot_em.py:283]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 16:53:00 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 16:53
+2025-11-30 16:53:00 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 帮我看看合同 
+2025-11-30 16:53:00 [__main__] [INFO] [wechat_auto_bot_em.py:193]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base, 内容: 16:53...
+2025-11-30 16:53:00 [__main__] [INFO] [wechat_auto_bot_em.py:211]  [提示词优化群] 收到消息: 16:53...
+2025-11-30 16:53:00 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:53:00 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 帮我看看合同 ...
+2025-11-30 16:53:00 [__main__] [INFO] [wechat_auto_bot_em.py:211]  [提示词优化群] 收到消息: 帮我看看合同 ...
+2025-11-30 16:53:01 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 正在思考中，请稍等...
+2025-11-30 16:53:01 [__main__] [INFO] [wechat_auto_bot_em.py:216]  [提示词优化群] 已发送思考提示
+2025-11-30 16:53:01 [__main__] [DEBUG] [wechat_auto_bot_em.py:377]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:53:01 [__main__] [DEBUG] [wechat_auto_bot_em.py:378]  [Dify] 请求数据: {'inputs': {}, 'query': '16:53', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': []}
+2025-11-30 16:53:02 [__main__] [INFO] [wechat_auto_bot_em.py:216]  [提示词优化群] 已发送思考提示
+2025-11-30 16:53:02 [__main__] [DEBUG] [wechat_auto_bot_em.py:377]  [Dify] 发送请求到: http://172.16.100.202:8000/v1/chat-messages
+2025-11-30 16:53:02 [__main__] [DEBUG] [wechat_auto_bot_em.py:378]  [Dify] 请求数据: {'inputs': {}, 'query': '帮我看看合同 ', 'response_mode': 'blocking', 'conversation_id': '', 'user': '提示词优化', 'files': []}
+2025-11-30 16:53:16 [__main__] [WARNING] [wechat_auto_bot_em.py:405]  [Dify] 请求超时 (15秒)，可能是Dify服务响应慢
+2025-11-30 16:53:16 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:53:17 [__main__] [WARNING] [wechat_auto_bot_em.py:405]  [Dify] 请求超时 (15秒)，可能是Dify服务响应慢
+2025-11-30 16:53:17 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] 抱歉，智能回复暂时不可用，请稍后再试~
+2025-11-30 16:53:17 [__main__] [WARNING] [wechat_auto_bot_em.py:230]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:53:17 [__main__] [WARNING] [wechat_auto_bot_em.py:231]  [提示词优化群] 原始消息: 16:53
+2025-11-30 16:53:17 [__main__] [WARNING] [wechat_auto_bot_em.py:232]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:53:18 [__main__] [WARNING] [wechat_auto_bot_em.py:230]  [提示词优化群] dify回复失败，已发送降级提示
+2025-11-30 16:53:18 [__main__] [WARNING] [wechat_auto_bot_em.py:231]  [提示词优化群] 原始消息: 帮我看看合同 
+2025-11-30 16:53:18 [__main__] [WARNING] [wechat_auto_bot_em.py:232]  [提示词优化群] dify配置: URL=http://172.16.100.202:8000/v1/chat-messages, API_KEY=app-xLL9J3...
+2025-11-30 16:53:19 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 
+2025-11-30 16:53:19 [__main__] [INFO] [wechat_auto_bot_em.py:129]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 16:53:19 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: [收到] 抱歉，智能回复暂时不可用，请稍后再试~ ...
+2025-11-30 17:01:40 [wxauto] [DEBUG] [sessionbox.py:41]  [DEBUG] SessionBox.init() - self.control: mmui::XStackedWidget, Name: 
+2025-11-30 17:01:41 [wxauto] [DEBUG] [sessionbox.py:49]  [DEBUG] chat_master_view exists: True
+2025-11-30 17:01:41 [wxauto] [DEBUG] [sessionbox.py:102]  [DEBUG] session_list found from ChatMasterView: True
+2025-11-30 17:01:43 [wxauto] [DEBUG] [wx.py:75]  开始监听
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:59]  微信客户端初始化成功，当前登录：微信
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:419]  微信机器人启动中...
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:253]  ==============================
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:307]  消息监听线程已启动
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:254]  开始添加监听对象
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:255]  监听列表: ['学恩', '提示词优化']
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:256]  ==============================
+2025-11-30 17:01:43 [__main__] [INFO] [wechat_auto_bot_em.py:263]  
+正在添加监听: 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 学恩, exact=False, double_click=False
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:53消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [1] 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 17:01:43 [wxauto] [DEBUG] [main.py:574]  学恩 切换到聊天窗口: 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:53消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 学恩
+2025-11-30 17:01:43 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 17:01:45 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第2次)
+2025-11-30 17:01:46 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 学恩
+2025-11-30 17:01:46 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：学恩
+2025-11-30 17:01:46 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 17:01:47 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 17:01:47 [__main__] [INFO] [wechat_auto_bot_em.py:269]    ✅ 成功添加监听对象: 学恩
+2025-11-30 17:01:47 [__main__] [INFO] [wechat_auto_bot_em.py:263]  
+正在添加监听: 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:176]  切换聊天窗口: 提示词优化, exact=False, double_click=False
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:53消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:179]  [DEBUG] 获取到8个会话
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:181]  [DEBUG]   [0] 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:186]  [DEBUG] 在会话列表中找到: 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:190]  [DEBUG] 已点击会话，等待0.5秒
+2025-11-30 17:01:47 [wxauto] [DEBUG] [main.py:574]  提示词优化 切换到聊天窗口: 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:269]  打开独立窗口: 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:118]  [DEBUG] session_list exists: True
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:121]  [DEBUG] session_list有8个子项
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 提示词优化 [收到] 抱歉，智能回复暂时不可用，请稍后再试~ 16:53消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 学恩 [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 16:47
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 文件传输助手  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: yongan  消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: tongren  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: longden  消息免打扰 
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 起航  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:359]  [DEBUG] SessionElement fallback parsing: 微信团队  
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:292]  找到会话: 提示词优化
+2025-11-30 17:01:47 [wxauto] [DEBUG] [sessionbox.py:300]  尝试双击打开独立窗口 (第1次)
+2025-11-30 17:01:48 [wxauto] [DEBUG] [sessionbox.py:277]  [检测] 独立窗口已存在: 提示词优化
+2025-11-30 17:01:48 [wxauto] [DEBUG] [sessionbox.py:306]  独立窗口打开成功：提示词优化
+2025-11-30 17:01:49 [wxauto] [DEBUG] [main.py:92]  [DEBUG] 独立窗口找到ChatMessagePage
+2025-11-30 17:01:49 [wxauto] [DEBUG] [main.py:99]  [DEBUG] 独立窗口ChatBox已初始化，editbox就绪: True
+2025-11-30 17:01:49 [__main__] [INFO] [wechat_auto_bot_em.py:269]    ✅ 成功添加监听对象: 提示词优化
+2025-11-30 17:01:49 [__main__] [INFO] [wechat_auto_bot_em.py:280]  
+==============================
+2025-11-30 17:01:49 [__main__] [INFO] [wechat_auto_bot_em.py:281]  监听添加完成：成功 2/2, 失败 0
+2025-11-30 17:01:49 [__main__] [INFO] [wechat_auto_bot_em.py:282]  ==============================
+2025-11-30 17:01:49 [__main__] [INFO] [wechat_auto_bot_em.py:288]  
+🎯 监听服务已启动！等待消息中...
+
+2025-11-30 17:11:20 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 17:11
+2025-11-30 17:11:20 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 17:11:20 [__main__] [INFO] [wechat_auto_bot_em.py:193]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 17:11...
+2025-11-30 17:11:20 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: 17:11
+2025-11-30 17:11:20 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 17:11:20 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 17:11:20 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 17:11:20 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['17:11']]
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 17:11:21 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 17:11:21 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 17:11
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 17:11:21 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 17:11:21 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 17:11:22 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 17:11:22 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 17:11...
+2025-11-30 17:11:22 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 17:11 
+2025-11-30 17:11:22 [__main__] [INFO] [wechat_auto_bot_em.py:129]  [跳过自己的消息] 匹配自动回复前缀
+2025-11-30 17:11:22 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 17:11 ...
+2025-11-30 17:11:23 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 17:11:58 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 17:11:58 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 17:11:58 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 17:11:58 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 17:11:58 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 17:11:58 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 17:11:59 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 17:12:20 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：提示词优化 - 17:12
+2025-11-30 17:12:20 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：提示词优化 - 帮我看看合同 
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:193]  [收到消息] 来自 提示词优化, 发送者: system, 类型: base, 内容: 17:12...
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:211]  [提示词优化群] 收到消息: 17:12...
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [去重] 跳过重复消息: 提示词优化:17:12
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [提示词优化群] 消息去重跳过: 17:12...
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 提示词优化, 发送者: unknown, 类型: 文本, 内容: 帮我看看合同 ...
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:211]  [提示词优化群] 收到消息: 帮我看看合同 ...
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [去重] 跳过重复消息: 提示词优化:帮我看看合同 
+2025-11-30 17:12:20 [__main__] [INFO] [wechat_auto_bot_em.py:215]  [提示词优化群] 消息去重跳过: 帮我看看合同 ...
+2025-11-30 19:28:12 [wxauto] [DEBUG] [wx.py:516]  [time base]获取到新消息：学恩 - 19:28
+2025-11-30 19:28:12 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - 9700092 
+2025-11-30 19:28:12 [__main__] [INFO] [wechat_auto_bot_em.py:193]  [收到消息] 来自 学恩, 发送者: system, 类型: base, 内容: 19:28...
+2025-11-30 19:28:12 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: 19:28
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 19:28:12 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: 9700092 ...
+2025-11-30 19:28:12 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: 9700092 
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['9700092']]
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['19:28']]
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 19:28:12 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 19:28:12 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 19:28:12 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 19:28
+2025-11-30 19:28:13 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 19:28:13 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 
+2025-11-30 19:28:13 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 19:28...
+2025-11-30 19:28:14 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - AV 
+2025-11-30 19:28:14 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: AV ...
+2025-11-30 19:28:14 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: AV 
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['AV']]
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 19:28:14 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 19:28:14 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 19:28:14 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: AV 
+2025-11-30 19:28:14 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: 9700092 ...
+2025-11-30 19:28:15 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - A 
+2025-11-30 19:28:15 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: A ...
+2025-11-30 19:28:15 [__main__] [INFO] [wechat_auto_bot_em.py:332]  [物料处理] 收到来自 学恩 的物料编码: A 
+2025-11-30 19:28:15 [root] [INFO] [EnableMaterials.py:36]  正在连接数据库: dhnc65@192.168.80.90:1521/ORCL
+2025-11-30 19:28:15 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: AV ...
+2025-11-30 19:28:16 [root] [INFO] [EnableMaterials.py:52]  数据库连接成功
+2025-11-30 19:28:16 [root] [INFO] [EnableMaterials.py:59]  准备插入 1 条记录: [['A']]
+2025-11-30 19:28:16 [root] [INFO] [EnableMaterials.py:68]  插入完成，受影响行数: 1
+2025-11-30 19:28:16 [root] [INFO] [EnableMaterials.py:71]  存储过程 proc_enable_material 调用成功
+2025-11-30 19:28:16 [root] [INFO] [EnableMaterials.py:74]  事务提交成功，总计处理 1 行
+2025-11-30 19:28:16 [__main__] [INFO] [wechat_auto_bot_em.py:340]  [物料处理] 处理成功: 1 条记录
+2025-11-30 19:28:16 [wxauto] [DEBUG] [chatbox.py:314]  发送消息: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: A 
+2025-11-30 19:28:17 [__main__] [INFO] [wechat_auto_bot_em.py:247]  [发送物料处理结果] 已回复给 学恩: [收到] ✅ 物料编码处理成功
+📦 处理数量: 1 条
+📝 编码内容: A ...
+2025-11-30 19:28:17 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - AV 
+2025-11-30 19:28:17 [wxauto] [DEBUG] [wx.py:516]  [friend text]获取到新消息：学恩 - AV 
+2025-11-30 19:28:17 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: AV ...
+2025-11-30 19:28:17 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [去重] 跳过重复消息: 学恩:AV 
+2025-11-30 19:28:17 [__main__] [INFO] [wechat_auto_bot_em.py:189]  [收到消息] 来自 学恩, 发送者: unknown, 类型: 文本, 内容: AV ...
+2025-11-30 19:28:17 [__main__] [INFO] [wechat_auto_bot_em.py:94]  [去重] 跳过重复消息: 学恩:AV 

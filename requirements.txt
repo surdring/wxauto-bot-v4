@@ -1,0 +1,60 @@
+# ================================================================
+# 微信自动化机器人依赖配置
+# 项目：wxauto-bot-v4
+# Python版本要求：3.11+ (使用tomllib标准库)
+# 如果使用Python 3.10及以下，需要手动安装 tomli
+# ================================================================
+
+# 微信自动化核心依赖
+# 注意：wxauto使用本地版本 (./wxauto)，已针对微信4.x进行适配
+# 不从PyPI安装：wxauto==39.1.18
+pywin32==311
+comtypes==1.4.13
+
+# 任务调度
+apscheduler==3.10.4
+tzdata==2025.2
+tzlocal==5.3.1
+
+# 配置文件解析 (Python 3.10及以下需要)
+# tomli==2.0.1  # Python 3.11+使用标准库tomllib，无需安装
+
+# 网络请求
+requests==2.32.5
+urllib3==2.5.0
+certifi==2025.10.5
+charset-normalizer==3.4.4
+idna==3.11
+
+# 数据库连接
+oracledb==3.4.1
+
+# 进程管理和内存操作
+psutil==7.1.2
+pymem==1.14.0
+
+# 图像处理和自动化操作
+pillow==12.0.0
+pyautogui==0.9.54
+pyperclip==1.11.0
+
+# PyAutoGUI相关依赖
+pyscreeze==1.0.1
+pygetwindow==0.0.9
+pymsgbox==2.0.1
+pytweening==1.2.0
+pyrect==0.2.0
+mouseinfo==0.1.3
+
+# 其他工具
+tenacity==9.1.2
+colorama==0.4.6
+
+# 注意：以下依赖已包含在wxauto包中，无需单独安装
+# - tenacity (wxauto依赖)
+# - colorama (wxauto依赖)
+# - pillow (wxauto依赖)
+# - psutil (wxauto依赖)
+# - pyperclip (wxauto依赖)
+# - pywin32 (wxauto依赖)
+# - comtypes (wxauto依赖)

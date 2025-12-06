@@ -1,0 +1,220 @@
+2025-10-29 09:43:32 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-10-29 09:43:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:38]  微信客户端初始化成功，当前登录：小肴
+2025-10-29 09:43:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:68]  已加载消息序列配置: 1 个7点序列, 1 个7/14点序列
+2025-10-29 09:43:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:57]  成功加载config配置
+2025-10-29 09:43:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:455]  微信机器人启动中...
+2025-10-29 09:43:32 [tzlocal] [DEBUG] [win32.py:55]  Looking up time zone info from registry
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot._health_check" to job store "default"
+2025-10-29 09:43:32 [apscheduler.scheduler] [INFO] [base.py:214]  Scheduler started
+2025-10-29 09:43:32 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-29 09:43:32 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-29 10:13:32.695554+08:00 (in 1799.993500 seconds)
+2025-10-29 09:43:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:365]  定时任务调度器已启动
+2025-10-29 09:43:32 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: longden, False, False, 0.5
+2025-10-29 09:43:33 [wxauto] [DEBUG] [main.py:201]  longden 切换到聊天窗口: longden
+2025-10-29 09:43:33 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: longden
+2025-10-29 09:43:34 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: longden
+2025-10-29 09:43:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: longden
+2025-10-29 09:43:35 [wxauto] [DEBUG] [main.py:197]  tongren 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("tongren")>
+2025-10-29 09:43:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: tongren
+2025-10-29 09:43:35 [wxauto] [DEBUG] [main.py:197]  客户机器人 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("客户机器人")>
+2025-10-29 09:43:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: 客户机器人
+2025-10-29 09:43:35 [wxauto] [DEBUG] [main.py:197]  老师机器人🤖体验馆 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("老师机器人🤖体验馆")>
+2025-10-29 09:43:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: 老师机器人🤖体验馆
+2025-10-29 09:44:34 [wxauto] [DEBUG] [msg.py:79]  content: 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片, length: 10
+2025-10-29 09:44:34 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：客户机器人 - 以下为新消息
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 客户机器人, 发送者: system, 类型: base
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:290]  [消息转发] 客户群消息已转发，记录时间: 2025-10-29 09:44:34.320649
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: base, 从 客户机器人 到 老师机器人🤖体验馆, 发送者: system
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:203]  [消息转发] 不支持的消息类型: base
+2025-10-29 09:44:34 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：客户机器人 - 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 客户机器人, 发送者: 学恩, 类型: 文本, 内容: 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：...
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:290]  [消息转发] 客户群消息已转发，记录时间: 2025-10-29 09:44:34.425655
+2025-10-29 09:44:34 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: text, 从 客户机器人 到 老师机器人🤖体验馆, 发送者: 学恩
+2025-10-29 09:44:46 [__main__] [INFO] [wechat_auto_bot_env_v4.py:160]  [消息转发] ✅ 文本消息转发成功（已去除@）
+2025-10-29 09:44:52 [wxauto] [DEBUG] [wx.py:216]  窗口 longden 已关闭，移除监听
+2025-10-29 09:45:49 [__main__] [INFO] [wechat_auto_bot_env_v4.py:372]  接收到退出信号
+2025-10-29 09:45:49 [__main__] [INFO] [wechat_auto_bot_env_v4.py:353]  正在停止服务...
+2025-10-29 09:45:49 [apscheduler.scheduler] [INFO] [base.py:245]  Scheduler has been shut down
+2025-10-29 09:45:49 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-29 09:45:49 [apscheduler.scheduler] [DEBUG] [base.py:1252]  No jobs; waiting until a job is added
+2025-10-29 09:45:49 [__main__] [INFO] [wechat_auto_bot_env_v4.py:357]  服务已停止
+2025-10-29 09:45:49 [__main__] [INFO] [wechat_auto_bot_env_v4.py:378]  程序已安全退出
+2025-10-29 09:45:53 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-10-29 09:45:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:38]  微信客户端初始化成功，当前登录：小肴
+2025-10-29 09:45:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:68]  已加载消息序列配置: 1 个7点序列, 1 个7/14点序列
+2025-10-29 09:45:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:57]  成功加载config配置
+2025-10-29 09:45:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:455]  微信机器人启动中...
+2025-10-29 09:45:53 [tzlocal] [DEBUG] [win32.py:55]  Looking up time zone info from registry
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:507]  Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot.send_sequence" to job store "default"
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:1090]  Added job "WeChatBot._health_check" to job store "default"
+2025-10-29 09:45:53 [apscheduler.scheduler] [INFO] [base.py:214]  Scheduler started
+2025-10-29 09:45:53 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-29 09:45:53 [apscheduler.scheduler] [DEBUG] [base.py:1258]  Next wakeup is due at 2025-10-29 10:15:53.915765+08:00 (in 1799.993818 seconds)
+2025-10-29 09:45:53 [__main__] [INFO] [wechat_auto_bot_env_v4.py:365]  定时任务调度器已启动
+2025-10-29 09:45:54 [wxauto] [DEBUG] [sessionbox.py:70]  切换聊天窗口: longden, False, False, 0.5
+2025-10-29 09:45:55 [wxauto] [DEBUG] [main.py:201]  longden 切换到聊天窗口: longden
+2025-10-29 09:45:55 [wxauto] [DEBUG] [sessionbox.py:154]  打开独立窗口: longden
+2025-10-29 09:45:55 [wxauto] [DEBUG] [sessionbox.py:158]  找到会话: longden
+2025-10-29 09:45:56 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: longden
+2025-10-29 09:45:57 [wxauto] [DEBUG] [main.py:197]  tongren 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("tongren")>
+2025-10-29 09:45:57 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: tongren
+2025-10-29 09:45:57 [wxauto] [DEBUG] [main.py:197]  客户机器人 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("客户机器人")>
+2025-10-29 09:45:57 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: 客户机器人
+2025-10-29 09:45:57 [wxauto] [DEBUG] [main.py:197]  老师机器人🤖体验馆 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("老师机器人🤖体验馆")>
+2025-10-29 09:45:57 [__main__] [INFO] [wechat_auto_bot_env_v4.py:343]  已添加监听对象: 老师机器人🤖体验馆
+2025-10-29 09:46:11 [wxauto] [DEBUG] [msg.py:79]  content: 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片, length: 10
+2025-10-29 09:46:11 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：客户机器人 - 以下为新消息
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 客户机器人, 发送者: system, 类型: base
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:290]  [消息转发] 客户群消息已转发，记录时间: 2025-10-29 09:46:11.265685
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: base, 从 客户机器人 到 老师机器人🤖体验馆, 发送者: system
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:203]  [消息转发] 不支持的消息类型: base
+2025-10-29 09:46:11 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：客户机器人 - 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 客户机器人, 发送者: 学恩, 类型: 文本, 内容: 基本问诊信息️️️
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：...
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:290]  [消息转发] 客户群消息已转发，记录时间: 2025-10-29 09:46:11.368208
+2025-10-29 09:46:11 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: text, 从 客户机器人 到 老师机器人🤖体验馆, 发送者: 学恩
+2025-10-29 09:46:12 [__main__] [INFO] [wechat_auto_bot_env_v4.py:160]  [消息转发] ✅ 文本消息转发成功（已去除@）
+2025-10-29 09:46:13 [wxauto] [DEBUG] [msg.py:79]  content: 基本问诊信息
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片, length: 8
+2025-10-29 09:46:13 [wxauto] [DEBUG] [wx.py:224]  [time base]获取到新消息：老师机器人🤖体验馆 - 9:46
+2025-10-29 09:46:13 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: system, 类型: base
+2025-10-29 09:46:13 [__main__] [INFO] [wechat_auto_bot_env_v4.py:302]  [消息转发] 在客户群消息转发后2秒内收到老师消息，准备转发
+2025-10-29 09:46:13 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: base, 从 老师机器人🤖体验馆 到 客户机器人, 发送者: system
+2025-10-29 09:46:13 [__main__] [INFO] [wechat_auto_bot_env_v4.py:203]  [消息转发] 不支持的消息类型: base
+2025-10-29 09:46:13 [wxauto] [DEBUG] [wx.py:224]  [self text]获取到新消息：老师机器人🤖体验馆 - 基本问诊信息
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不下，不成型
++患者的舌苔照片
+2025-10-29 09:46:13 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: self, 类型: 文本, 内容: 基本问诊信息
+性别：女
+年龄：60
+大便情况：不利
+吃饭情况：好
+睡眠情况：不好
+主诉：大便不...
+2025-10-29 09:47:06 [wxauto] [DEBUG] [msg.py:79]  content: 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝, length: 10
+2025-10-29 09:47:06 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：老师机器人🤖体验馆 - 以下为新消息
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: system, 类型: base
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:302]  [消息转发] 在客户群消息转发后55秒内收到老师消息，准备转发
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: base, 从 老师机器人🤖体验馆 到 客户机器人, 发送者: system
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:203]  [消息转发] 不支持的消息类型: base
+2025-10-29 09:47:06 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：老师机器人🤖体验馆 - 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: 学恩, 类型: 文本, 内容: 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝...
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:302]  [消息转发] 在客户群消息转发后55秒内收到老师消息，准备转发
+2025-10-29 09:47:06 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: text, 从 老师机器人🤖体验馆 到 客户机器人, 发送者: 学恩
+2025-10-29 09:47:08 [__main__] [INFO] [wechat_auto_bot_env_v4.py:160]  [消息转发] ✅ 文本消息转发成功（已去除@）
+2025-10-29 09:47:10 [wxauto] [DEBUG] [msg.py:79]  content: 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝, length: 8
+2025-10-29 09:47:10 [wxauto] [DEBUG] [wx.py:224]  [self text]获取到新消息：客户机器人 - 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝
+2025-10-29 09:47:10 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 客户机器人, 发送者: self, 类型: 文本, 内容: 火麻仁黄芪膏早上喝
+天麻杜仲膏中午喝
+见金银花桑叶膏晚上喝...
+2025-10-29 10:04:30 [wxauto] [DEBUG] [msg.py:79]  content: @小肴 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝, length: 10
+2025-10-29 10:04:30 [wxauto] [DEBUG] [wx.py:224]  [system base]获取到新消息：老师机器人🤖体验馆 - 以下为新消息
+2025-10-29 10:04:31 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: system, 类型: base
+2025-10-29 10:04:31 [__main__] [INFO] [wechat_auto_bot_env_v4.py:304]  [消息转发] 距离上次客户群消息转发已超过5分钟(1100秒)，跳过转发
+2025-10-29 10:04:31 [wxauto] [DEBUG] [wx.py:224]  [friend text]获取到新消息：老师机器人🤖体验馆 - @小肴 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝
+2025-10-29 10:04:31 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 老师机器人🤖体验馆, 发送者: 学恩, 类型: 文本, 内容: @小肴 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝...
+2025-10-29 10:04:31 [__main__] [INFO] [wechat_auto_bot_env_v4.py:296]  [消息转发] 检测到@小肴，准备转发
+2025-10-29 10:04:31 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: text, 从 老师机器人🤖体验馆 到 客户机器人, 发送者: 学恩
+2025-10-29 10:04:32 [__main__] [INFO] [wechat_auto_bot_env_v4.py:160]  [消息转发] ✅ 文本消息转发成功（已去除@）
+2025-10-29 10:04:34 [wxauto] [DEBUG] [msg.py:79]  content: 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝, length: 8
+2025-10-29 10:04:34 [wxauto] [DEBUG] [wx.py:224]  [time base]获取到新消息：客户机器人 - 10:04
+2025-10-29 10:04:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:278]  [收到消息] 来自 客户机器人, 发送者: system, 类型: base
+2025-10-29 10:04:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:290]  [消息转发] 客户群消息已转发，记录时间: 2025-10-29 10:04:35.078016
+2025-10-29 10:04:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:149]  [消息转发] 类型: base, 从 客户机器人 到 老师机器人🤖体验馆, 发送者: system
+2025-10-29 10:04:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:203]  [消息转发] 不支持的消息类型: base
+2025-10-29 10:04:35 [wxauto] [DEBUG] [wx.py:224]  [self text]获取到新消息：客户机器人 - 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝
+2025-10-29 10:04:35 [__main__] [INFO] [wechat_auto_bot_env_v4.py:274]  [收到消息] 来自 客户机器人, 发送者: self, 类型: 文本, 内容: 热下去后喝
+桔梗白芷膏早上喝
+天麻杜仲膏中午喝
+丹凤牡丹膏晚上喝...
+2025-10-29 10:09:45 [__main__] [INFO] [wechat_auto_bot_env_v4.py:372]  接收到退出信号
+2025-10-29 10:09:45 [__main__] [INFO] [wechat_auto_bot_env_v4.py:353]  正在停止服务...
+2025-10-29 10:09:45 [apscheduler.scheduler] [INFO] [base.py:245]  Scheduler has been shut down
+2025-10-29 10:09:45 [apscheduler.scheduler] [DEBUG] [base.py:1151]  Looking for jobs to run
+2025-10-29 10:09:45 [apscheduler.scheduler] [DEBUG] [base.py:1252]  No jobs; waiting until a job is added
+2025-10-29 10:09:45 [__main__] [INFO] [wechat_auto_bot_env_v4.py:357]  服务已停止
+2025-10-29 10:09:45 [__main__] [INFO] [wechat_auto_bot_env_v4.py:378]  程序已安全退出
